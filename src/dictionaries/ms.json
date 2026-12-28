@@ -54,69 +54,69 @@
       "name": "Kota Kinabalu",
       "country": "Malaysia",
       "description": "Kota Kinabalu ialah ibu negeri Sabah di pulau Borneo, destinasi yang mengutamakan alam semula jadi dengan pantai untuk menikmati matahari terbenam bertaraf dunia, pulau untuk bersnorkel dan puncak tertinggi Asia Tenggara yang semuanya boleh dikunjungi dalam sehari.",
-      "image": "/images/empty.png",
+      "image": "/images/guides/kotakinabalu/hero.jpg",
       "attractions": [
         {
           "name": "Pantai Tanjung Aru",
           "description": "Sering disenaraikan antara lokasi matahari terbenam terbaik di dunia, pantai yang dibarisi pokok palma ini merupakan salah satu gambaran paling dikenali bagi Kota Kinabalu. Gerai makanan berdekatan memudahkan anda melanjutkan waktu menikmati matahari terbenam sehingga malam.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/kotakinabalu/attraction-tanjung-aru-beach.webp"
         },
         {
           "name": "Taman Laut Tunku Abdul Rahman",
           "description": "Kawasan perlindungan laut yang merangkumi lima pulau dan boleh dicapai dengan bot laju dalam 20 minit dari Jesselton Point. Manukan, Sapi dan Gaya masing-masing menawarkan gabungan terumbu karang dan pasir yang sedikit berbeza, sesuai digabungkan untuk sehari bersnorkel atau menyelam.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/kotakinabalu/attraction-tunku-abdul-rahman-marine-park.webp"
         },
         {
           "name": "Pasar Ahad Jalan Gaya",
           "description": "Pasar dengan sejarah lebih satu abad ini memenuhi Jalan Gaya hanya pada pagi Ahad. Buah-buahan tropika, kudapan tempatan, kraftangan dan barangan antik memberikan gambaran ringkas tentang kehidupan harian di bandar ini.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/kotakinabalu/attraction-gaya-street-sunday-market.webp"
         },
         {
           "name": "Masjid Bandaraya Kota Kinabalu",
           "description": "Sering digelar 'masjid terapung' kerana kelihatan terletak di atas lagun buatan, masjid ini lebih kecil daripada Masjid Negeri Sabah di pusat bandar tetapi lebih popular sebagai lokasi fotografi, terutamanya apabila diterangi pada waktu senja dan terpantul di permukaan air.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/kotakinabalu/attraction-kota-kinabalu-city-mosque.webp"
         },
         {
           "name": "Pelantar Pemerhatian Signal Hill",
           "description": "Tempat tinjau percuma di puncak bukit berhampiran pusat bandar, dengan pemandangan luas bandar, pelabuhan dan Laut China Selatan di kejauhan. Tempat ini lebih tenang dan mudah dicapai sebagai pilihan lain selain Tanjung Aru untuk melihat matahari terbenam.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/kotakinabalu/attraction-signal-hill-observatory-platform.webp"
         },
         {
           "name": "Perkampungan Budaya Mari Mari",
           "description": "Terletak di dalam hutan kira-kira 25 minit dari pusat bandar, perkampungan ini membina semula rumah tradisional lima kumpulan etnik Borneo: Dusun, Rungus, Lundayeh, Bajau dan Murut. Lawatan biasanya mengambil masa setengah hari dan merangkumi permainan tradisional, demonstrasi menyalakan api dan persembahan.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/kotakinabalu/attraction-mari-mari-cultural-village.webp"
         },
         {
           "name": "Taman Kinabalu (Gunung Kinabalu)",
           "description": "Tapak Warisan Dunia UNESCO yang mengelilingi Gunung Kinabalu, puncak tertinggi antara Himalaya dan New Guinea. Pendakian ke puncak memerlukan permit dan malim gunung yang ditempah jauh lebih awal, tetapi denai botani dan pemandangan tanah tinggi taman ini boleh dinikmati dalam lawatan sehari tanpa mendaki.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/kotakinabalu/attraction-kinabalu-park-mt-kinabalu.webp"
         }
       ],
       "foods": [
         {
           "name": "Mi Tuaran",
           "description": "Hidangan mi telur goreng yang berasal dari pekan Tuaran berdekatan, dimasak dengan api besar bersama daging babi, makanan laut dan sayur-sayuran sehingga kenyal dan sedikit hangus. Hidangan ini dianggap ramai sebagai mi istimewa Sabah.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/kotakinabalu/food-tuaran-mee.webp"
         },
         {
           "name": "Hinava",
           "description": "Hidangan istimewa Kadazan-Dusun yang sering disifatkan sebagai ceviche versi Sabah: ikan mentah segar digaul dengan jus limau, bawang merah, cili dan biji bambangan. Rasanya yang masam dan tajam amat menyegarkan ketika cuaca panas.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/kotakinabalu/food-hinava.webp"
         },
         {
           "name": "Sinalau Bakas",
           "description": "Daging babi hutan salai yang dihidangkan bersama sayur-sayuran, hidangan Kadazan-Dusun yang menggabungkan rasa salai yang mendalam dengan sambal pedas di sisinya.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/kotakinabalu/food-sinalau-bakas.webp"
         },
         {
           "name": "Udang Mentega dan Ketam Telur Masin",
           "description": "Restoran makanan laut di Kota Kinabalu terkenal dengan udang yang digoreng dalam kuali bersama sos mentega pekat dan ketam bersalut sos telur masin yang masin dan berperisa, kedua-duanya hidangan utama di kawasan Waterfront.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/kotakinabalu/food-butter-prawns-and-salted-egg-crab.webp"
         },
         {
           "name": "Latok (Anggur Laut)",
           "description": "Rumpai laut yang meletup lembut seperti kaviar pada setiap gigitan, disediakan secara tradisional oleh masyarakat Bajau dan dihidangkan ringkas bersama sambal serta limau untuk rasa laut yang menyegarkan.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/kotakinabalu/food-latok-sea-grapes.webp"
         }
       ],
       "tips": [
@@ -177,69 +177,69 @@
       "name": "Bandar Seri Begawan",
       "country": "Brunei",
       "description": "Bandar Seri Begawan, ibu negara Brunei, menghimpunkan masjid berkubah emas, penempatan rumah bertiang terbesar di dunia dan hutan hujan yang belum terusik dalam sebuah bandar kecil yang tenang, yang masih antara ibu negara paling kurang dikunjungi di Asia Tenggara.",
-      "image": "/images/empty.png",
+      "image": "/images/guides/bandarseribegawan/hero.jpg",
       "attractions": [
         {
           "name": "Masjid Sultan Omar Ali Saifuddien",
           "description": "Masjid paling ikonik di Brunei ini berkubah emas tulen, berdiri di Waterfront bersebelahan bahtera diraja dalam lagun buatan. Pemandangannya amat memukau apabila diterangi selepas gelap dan terpantul di permukaan air.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/bandarseribegawan/attraction-sultan-omar-ali-saifuddien-mosque.webp"
         },
         {
           "name": "Kampong Ayer",
           "description": "Penempatan rumah bertiang terbesar di dunia, dihuni kira-kira 13,000 orang di lebih 40 kampung yang dihubungkan oleh laluan kayu sepanjang 38 kilometer. Teksi air dari Waterfront membawa anda ke sana dalam beberapa minit untuk melihat kehidupan di atas air dari dekat.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/bandarseribegawan/attraction-kampong-ayer.webp"
         },
         {
           "name": "Masjid Jame'Asr Hassanil Bolkiah",
           "description": "Disiapkan pada 1994 bagi memperingati tahun ke-25 pemerintahan sultan, masjid ini mempunyai 29 kubah emas yang melambangkan sultan ke-29. Ia antara bangunan Islam terbesar di Asia Tenggara.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/bandarseribegawan/attraction-jame-asr-hassanil-bolkiah-mosque.webp"
         },
         {
           "name": "Muzium Alat Kebesaran Diraja",
           "description": "Muzium percuma yang mempamerkan artifak diraja, pedati pertabalan dan hadiah kepada sultan daripada pemimpin dunia, memberikan gambaran tentang institusi beraja serta kekayaan minyak negara.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/bandarseribegawan/attraction-royal-regalia-museum.webp"
         },
         {
           "name": "Taman Mahkota Jubli Emas",
           "description": "Taman tepi sungai di sepanjang Waterfront dan tempat terbaik untuk melihat pantulan Kampong Ayer serta Masjid Sultan Omar Ali Saifuddien di permukaan air ketika matahari terbenam. Pada petang hari, taman ini dipenuhi penduduk tempatan yang berjalan dan berjoging.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/bandarseribegawan/attraction-taman-mahkota-jubli-emas-park.webp"
         },
         {
           "name": "Pasar Tamu Kianggeh",
           "description": "Pasar basah di tepi sungai betul-betul di pinggir pusat bandar, meriah sejak awal pagi dengan ikan segar, buah tropika, kudapan dan kraftangan di lorong sempit, antara tempat terbaik untuk melihat kehidupan harian bandar dari dekat.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/bandarseribegawan/attraction-tamu-kianggeh-market.webp"
         },
         {
           "name": "Taman Negara Ulu Temburong",
           "description": "Kawasan hutan hujan asli yang hanya boleh dicapai dengan pergi ke daerah Temburong yang terpisah daripada bahagian utama Brunei, dengan laluan kanopi setinggi 50 meter dan perjalanan bot panjang ke hulu sungai merentasi jeram. Ia memperlihatkan sisi Brunei yang tidak ditemui di pusat bandar.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/bandarseribegawan/attraction-ulu-temburong-national-park.webp"
         }
       ],
       "foods": [
         {
           "name": "Ambuyat",
           "description": "Hidangan kebangsaan Brunei berupa pes melekit daripada kanji pokok sagu, dipintal pada penyepit buluh bernama candas dan dicicah ke dalam sos seperti cacah binjai yang masam atau sambal belacan. Pesnya sendiri berasa lembut, tetapi sos dan cara memakannya mencerminkan budaya makanan Brunei.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/bandarseribegawan/food-ambuyat.webp"
         },
         {
           "name": "Nasi Katok",
           "description": "Nasi bersama ayam goreng dan sambal yang dibungkus dengan kertas, makanan murah yang mudah ditemui di seluruh Brunei. Namanya berasal daripada cara pelanggan dahulu mengetuk, atau katok, tingkap penjual untuk memesan pada waktu malam.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/bandarseribegawan/food-nasi-katok.webp"
         },
         {
           "name": "Ayam Penyet",
           "description": "Ayam goreng yang dipenyet dan dihidangkan bersama sambal, timun dan nasi, hidangan popular yang mencerminkan pengaruh masakan Melayu dan Indonesia.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/bandarseribegawan/food-ayam-penyet.webp"
         },
         {
           "name": "Makanan Laut dan Hidangan Gabungan Pelbagai Budaya",
           "description": "Pengaruh Melayu, Cina dan India di Brunei bergabung dalam hidangan seperti sate dan laksa kari, di samping ikan sungai dan laut yang segar.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/bandarseribegawan/food-seafood-and-multicultural-fusion-dishes.webp"
         },
         {
           "name": "Teh Tarik dan Sarapan Kopitiam",
           "description": "Teh susu yang ditarik dan roti menjadi asas budaya sarapan kopitiam Brunei yang santai, paling sesuai dinikmati sebelum bahang tengah hari.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/bandarseribegawan/food-teh-tarik-and-kopitiam-breakfast.webp"
         }
       ],
       "tips": [
@@ -305,69 +305,69 @@
         {
           "name": "Senso-ji dan Nakamise",
           "description": "Daerah kuil paling terkenal di Tokyo menggabungkan gerbang bersejarah, kemenyan dan tanglung dengan jalan beli-belah meriah yang penuh dengan kudapan tradisional serta cenderamata.",
-          "image": "/images/tokyo-hero.svg"
+          "image": "/images/guides/tokyo/attraction-senso-ji-and-nakamise.webp"
         },
         {
           "name": "Meiji Jingu",
           "description": "Kompleks kuil Shinto yang luas dan berhutan berhampiran Harajuku, terasa luar biasa tenang walaupun terletak di tengah bandar. Ia antara tempat terbaik untuk merasai sisi kerohanian Tokyo.",
-          "image": "/images/tokyo-hero.svg"
+          "image": "/images/guides/tokyo/attraction-meiji-jingu.webp"
         },
         {
           "name": "Lintasan Pejalan Kaki Shibuya dan Center-Gai",
           "description": "Ikon kemeriahan jalanan Tokyo moden: skrin gergasi, budaya belia, aliran pejalan kaki tanpa henti, tempat makan lewat malam serta akses mudah ke kedai dan tempat tinjau.",
-          "image": "/images/tokyo-hero.svg"
+          "image": "/images/guides/tokyo/attraction-shibuya-scramble-crossing-and-center-gai.webp"
         },
         {
           "name": "Tokyo Skytree",
           "description": "Simbol moden bandar dengan pemandangan panorama yang luas, tempat membeli-belah, restoran dan sambungan mudah ke daerah timur yang lebih lama di sekitar Asakusa.",
-          "image": "/images/tokyo-hero.svg"
+          "image": "/images/guides/tokyo/attraction-tokyo-skytree.webp"
         },
         {
           "name": "Tokyo Disneyland",
           "description": "Taman Disney pertama dibuka di luar Amerika Syarikat, sebahagian daripada Tokyo Disney Resort di Maihama. Ia menampilkan kawasan klasik Disney, budaya perarakan serta tarikan dan persembahan yang hanya terdapat di Tokyo Disneyland.",
-          "image": "/images/tokyo-hero.svg"
+          "image": "/images/guides/tokyo/attraction-tokyo-disneyland.webp"
         },
         {
           "name": "Tokyo DisneySea",
           "description": "Satu-satunya taman Disney bertemakan mitos dan legenda laut, juga terletak di Tokyo Disney Resort di Maihama. Pelabuhan bertema, suasana berskala besar dan reka bentuk tamannya menjadikannya antara taman destinasi paling tersendiri di Jepun.",
-          "image": "/images/tokyo-hero.svg"
+          "image": "/images/guides/tokyo/attraction-tokyo-disneysea.webp"
         },
         {
           "name": "Taman Ueno dan Muzium Negara Tokyo",
           "description": "Kawasan budaya klasik yang menghimpunkan muzium, kehijauan bermusim, kuil dan kehidupan harian tempatan dalam salah satu kawasan bandar paling menarik untuk diteroka dengan berjalan kaki.",
-          "image": "/images/tokyo-hero.svg"
+          "image": "/images/guides/tokyo/attraction-ueno-park-and-the-tokyo-national-museum.webp"
         }
       ],
       "foods": [
         {
           "name": "Sushi Edomae",
           "description": "Sushi tradisional gaya Tokyo yang berakar pada teknik zaman Edo. Pilihannya merangkumi kaunter berdiri untuk hidangan cepat hingga omakase mewah, tetapi asasnya ialah keseimbangan nasi berperisa dengan makanan laut yang disediakan teliti.",
-          "image": "/images/tokyo-food.svg"
+          "image": "/images/guides/tokyo/food-edomae-sushi.webp"
         },
         {
           "name": "Monjayaki",
           "description": "Hidangan adunan yang dimasak di atas plat panas ini terkenal di Tokyo, paling sesuai dicuba di Tsukishima yang mempunyai seluruh jalan khusus menjualnya. Cara makannya agak comot, mesra dan menyeronokkan berbanding formal.",
-          "image": "/images/tokyo-food.svg"
+          "image": "/images/guides/tokyo/food-monjayaki.webp"
         },
         {
           "name": "Tempura",
           "description": "Makanan laut dan sayur-sayuran rangup yang digoreng ringan untuk menyerlahkan mutu bahan. Tokyo kekal antara tempat terbaik di Jepun untuk mencuba tempura klasik dan mewah.",
-          "image": "/images/tokyo-food.svg"
+          "image": "/images/guides/tokyo/food-tempura.webp"
         },
         {
           "name": "Ramen Tokyo",
           "description": "Bandar ini menawarkan hampir setiap gaya yang boleh dibayangkan, tetapi ramen shoyu klasik dan pelbagai keistimewaan kejiranan menjadikan Tokyo antara tempat terbaik di dunia untuk memburu mi secara santai.",
-          "image": "/images/tokyo-food.svg"
+          "image": "/images/guides/tokyo/food-tokyo-ramen.webp"
         },
         {
           "name": "Fukagawa-meshi",
           "description": "Hidangan nasi dan kerang bersejarah dari pusat bandar, dikaitkan dengan kejiranan pekerja lama di tepi air Tokyo, khususnya sekitar Fukagawa.",
-          "image": "/images/tokyo-food.svg"
+          "image": "/images/guides/tokyo/food-fukagawa-meshi.webp"
         },
         {
           "name": "Ningyo-yaki dan Manisan Asakusa",
           "description": "Kek span kecil dan kudapan tradisional di sekitar Asakusa ialah juadah tempatan yang mudah dinikmati antara persinggahan bersiar-siar.",
-          "image": "/images/tokyo-food.svg"
+          "image": "/images/guides/tokyo/food-ningyo-yaki-and-asakusa-sweets.webp"
         }
       ],
       "tips": [
@@ -432,54 +432,54 @@
         {
           "name": "Ladang Teh Obuchi Sasaba",
           "description": "Antara tempat terbaik di Shizuoka untuk merakam Gunung Fuji yang menjulang tepat di belakang barisan teh hijau yang kemas. Pemandangannya amat memukau pada musim teh baharu.",
-          "image": "/images/fuji-hero.svg"
+          "image": "/images/guides/fuji/attraction-obuchi-sasaba-tea-fields.webp"
         },
         {
           "name": "Taman Pelabuhan Fujinokuni Tagonoura",
           "description": "Taman pemerhatian yang menghadap Pelabuhan Tagonoura, kilang pesisir dan Gunung Fuji. Ia merakam gabungan industri, laut dan gunung yang menjadikan Bandar Fuji unik.",
-          "image": "/images/fuji-hero.svg"
+          "image": "/images/guides/fuji/attraction-fujinokuni-tagonoura-port-park.webp"
         },
         {
           "name": "Taman Iwamotoyama",
           "description": "Taman besar di lereng bukit yang digemari kerana bunga plum, sakura, bunga bermusim dan pemandangan luas ke arah Gunung Fuji. Sesuai untuk persinggahan berkelah santai selama setengah hari.",
-          "image": "/images/fuji-hero.svg"
+          "image": "/images/guides/fuji/attraction-iwamotoyama-park.webp"
         },
         {
           "name": "Muzium Gunung Fuji dan Puteri Kaguya",
           "description": "Muzium tempatan yang memperkenalkan sejarah, cerita rakyat, industri kertas dan kehidupan harian Bandar Fuji, terletak bersebelahan Taman Hiromi serta bangunan warisan yang dibina semula.",
-          "image": "/images/fuji-hero.svg"
+          "image": "/images/guides/fuji/attraction-mt-fuji-and-princess-kaguya-museum.webp"
         },
         {
           "name": "Pemandangan Kilang pada Waktu Malam dan Kawasan Landasan Gakunan",
           "description": "Selepas matahari terbenam, zon industri bersinar dengan landskap cerobong, gudang dan landasan kereta api yang luar biasa menarik untuk fotografi, memperlihatkan wajah bandar yang sangat berbeza.",
-          "image": "/images/fuji-hero.svg"
+          "image": "/images/guides/fuji/attraction-factory-night-view-and-the-gakunan-railway-area.webp"
         }
       ],
       "foods": [
         {
           "name": "Shirasu Don Segar",
           "description": "Kawasan Tagonoura terkenal dengan ikan kecil shirasu, dan semangkuk nasi berlauk shirasu mentah atau direbus sebentar ialah cara paling langsung untuk menikmati cita rasa pesisir.",
-          "image": "/images/fuji-food.svg"
+          "image": "/images/guides/fuji/food-fresh-shirasu-don.webp"
         },
         {
           "name": "Tsuke Napolitan",
           "description": "Hidangan tempatan kategori gourmet kelas B paling terkenal di Bandar Fuji: mi disajikan bersama sup pencicah pekat berasaskan tomato, sering dilengkapi keju, cendawan atau bahan tambahan tempatan.",
-          "image": "/images/fuji-food.svg"
+          "image": "/images/guides/fuji/food-tsuke-napolitan.webp"
         },
         {
           "name": "Hidangan Udang Sakura",
           "description": "Oleh sebab Teluk Suruga berdekatan, udang sakura digunakan dalam kakiage, hidangan nasi semangkuk dan set makanan. Ia memberikan cita rasa khas Suruga kepada sajian tempatan.",
-          "image": "/images/fuji-food.svg"
+          "image": "/images/guides/fuji/food-sakura-shrimp-dishes.webp"
         },
         {
           "name": "Teh Fuji dan Pencuci Mulut Teh",
           "description": "Ladang teh sebahagian daripada pemandangan bandar, dan kafe tempatan sering menterjemahkan identiti itu melalui parfait, aiskrim lembut dan manisan berperisa teh hijau.",
-          "image": "/images/fuji-food.svg"
+          "image": "/images/guides/fuji/food-fuji-tea-and-tea-desserts.webp"
         },
         {
           "name": "Minuman Air Mata Air Gunung Fuji dan Sake",
           "description": "Air yang ditapis melalui Gunung Fuji membentuk budaya makanan tempatan, daripada sake yang segar dan tauhu lembut hingga minuman serta manisan yang dibuat dengan air yang sangat bersih.",
-          "image": "/images/fuji-food.svg"
+          "image": "/images/guides/fuji/food-mt-fuji-spring-water-drinks-and-sake.webp"
         }
       ],
       "tips": [
@@ -543,54 +543,54 @@
         {
           "name": "Taman Istana Sunpu",
           "description": "Bekas kawasan istana yang dikaitkan dengan Tokugawa Ieyasu. Kini, parit, gerbang, taman dan padang rumput luas menjadikannya antara tempat terbaik untuk memahami Sumpu lama sambil berjalan santai di pusat bandar.",
-          "image": "/images/shizuoka-hero.svg"
+          "image": "/images/guides/shizuoka/attraction-sunpu-castle-park.webp"
         },
         {
           "name": "Kuil Shinto Shizuoka Sengen",
           "description": "Kompleks kuil Shinto yang berhias indah di kaki gunung, terkenal dengan bangunan merah terang dan hubungan mendalam dengan sejarah kerohanian serta politik rantau ini.",
-          "image": "/images/shizuoka-hero.svg"
+          "image": "/images/guides/shizuoka/attraction-shizuoka-sengen-shrine.webp"
         },
         {
           "name": "Kuil Shinto Kunozan Toshogu",
           "description": "Dicapai melalui tangga batu atau Kereta Kabel Nihondaira, kuil berhias indah ini memuliakan Tokugawa Ieyasu dan menawarkan pemandangan laut serta pesisir Shimizu yang memukau.",
-          "image": "/images/shizuoka-hero.svg"
+          "image": "/images/guides/shizuoka/attraction-kunozan-toshogu-shrine.webp"
         },
         {
           "name": "Nihondaira Yume Terrace",
           "description": "Pelantar pemerhatian panorama yang terkenal dengan pemandangan luas Gunung Fuji, Teluk Suruga, ladang teh dan Pelabuhan Shimizu. Datang pada pagi cerah untuk pemandangan gunung yang paling jelas.",
-          "image": "/images/shizuoka-hero.svg"
+          "image": "/images/guides/shizuoka/attraction-nihondaira-yume-terrace.webp"
         },
         {
           "name": "Miho no Matsubara",
           "description": "Hutan pain dan landskap pantai terkenal yang menjadi sebahagian daripada kawasan Warisan Dunia Gunung Fuji. Gabungan pain hitam, bayu laut dan gunung di kejauhan ialah pemandangan klasik Shizuoka.",
-          "image": "/images/shizuoka-hero.svg"
+          "image": "/images/guides/shizuoka/attraction-miho-no-matsubara.webp"
         }
       ],
       "foods": [
         {
           "name": "Oden Shizuoka",
           "description": "Oden berkuah gelap yang dihidangkan bersama serbuk stok ikan dan rumpai laut hijau. Ia antara makanan menyenangkan jiwa yang menjadi identiti bandar dan amat enak di lorong oden tradisional.",
-          "image": "/images/shizuoka-food.svg"
+          "image": "/images/guides/shizuoka/food-shizuoka-oden.webp"
         },
         {
           "name": "Tuna Pelabuhan Shimizu",
           "description": "Shimizu telah lama terkenal dengan tuna, jadi sushi dan hidangan nasi semangkuk di sini sering sangat segar serta berharga berpatutan berbanding daerah pelancongan bandar besar.",
-          "image": "/images/shizuoka-food.svg"
+          "image": "/images/guides/shizuoka/food-shimizu-port-tuna.webp"
         },
         {
           "name": "Udang Sakura",
           "description": "Udang kecil merah jambu dari Teluk Suruga ini sering dimakan mentah ketika musimnya, sebagai gorengan kakiage atau di atas nasi. Rasanya yang manis dan masin laut berkait rapat dengan kawasan Yui.",
-          "image": "/images/shizuoka-food.svg"
+          "image": "/images/guides/shizuoka/food-sakura-shrimp.webp"
         },
         {
           "name": "Ikan Kecil (Shirasu)",
           "description": "Ikan kecil segar atau direbus sebentar disajikan dalam donburi, set makanan dan hidangan izakaya di sekitar teluk. Ia cita rasa pesisir yang menjadi makanan asas rantau ini.",
-          "image": "/images/shizuoka-food.svg"
+          "image": "/images/guides/shizuoka/food-whitebait-shirasu.webp"
         },
         {
           "name": "Teh Shizuoka dan Manisan Teh",
           "description": "Daripada sencha yang halus hingga pencuci mulut matcha dan gelato teh, budaya teh Shizuoka boleh diminum, dirasai dan dibeli di seluruh bandar.",
-          "image": "/images/shizuoka-food.svg"
+          "image": "/images/guides/shizuoka/food-shizuoka-tea-and-tea-sweets.webp"
         }
       ],
       "tips": [
@@ -654,54 +654,54 @@
         {
           "name": "Taman Odori",
           "description": "Taman sepanjang 1.5 km yang menjadi lokasi utama Festival Salji Sapporo.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/sapporo/attraction-odori-park.webp"
         },
         {
           "name": "Muzium Bir Sapporo",
           "description": "Satu-satunya muzium bir di Jepun, terletak di dalam bangunan bata bersejarah.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/sapporo/attraction-sapporo-beer-museum.webp"
         },
         {
           "name": "Susukino",
           "description": "Salah satu daripada tiga daerah hiburan utama Jepun, meriah dengan hiburan malam dan restoran.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/sapporo/attraction-susukino.webp"
         },
         {
           "name": "Kuil Shinto Hokkaido",
           "description": "Kuil Shinto yang dikhaskan untuk dewa-dewa pelindung Hokkaido, turut terkenal dengan bunga sakura.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/sapporo/attraction-hokkaido-shrine.webp"
         },
         {
           "name": "Taman Shiroi Koibito",
           "description": "Taman tema tempat anda boleh melawat kilang biskut 'Shiroi Koibito' yang terkenal.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/sapporo/attraction-shiroi-koibito-park.webp"
         }
       ],
       "foods": [
         {
           "name": "Ramen Miso",
           "description": "Sapporo ialah tempat asal ramen miso.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/sapporo/food-miso-ramen.webp"
         },
         {
           "name": "Kari Sup",
           "description": "Sup ringan berperisa kari yang dihidangkan bersama sayur-sayuran dan daging.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/sapporo/food-soup-curry.webp"
         },
         {
           "name": "Genghis Khan",
           "description": "Hidangan tempatan utama Hokkaido yang menampilkan daging kambing biri-biri panggang dan sayur-sayuran.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/sapporo/food-genghis-khan.webp"
         },
         {
           "name": "Kaisendon",
           "description": "Semangkuk nasi dengan makanan laut segar yang melimpah di atasnya.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/sapporo/food-kaisendon.webp"
         },
         {
           "name": "Aiskrim Lembut",
           "description": "Aiskrim kaya rasa dan halus yang diperbuat daripada susu segar Hokkaido.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/sapporo/food-soft-serve-ice-cream.webp"
         }
       ],
       "tips": [
@@ -774,17 +774,17 @@
         {
           "name": "Pantheon",
           "description": "Kuil untuk semua dewa, sebuah mahakarya seni bina Rom purba.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/rome/attraction-pantheon.webp"
         },
         {
           "name": "Muzium Vatican",
           "description": "Antara muzium terbesar di dunia, mempamerkan seni yang dikumpulkan oleh paus sepanjang sejarah.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/rome/attraction-vatican-museums.webp"
         },
         {
           "name": "Forum Rom",
           "description": "Pusat kehidupan politik, ekonomi dan keagamaan di Rom purba.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/rome/attraction-roman-forum.webp"
         }
       ],
       "foods": [
@@ -801,17 +801,17 @@
         {
           "name": "Cacio e Pepe",
           "description": "Hidangan pasta tradisional Rom yang dibuat hanya dengan keju dan lada.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/rome/food-cacio-e-pepe.webp"
         },
         {
           "name": "Pizza al Taglio",
           "description": "Piza gaya Rom yang dibakar dalam dulang segi empat tepat dan dijual mengikut potongan.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/rome/food-pizza-al-taglio.webp"
         },
         {
           "name": "Tiramisu",
           "description": "Pencuci mulut klasik Itali yang dibuat dengan kopi, keju mascarpone dan serbuk koko.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/rome/food-tiramisu.webp"
         }
       ],
       "tips": [
@@ -869,69 +869,69 @@
       "name": "Vatikan",
       "country": "Kota Vatikan",
       "description": "Kota Vatikan ialah negara berdaulat terkecil di dunia, namun menempatkan Basilika Santo Petrus, Muzium Vatikan dan Kapel Sistina, menjadikannya antara tempat di Eropah yang paling padat dengan simbol keagamaan dan seni Renaissance.",
-      "image": "/images/empty.png",
+      "image": "/images/guides/vatican/hero.jpg",
       "attractions": [
         {
           "name": "Basilika Santo Petrus",
           "description": "Gereja utama dunia Katolik ini mula-mula mengagumkan dengan saiznya, kemudian dengan arca, cahaya dan keagungan upacara di dalamnya. Luangkan masa untuk menikmati ruang dalamannya, bukan sekadar singgah sebentar di luar.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/vatican/attraction-st-peter-s-basilica.webp"
         },
         {
           "name": "Dataran Santo Petrus",
           "description": "Deretan tiang Bernini menjadikan dataran ini antara contoh paling jelas bagaimana seni bina membentuk ruang upacara keagamaan. Ketenangan pagi, pergerakan orang ramai pada waktu petang dan cahaya senja masing-masing memberikan suasana berbeza.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/vatican/attraction-st-peter-s-square.webp"
         },
         {
           "name": "Muzium Vatikan",
           "description": "Tempat ini bukan sekadar sebuah muzium, tetapi rangkaian panjang koleksi paus, arca, peta, galeri dan ruang lukisan penting. Keluasannya menjadikan rentak lawatan lebih penting daripada usaha melihat semuanya.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/vatican/attraction-vatican-museums.webp"
         },
         {
           "name": "Kapel Sistina",
           "description": "Sebagai kemuncak kebanyakan lawatan muzium, kapel ini terasa lebih terkawal dan khusyuk apabila dikunjungi berbanding jangkaan ramai pelawat. Memahami perlambangan seninya sebelum masuk menjadikan tempoh melihat yang singkat itu jauh lebih bermakna.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/vatican/attraction-sistine-chapel.webp"
         },
         {
           "name": "Kubah Santo Petrus",
           "description": "Pendakian ini menawarkan antara pemandangan terbaik di Rom, dengan dataran, kota dan bentuk geometri basilika akhirnya kelihatan saling melengkapi. Tangganya sempit dan memenatkan, tetapi sudut pandangannya berbaloi.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/vatican/attraction-st-peter-s-dome.webp"
         },
         {
           "name": "Ruang Bawah Tanah Vatikan",
           "description": "Di bawah basilika, suasana menjadi lebih sunyi dan khusyuk. Ruang ini membantu pelawat memahami Santo Petrus sebagai tempat ziarah yang masih aktif, bukan sekadar monumen terkenal.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/vatican/attraction-vatican-grottoes.webp"
         }
       ],
       "foods": [
         {
           "name": "Pizza al Taglio Gaya Rom",
           "description": "Di sekitar Prati dan Borgo Pio, piza potong ialah antara hidangan paling praktikal sebelum atau selepas lawatan panjang ke muzium dan basilika. Ia sangat sesuai apabila anda memerlukan makanan segera tanpa membuang masa.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/vatican/food-roman-pizza-al-taglio.webp"
         },
         {
           "name": "Suppli",
           "description": "Kroket nasi goreng dari Rom ini sesuai dinikmati di antara urusan tiket, beratur dan berjalan jauh. Ia lebih mengingatkan bahawa kawasan ini masih sebahagian daripada kehidupan harian Rom berbanding menjadi hidangan khas Vatikan.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/vatican/food-suppli.webp"
         },
         {
           "name": "Carbonara",
           "description": "Untuk makan tengah hari gaya Rom yang lengkap selepas mengunjungi Santo Petrus atau muzium, carbonara tetap pilihan yang boleh diharap. Prati selalunya terasa lebih tenang untuk menjamu selera berbanding kawasan betul-betul di sebelah monumen.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/vatican/food-carbonara.webp"
         },
         {
           "name": "Cacio e Pepe",
           "description": "Ringkas, berasa lada dan sangat bercirikan Rom, hidangan ini sesuai apabila anda mahukan makanan tempatan yang tidak terlalu berat selepas seharian melawat. Ia lazim ditemui di kawasan kejiranan di luar tembok Vatikan.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/vatican/food-cacio-e-pepe.webp"
         },
         {
           "name": "Gelato",
           "description": "Rehat kecil yang menyegarkan di antara kunjungan ke dataran, berjalan di tepi sungai dan keletihan melawat muzium. Lawatan Vatikan sering melibatkan lebih banyak berdiri dan panas daripada yang dijangka, jadi rehat singkat amat berguna.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/vatican/food-gelato.webp"
         },
         {
           "name": "Maritozzo dan Espresso",
           "description": "Gabungan sarapan Rom ini sangat sesuai untuk pagi lawatan awal ke Vatikan. Cukup ringan untuk memulakan hari, namun tetap terasa tempatan apabila dinikmati di bar kejiranan berdekatan.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/vatican/food-maritozzo-and-espresso.webp"
         }
       ],
       "tips": [
@@ -992,69 +992,69 @@
       "name": "Pisa",
       "country": "Itali",
       "description": "Pisa mudah dikaitkan hanya dengan Menara Condong, tetapi kota ini lebih menarik apabila dilihat sebagai bandar universiti Tuscany yang padat, tempat keagungan Piazza dei Miracoli, tepian Sungai Arno dan rentak kehidupan tempatan yang perlahan masih wujud bersama.",
-      "image": "/images/empty.png",
+      "image": "/images/guides/pisa/hero.jpg",
       "attractions": [
         {
           "name": "Piazza dei Miracoli",
           "description": "Nadi Pisa bukan menaranya sahaja, tetapi seluruh kawasan katedral, tempat Duomo, bangunan pembaptisan, menara dan Camposanto membentuk satu susunan monumen yang agung. Walaupun lawatan singkat, luangkan masa untuk mengelilingi keseluruhan kawasan dengan santai.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/pisa/attraction-piazza-dei-miracoli.webp"
         },
         {
           "name": "Menara Condong Pisa",
           "description": "Menara ini begitu terkenal sehingga terasa sudah terlalu biasa, tetapi kesan visual kecondongan dan perincian marmarnya jauh lebih mengagumkan apabila dilihat sendiri. Kemasukan mengikut waktu menjadikan perancangan awal lebih berguna daripada rancangan spontan.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/pisa/attraction-leaning-tower-of-pisa.webp"
         },
         {
           "name": "Duomo dan Bangunan Pembaptisan",
           "description": "Bersama-sama, kedua-duanya memperlihatkan kuasa Pisa pada zaman republik maritimnya dengan lebih jelas berbanding menara sahaja. Perkadaran, kerja batu dan cahaya dalamannya menjadikan kedua-duanya tempat wajib dilihat, bukan tambahan pilihan.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/pisa/attraction-duomo-and-baptistery.webp"
         },
         {
           "name": "Camposanto Monumentale",
           "description": "Tanah perkuburan panjang dengan laluan berbumbung ini mengubah suasana daripada pemandangan cerah yang memukau kepada suasana lebih mengundang renungan. Ia antara tempat terbaik di Pisa untuk merasai kedalaman sejarah, bukan sekadar mengambil gambar ikon.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/pisa/attraction-camposanto-monumentale.webp"
         },
         {
           "name": "Piazza dei Cavalieri",
           "description": "Dahulunya pusat politik dan institusi kota, dataran ini menunjukkan bahawa Pisa lebih daripada satu imej pelancongan. Ia berkait secara semula jadi dengan suasana universiti dan memberikan pusat kota identiti kehidupan harian yang lebih jelas.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/pisa/attraction-piazza-dei-cavalieri.webp"
         },
         {
           "name": "Lungarni dan Tuttomondo",
           "description": "Berjalan di sepanjang Arno dan singgah di mural Keith Haring menambah unsur moden serta kehidupan harian yang sering terlepas oleh pelawat tergesa-gesa. Di sinilah Pisa mula terasa seperti sebuah kota semula, bukan sekadar latar poskad.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/pisa/attraction-lungarni-and-tuttomondo.webp"
         }
       ],
       "foods": [
         {
           "name": "Cecina",
           "description": "Roti leper nipis daripada kacang kuda ini antara cara paling mudah untuk menikmati cita rasa pesisir Tuscany dengan cepat dan ringkas. Ia sangat sesuai untuk jadual lawatan yang singkat.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/pisa/food-cecina.webp"
         },
         {
           "name": "Bordatino alla Pisana",
           "description": "Sup tempatan sederhana berasaskan tepung jagung, kekacang dan sayur-sayuran ini paling sesuai dinikmati di trattoria tempatan kecil berbanding restoran di sisi monumen.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/pisa/food-bordatino-alla-pisana.webp"
         },
         {
           "name": "Stoccafisso alla Pisana",
           "description": "Hidangan ikan kering tradisional yang mencerminkan hubungan maritim Pisa sejak sekian lama. Rasanya bercirikan tempatan tanpa terlalu berat dan menghubungkan kota ini dengan identiti perdagangan lamanya.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/pisa/food-stoccafisso-alla-pisana.webp"
         },
         {
           "name": "Salumi dan Pecorino Tuscany",
           "description": "Hidangan ringkas daging awet dan keju selalunya lebih sesuai dengan Pisa berbanding pengalaman makan formal di restoran tujuan khas. Ia sangat sesuai apabila anda mahu memperlahankan hari sambil menikmati wain dan berbual.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/pisa/food-tuscan-salumi-and-pecorino.webp"
         },
         {
           "name": "Pappardelle al Cinghiale",
           "description": "Pasta babi hutan yang kaya rasa ini bercirikan Tuscany dan bukan khusus Pisa, tetapi tetap antara hidangan duduk makan yang paling memuaskan di rantau ini. Ia paling sesuai dicari jauh sedikit daripada lokasi monumen yang paling sibuk.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/pisa/food-pappardelle-al-cinghiale.webp"
         },
         {
           "name": "Torta co' Bischeri",
           "description": "Pencuci mulut tradisional tempatan dengan koko, kekacang dan sentuhan rempah ini memberikan penutup manis yang lebih khusus kepada Pisa berbanding gelato biasa sahaja. Ia sangat serasi dengan kopi pada waktu petang yang santai.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/pisa/food-torta-co-bischeri.webp"
         }
       ],
       "tips": [
@@ -1114,69 +1114,69 @@
       "name": "Florence",
       "country": "Itali",
       "description": "Florence ialah antara kota terbaik di Eropah untuk berjalan kaki, dengan seni dan seni bina Renaissance, susuk Duomo yang mendominasi, Arno dan Oltrarno serta budaya makanan Tuscany yang kaya, semuanya terkumpul dalam pusat bersejarah yang sangat padat.",
-      "image": "/images/empty.png",
+      "image": "/images/guides/florence/hero.jpg",
       "attractions": [
         {
           "name": "Piazza del Duomo dan Santa Maria del Fiore",
           "description": "Bagi ramai pelawat, inilah gambaran langsung Florence: katedral, bangunan pembaptisan dan menara loceng Giotto terhimpun dalam ruang yang tetap terasa megah untuk upacara. Nikmatinya berulang kali dari lorong sekeliling, bukan hanya sekali pandang dari hadapan.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/florence/attraction-piazza-del-duomo-and-santa-maria-del-fiore.webp"
         },
         {
           "name": "Galeri Uffizi",
           "description": "Antara tempat utama untuk memahami lukisan Renaissance secara mendalam. Koleksinya cukup penting sehingga rentak dan perhatian lebih bermakna daripada berlumba dari satu bilik ke bilik lain.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/florence/attraction-uffizi-gallery.webp"
         },
         {
           "name": "Ponte Vecchio",
           "description": "Lebih daripada jambatan yang cantik difoto, ia menjadi salah satu penghubung utama antara pusat upacara Florence dan bahagian selatan sungai yang lebih terasa kehidupan hariannya. Ia paling sibuk pada tengah hari dan lebih menarik apabila disertakan dalam perjalanan berjalan kaki yang lebih luas.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/florence/attraction-ponte-vecchio.webp"
         },
         {
           "name": "Oltrarno dan Santo Spirito",
           "description": "Di sinilah bengkel, bar, dataran kejiranan dan skala yang lebih mesra manusia mula mengimbangi imej Florence yang sarat dengan muzium. Walaupun hanya satu malam di sini boleh mengubah keseluruhan tanggapan anda terhadap kota.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/florence/attraction-oltrarno-and-santo-spirito.webp"
         },
         {
           "name": "Piazza della Signoria dan Palazzo Vecchio",
           "description": "Tempat sejarah pentadbiran kota dan arca luar bertemu secara semula jadi. Ia mudah dihubungkan dengan Uffizi serta kawasan Duomo, dan sesuai dinikmati pada siang yang cerah mahupun selepas gelap.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/florence/attraction-piazza-della-signoria-and-palazzo-vecchio.webp"
         },
         {
           "name": "Piazzale Michelangelo",
           "description": "Sudut panorama klasik untuk melihat seluruh latar langit Florence sekali gus. Waktu matahari terbenam memang terkenal, tetapi datang sedikit lebih awal selalunya memberikan keseimbangan ruang dan cahaya yang lebih baik.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/florence/attraction-piazzale-michelangelo.webp"
         }
       ],
       "foods": [
         {
           "name": "Bistecca alla Fiorentina",
           "description": "Stik khas Florence ini bukan hidangan sambil lalu, tetapi pengalaman makan utama yang memerlukan peruntukan dalam perjalanan. Ia paling sesuai dikongsi dan dijadikan tumpuan satu makan malam yang lengkap.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/florence/food-bistecca-alla-fiorentina.webp"
         },
         {
           "name": "Ribollita",
           "description": "Sup sayur dan roti ini memperlihatkan sisi Tuscany Florence dengan lebih jelas berbanding hidangan restoran mewah. Ia amat memuaskan ketika cuaca lebih sejuk.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/florence/food-ribollita.webp"
         },
         {
           "name": "Pappa al Pomodoro",
           "description": "Lembut, kaya dengan tomato dan menyenangkan, hidangan ini pilihan makan tengah hari yang baik apabila anda mahukan makanan tempatan yang tidak terlalu berat di antara lawatan gereja dan muzium.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/florence/food-pappa-al-pomodoro.webp"
         },
         {
           "name": "Lampredotto",
           "description": "Sandwic jalanan klasik Florence memberikan kota ini identiti makanan harian selain makan malam Tuscany yang formal. Malah pelawat pertama kali yang teragak-agak sering mengingatinya lebih jelas daripada jangkaan.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/florence/food-lampredotto.webp"
         },
         {
           "name": "Sandwic Schiacciata",
           "description": "Roti Tuscany masin yang diisi daging awet, keju atau sayur menjadi antara hidangan paling praktikal untuk hari yang banyak berjalan. Ia mudah dicari, tetapi elok memilih dengan teliti.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/florence/food-schiacciata-sandwiches.webp"
         },
         {
           "name": "Cantucci dengan Vin Santo atau Gelato",
           "description": "Pilihan ini memberikan penutup hari bercirikan Tuscany yang menarik, sama ada anda mahukan padanan manis tradisional selepas makan malam atau sesuatu yang lebih ringan sambil berjalan pada waktu malam.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/florence/food-cantucci-with-vin-santo-or-gelato.webp"
         }
       ],
       "tips": [
@@ -1237,29 +1237,29 @@
       "name": "Bangkok",
       "country": "Thailand",
       "description": "Ibu negara Thailand yang meriah, terkenal dengan tempat ibadat berhias indah dan kehidupan jalanan yang rancak.",
-      "image": "/images/empty.png",
+      "image": "/images/guides/bangkok/hero.jpg",
       "attractions": [
         {
           "name": "Istana Besar",
           "description": "Kompleks bangunan di tengah-tengah Bangkok, Thailand. Istana ini pernah menjadi kediaman rasmi Raja-raja Siam.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/bangkok/attraction-grand-palace.webp"
         },
         {
           "name": "Wat Arun",
           "description": "Kuil Fajar, sebuah kuil Buddha di daerah Bangkok Yai, Bangkok, Thailand, di tebing barat Sungai Chao Phraya di bahagian Thonburi.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/bangkok/attraction-wat-arun.webp"
         }
       ],
       "foods": [
         {
           "name": "Pad Thai",
           "description": "Hidangan mi beras goreng yang lazim dijual sebagai makanan jalanan dan di kebanyakan restoran di Thailand.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/bangkok/food-pad-thai.webp"
         },
         {
           "name": "Tom Yum Goong",
           "description": "Sejenis sup Thai yang pedas dan masam, biasanya dimasak dengan udang.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/bangkok/food-tom-yum-goong.webp"
         }
       ],
       "tips": [
@@ -1317,29 +1317,29 @@
       "name": "Pattaya",
       "country": "Thailand",
       "description": "Bandar peranginan di Thailand di pantai timur Teluk Thailand, terkenal dengan pantainya.",
-      "image": "/images/empty.png",
+      "image": "/images/guides/pattaya/hero.jpg",
       "attractions": [
         {
           "name": "Sanctuary of Truth",
           "description": "Bangunan yang diperbuat sepenuhnya daripada kayu, dipenuhi arca berasaskan motif tradisional Buddha dan Hindu.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/pattaya/attraction-sanctuary-of-truth.webp"
         },
         {
           "name": "Taman Tropika Nong Nooch",
           "description": "Taman botani dan tarikan pelancong seluas 500 ekar.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/pattaya/attraction-nong-nooch-tropical-garden.webp"
         }
       ],
       "foods": [
         {
           "name": "Som Tum",
           "description": "Salad betik muda yang pedas.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/pattaya/food-som-tum.webp"
         },
         {
           "name": "Makanan Laut",
           "description": "Makanan laut segar dari Teluk Thailand.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/pattaya/food-seafood.webp"
         }
       ],
       "tips": [
@@ -1397,69 +1397,69 @@
       "name": "Cebu",
       "country": "Filipina",
       "description": "Cebu ialah pintu masuk bandar utama ke bahagian tengah Filipina, menggabungkan mercu tanda penjajahan Sepanyol, budaya makanan tempatan yang kuat, infrastruktur bandar yang sesak tetapi praktikal serta akses cepat ke resort Mactan, aktiviti laut dan lawatan sehari ke pulau.",
-      "image": "/images/empty.png",
+      "image": "/images/guides/cebu/hero.jpg",
       "attractions": [
         {
           "name": "Basilica Minore del Santo Nino dan Salib Magellan",
           "description": "Nadi daerah bersejarah Cebu, tempat penghayatan Katolik, ingatan penjajahan dan kunjungan pelawat tanpa henti bertemu dalam kawasan padat. Antara tempat paling jelas untuk memahami kepentingan Cebu dalam sejarah agama Filipina.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/cebu/attraction-basilica-minore-del-santo-nino-and-magellan-s-cross.webp"
         },
         {
           "name": "Kubu San Pedro",
           "description": "Kubu kecil zaman Sepanyol yang mudah dilawati dalam masa kurang sejam, namun masih menerangkan peranan Cebu sebagai pos perdagangan dan penjajahan berkubu melalui tembok, halaman dan pameran kecilnya.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/cebu/attraction-fort-san-pedro.webp"
         },
         {
           "name": "Daerah Parian dan Monumen Warisan Cebu",
           "description": "Kelompok warisan ini menghubungkan sejarah mubaligh, kejiranan pedagang lama dan lapisan sejarah bandar Cebu melalui monumen, muzium rumah pusaka serta jalan bersejarah berdekatan.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/cebu/attraction-parian-district-and-the-heritage-of-cebu-monument.webp"
         },
         {
           "name": "Tinjau Tops dan Tanah Tinggi Busay",
           "description": "Kawasan tinggi di atas kota menawarkan pemandangan luas pusat bandar Cebu yang padat, pelabuhan, selat Mactan dan lampu malam. Ia sangat berbaloi sekitar matahari terbenam dan selepas gelap.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/cebu/attraction-tops-lookout-and-the-busay-highlands.webp"
         },
         {
           "name": "Tugu Peringatan Mactan dan Tepian Air Lapu-Lapu",
           "description": "Persinggahan bersejarah berkaitan Pertempuran Mactan dan tokoh Lapu-Lapu, serta sebahagian daripada kawasan pesisir lebih luas, tempat resort, restoran makanan laut dan lawatan tepi laut memperlihatkan sisi lain Metro Cebu.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/cebu/attraction-mactan-shrine-and-the-lapu-lapu-waterfront.webp"
         },
         {
           "name": "Laluan Jelajah Pulau Mactan",
           "description": "Lawatan bot dan snorkel ke tempat seperti Hilutungan, Nalusuan atau Caohagan menunjukkan bahawa Cebu bukan sekadar percutian bandar. Kawasan metronya menghubungkan terus perjalanan bandar dengan masa menikmati laut tropika.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/cebu/attraction-mactan-island-hopping-routes.webp"
         }
       ],
       "foods": [
         {
           "name": "Lechon Cebu",
           "description": "Hidangan paling terkenal di Cebu menonjolkan kulit rangup, inti beraroma dan daging berperisa kaya. Rasanya sering dianggap lebih kuat daripada lechon gaya Manila, dan kedai paling terkenal boleh kehabisan jualan lebih awal.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/cebu/food-cebu-lechon.webp"
         },
         {
           "name": "Makanan Laut Sutukil",
           "description": "Singkatan bagi sugba, tula dan kilaw, gaya ini membolehkan anda membandingkan makanan laut yang dipanggang, dimasak bersup dan diawet ringan dalam satu hidangan. Antara cara paling praktikal untuk meneroka identiti makanan laut Cebu bersama kumpulan.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/cebu/food-sutukil-seafood.webp"
         },
         {
           "name": "Puso dan Barbeku Jalanan",
           "description": "Puso, nasi dalam bungkusan anyaman yang digantung, ialah antara makanan ruji Cebu yang paling mudah dikenali. Dipadankan dengan daging panggang, ia terasa jauh lebih tempatan di kedai makan sederhana dan deretan gerai barbeku berbanding restoran kemas.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/cebu/food-puso-and-street-barbecue.webp"
         },
         {
           "name": "Malam Hidangan Panggang Larsian",
           "description": "Makan barbeku gaya Larsian menjadikan asap, panas, pemanggang terbuka dan pesanan santai sebahagian daripada pengalaman perjalanan. Tumpuannya lebih kepada menyelami rentak makanan malam Cebu berbanding kehalusan sajian.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/cebu/food-larsian-grilled-nights.webp"
         },
         {
           "name": "Pencuci Mulut Mangga dan Mangga Kering",
           "description": "Cebu antara tempat paling mudah untuk menikmati mangga Filipina dalam pelbagai bentuk, daripada minuman kisar dan kek hingga mangga kering berbungkus yang sesuai dijadikan cenderamata tanpa terasa terlalu biasa.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/cebu/food-mango-desserts-and-dried-mango.webp"
         },
         {
           "name": "Sarapan Danggit dan Silog",
           "description": "Ikan kering rangup, nasi bawang putih dan telur membentuk sarapan yang sangat tempatan, memberikan gambaran kehidupan harian Cebu yang lebih kuat berbanding bufet resort sahaja.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/cebu/food-danggit-and-silog-breakfasts.webp"
         }
       ],
       "tips": [
@@ -1524,69 +1524,69 @@
         {
           "name": "Kiyomizu-dera, Sannenzaka dan Ninenzaka",
           "description": "Laluan Higashiyama klasik ini menggabungkan pelantar kayu kuil di lereng bukit, pemandangan kota, Air Terjun Otowa dan lorong beli-belah berturap batu. Bermula awal menjadikan pengalaman jauh lebih tenang dan memudahkan anda meneruskan perjalanan ke Pagoda Yasaka serta jalan rumah bandar lama.",
-          "image": "/images/kyoto-hero.svg"
+          "image": "/images/guides/kyoto/attraction-kiyomizu-dera-sannenzaka-and-ninenzaka.webp"
         },
         {
           "name": "Fushimi Inari Taisha",
           "description": "Ribuan gerbang torii merah jingga mendaki cerun berhutan Gunung Inari, menghasilkan antara pengalaman visual paling kuat di Kyoto. Bahagian bawah mudah dilawati, tetapi berjalan lebih tinggi segera mengurangkan orang ramai dan menjadikan suasana tempat suci ini jauh lebih terasa.",
-          "image": "/images/kyoto-hero.svg"
+          "image": "/images/guides/kyoto/attraction-fushimi-inari-taisha.webp"
         },
         {
           "name": "Arashiyama, Hutan Buluh dan Jambatan Togetsukyo",
           "description": "Arashiyama wajar dilawati lebih daripada sekadar singgah bergambar kerana laluan buluh, Jambatan Togetsukyo, Sungai Oi, taman Tenryu-ji dan lorong Sagano semuanya berdekatan. Musim bunga sakura dan dedaun musim luruh sangat sibuk, jadi datang pagi dan memilih laluan melalui Taman Kameyama banyak membantu.",
-          "image": "/images/kyoto-hero.svg"
+          "image": "/images/guides/kyoto/attraction-arashiyama-bamboo-grove-and-togetsukyo-bridge.webp"
         },
         {
           "name": "Kinkaku-ji",
           "description": "Dengan nama rasmi Rokuon-ji, Astaka Emas ialah antara pemandangan utama Kyoto utara, dengan dewan relikuari bersalut emas terpantul dalam kolam tamannya. Lawatannya sendiri ringkas, tetapi bas ke sana boleh sesak, jadi menggabungkan kereta api bawah tanah dan bas sering lebih boleh diharap daripada menggunakan satu bas terus.",
-          "image": "/images/kyoto-hero.svg"
+          "image": "/images/guides/kyoto/attraction-kinkaku-ji.webp"
         },
         {
           "name": "Gion, Hanamikoji dan Tempat Suci Yasaka",
           "description": "Jalan rumah teh, muka bangunan kayu, Tempat Suci Yasaka dan laluan Terusan Shirakawa menjadikan kawasan ini antara yang terbaik di Kyoto pada waktu malam. Geiko dan maiko juga bekerja di sini, jadi tingkah laku hormat penting: jangan mengejar orang untuk bergambar atau menganggap lorong persendirian seperti pentas.",
-          "image": "/images/kyoto-hero.svg"
+          "image": "/images/guides/kyoto/attraction-gion-hanamikoji-and-yasaka-shrine.webp"
         },
         {
           "name": "Pasar Nishiki, Teramachi dan Shinkyogoku",
           "description": "Dikenali sebagai dapur Kyoto, Pasar Nishiki menawarkan cara padat untuk memahami bahan tempatan seperti hamo, kelp, jeruk, telur dadar gulung, namafu dan manisan matcha. Makan sambil berjalan tidak digalakkan, jadi gunakan ruang di hadapan atau dalam kedai tempat makanan dibeli.",
-          "image": "/images/kyoto-food.svg"
+          "image": "/images/guides/kyoto/attraction-nishiki-market-teramachi-and-shinkyogoku.webp"
         },
         {
           "name": "Istana Nijo",
           "description": "Istana Warisan Dunia ini menambah unsur politik pada lawatan Kyoto yang banyak tertumpu pada kuil. Istana Ninomaru, hiasan dalaman berlukisan, taman, pintu gerbang, parit dan sejarah Tokugawa memperlihatkan bentuk kuasa berbeza daripada seni bina keagamaan kota.",
-          "image": "/images/kyoto-hero.svg"
+          "image": "/images/guides/kyoto/attraction-nijo-castle.webp"
         }
       ],
       "foods": [
         {
           "name": "Kyo-kaiseki",
           "description": "Masakan Kyoto berbilang sajian yang halus ini menganggap musim, peralatan makan, warna, suhu dan rentak hidangan sebagai satu susunan. Harganya mahal, tetapi ia antara cara paling jelas untuk mengalami estetika dan layanan mesra Kyoto.",
-          "image": "/images/kyoto-food.svg"
+          "image": "/images/guides/kyoto/food-kyo-kaiseki.webp"
         },
         {
           "name": "Obanzai",
           "description": "Masakan rumah gaya Kyoto berasaskan sayur bermusim, tauhu, ikan, hidangan reneh dan lauk kecil. Ia jauh lebih mudah didekati daripada kaiseki serta memberikan gambaran lebih baik tentang budaya makanan tempatan dalam kehidupan harian.",
-          "image": "/images/kyoto-food.svg"
+          "image": "/images/guides/kyoto/food-obanzai.webp"
         },
         {
           "name": "Yudofu dan Shojin Ryori",
           "description": "Tauhu panas dan masakan vegetarian Buddha sangat serasi dengan kawasan Nanzen-ji dan Arashiyama. Daya tarikannya halus: mutu air, kuah kelp, tekstur tauhu dan pemandangan taman sama penting dengan perasa.",
-          "image": "/images/kyoto-food.svg"
+          "image": "/images/guides/kyoto/food-yudofu-and-shojin-ryori.webp"
         },
         {
           "name": "Nishin Soba dan Ramen Kyoto",
           "description": "Nishin soba dengan ikan hering yang direneh manis terasa seperti Kyoto lama, manakala ramen sekitar Ichijoji dan Stesen Kyoto memperlihatkan sisi makanan hariannya yang lebih kaya rasa. Makanan Kyoto paling menarik apabila anda memberi ruang kepada tradisi dan hidangan santai.",
-          "image": "/images/kyoto-food.svg"
+          "image": "/images/guides/kyoto/food-nishin-soba-and-kyoto-ramen.webp"
         },
         {
           "name": "Matcha Uji dan Wagashi",
           "description": "Kyoto dan Uji berdekatan menjadi teras salah satu budaya teh utama Jepun, daripada parfait matcha dan mangkuk upacara teh hingga manisan bermusim halus serta pencuci mulut hojicha. Persinggahan teh yang tenang selepas kuil boleh mengubah rentak seluruh hari.",
-          "image": "/images/kyoto-food.svg"
+          "image": "/images/guides/kyoto/food-uji-matcha-and-wagashi.webp"
         },
         {
           "name": "Tsukemono, Namafu dan Yatsuhashi",
           "description": "Jeruk Kyoto, namafu gluten gandum yang kenyal dan yatsuhashi beraroma kayu manis mudah dicuba secara santai atau dibeli sebagai hadiah. Pasar Nishiki dan ruang makanan gedung serbaneka memudahkan anda membandingkan pilihan.",
-          "image": "/images/kyoto-food.svg"
+          "image": "/images/guides/kyoto/food-tsukemono-namafu-and-yatsuhashi.webp"
         }
       ],
       "tips": [
@@ -1647,74 +1647,74 @@
       "name": "Osaka",
       "country": "Jepun",
       "description": "Osaka menghimpunkan sejarah istana, kehidupan malam penuh neon, terminal kereta api yang besar, kemeriahan pasar dan budaya makanan harian dalam sebuah bandar yang terasa padat tetapi mudah diterokai walaupun dalam lawatan singkat.",
-      "image": "/images/empty.png",
+      "image": "/images/guides/osaka/hero.jpg",
       "attractions": [
         {
           "name": "Muzium Istana Osaka dan Taman Istana Osaka",
           "description": "Sebagai salah satu lambang utama bandar, kawasan istana ini menghubungkan sejarah Toyotomi, kenangan kempen peperangan Osaka, parit yang luas, tembok batu dan menara utama yang dibina semula sebagai muzium serta tempat tinjauan. Kawasan ini lebih sesuai difahami sebagai sebuah daerah lengkap daripada sekadar satu bangunan.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/osaka/attraction-osaka-castle-museum-and-osaka-castle-park.webp"
         },
         {
           "name": "Dotonbori",
           "description": "Jalur hiburan Minami yang paling terkenal di Osaka ini menggabungkan laluan tepi terusan, papan tanda neon gergasi, warisan teater, reka bentuk kedai yang mencuri perhatian dan deretan tempat makan tanpa henti. Tarikannya bukan pada satu mercu tanda, tetapi pada suasana perdagangan Osaka yang begitu meriah.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/osaka/attraction-dotonbori.webp"
         },
         {
           "name": "Universal Studios Japan",
           "description": "Taman tema utama Osaka di Wad Konohana ini terus berkembang sejak dibuka pada 2001. Ia terkenal khususnya dengan permainan bertema filem popular dan kawasan tema besar seperti Super Nintendo World, The Wizarding World of Harry Potter dan Minion Park.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/osaka/attraction-universal-studios-japan.webp"
         },
         {
           "name": "Pasar Kuromon",
           "description": "Arked pasar sepanjang kira-kira 580 meter berhampiran Nipponbashi ini merupakan antara pengenalan terbaik kepada reputasi Osaka sebagai bandar makanan. Makanan laut, buah-buahan, makanan panggang, sushi dan gerai snek terletak berdekatan, walaupun waktu makan tengah hari paling sibuk boleh menjadi sangat sesak.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/osaka/attraction-kuromon-market.webp"
         },
         {
           "name": "Shinsekai dan Menara Tsutenkaku",
           "description": "Berpusat di Tsutenkaku, daerah retro ini mengekalkan imej Osaka yang lebih kasar dan dekat dengan rakyat berbanding kawasan beli-belah kemas di utara. Kedai kushikatsu, papan tanda yang padat, imej Billiken dan suasana malam menjadi tarikan utamanya.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/osaka/attraction-shinsekai-and-tsutenkaku-tower.webp"
         },
         {
           "name": "Balai Cerap Taman Terapung Umeda Sky Building",
           "description": "Mercu tanda utama Kita dengan pemandangan luas bangunan tinggi Umeda dan bahagian bandar di sepanjang Sungai Yodo. Pemandangannya menarik pada siang hari, tetapi paling memuaskan dari lewat petang hingga malam.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/osaka/attraction-umeda-sky-building-floating-garden-observatory.webp"
         },
         {
           "name": "Nakanoshima",
           "description": "Daerah pulau di antara Sungai Dojima dan Tosabori ini menawarkan muzium, seni bina sivik, pemandangan jambatan, laluan tepi air dan kafe yang lebih tenang. Ia antara tempat terbaik untuk merasai sisi pusat Osaka yang lebih damai dan kaya budaya.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/osaka/attraction-nakanoshima.webp"
         }
       ],
       "foods": [
         {
           "name": "Takoyaki",
           "description": "Makanan jalanan harian paling ikonik di Osaka ini bergantung pada perbezaan tekstur: sedikit rangup di luar, cair dan lembut di dalam. Setiap kedai membezakannya melalui adunan, saiz sotong kurita, keseimbangan sos dan cara penyajian akhir.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/osaka/food-takoyaki.webp"
         },
         {
           "name": "Okonomiyaki",
           "description": "Hidangan utama yang menyelerakan di Osaka ini berasaskan adunan yang dimasak di atas plat panas, kubis dan biasanya daging babi, lazimnya dengan asas rasa dashi dan kadangkala ubi keladi untuk kelembutan tambahan. Hidangan ini cukup mengenyangkan sebagai sajian utama, bukan sekadar snek.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/osaka/food-okonomiyaki.webp"
         },
         {
           "name": "Kushikatsu",
           "description": "Daging, makanan laut dan sayur-sayuran dicucuk pada lidi, digoreng rangup dan dihidangkan dalam suasana sangat santai. Shinsekai amat dikaitkan dengannya, dan peraturan tidak mencelup kali kedua ke dalam sos kekal sebahagian daripada pengalaman klasik Osaka.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/osaka/food-kushikatsu.webp"
         },
         {
           "name": "Kitsune Udon",
           "description": "Hidangan mi yang mewakili Osaka ini menggunakan udon lebih lembut dan kuah berperisa ringan, dengan tauhu goreng berperisa di atasnya. Ia pilihan penyeimbang yang baik apabila anda mahukan sesuatu yang lebih ringan daripada hidangan goreng bandar ini.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/osaka/food-kitsune-udon.webp"
         },
         {
           "name": "Sushi Osaka dan Hakozushi",
           "description": "Sushi yang ditekan dalam kotak serta bentuk sushi gaya Osaka yang berkaitan mencerminkan sejarah perdagangan bandar ini dan jelas berbeza daripada sushi Edomae. Ia menambah unsur sejarah dan identiti serantau pada rancangan jelajah makanan Osaka.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/osaka/food-osaka-sushi-and-hakozushi.webp"
         },
         {
           "name": "Butaman",
           "description": "Pau daging babi kukus antara makanan Osaka yang paling praktikal untuk dibawa, sesuai sebagai snek atau hidangan ringkas. Ia memperlihatkan budaya makan harian bandar ini dengan lebih jelas berbanding banyak hidangan restoran yang lebih terkenal.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/osaka/food-butaman.webp"
         }
       ],
       "tips": [
@@ -1775,69 +1775,69 @@
       "name": "Sydney",
       "country": "Australia",
       "description": "Sydney menggabungkan pemandangan pelabuhan terkenal di dunia, perjalanan dengan feri, sejarah awal penjajahan, budaya pantai yang kuat serta suasana makanan yang dibentuk oleh kopi dan sarapan lewat sama seperti makanan laut dan hidangan pelbagai budaya.",
-      "image": "/images/empty.png",
+      "image": "/images/guides/sydney/hero.jpg",
       "attractions": [
         {
           "name": "Sydney Opera House",
           "description": "Mercu tanda utama Sydney ini lebih daripada sekadar tempat bergambar. Bangunannya paling menarik apabila digabungkan dengan tempat tinjauan pelabuhan di sekitarnya. Pengalaman menjadi lebih kaya jika anda menyertai lawatan dalaman atau menonton persembahan daripada hanya berjalan di luarnya.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/sydney/attraction-sydney-opera-house.webp"
         },
         {
           "name": "Circular Quay dan The Rocks",
           "description": "Kawasan ini merupakan nadi pengangkutan pusat Sydney serta antara tempat paling mudah untuk mengenali bandar dengan cepat. Circular Quay menawarkan pemandangan Opera House dan Harbour Bridge serentak, manakala The Rocks menambah jalan zaman awal penjajahan, pub, pasar hujung minggu dan lapisan sejarah yang lebih ketara.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/sydney/attraction-circular-quay-and-the-rocks.webp"
         },
         {
           "name": "Sydney Harbour Bridge dan Pemandangan dari Menara Pylon",
           "description": "Jambatan ini membentuk rupa pelabuhan dan kekal antara unsur visual bandar yang paling menonjol. Walaupun tanpa mendaki keseluruhan jambatan, tempat tinjauan Pylon atau berjalan di pesisir sekitar Milsons Point menjadikan skala dan bentuk pelabuhan jauh lebih terasa.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/sydney/attraction-sydney-harbour-bridge-and-pylon-views.webp"
         },
         {
           "name": "Royal Botanic Garden dan Mrs Macquarie's Chair",
           "description": "Di sinilah anda dapat melihat betapa banyak daya tarikan Sydney datang daripada sudut pandangan dan ruang terbuka, bukan hanya monumen. Laluan taman, pemandangan air dan sudut latar langit klasik bersambung secara semula jadi di sini.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/sydney/attraction-royal-botanic-garden-and-mrs-macquarie-s-chair.webp"
         },
         {
           "name": "Pantai Bondi dan Laluan Pesisir Bondi ke Coogee",
           "description": "Budaya pantai Sydney paling mudah difahami di sini, dengan ombak luncur, laluan di puncak tebing, kolam laut, kafe dan cahaya pagi yang terang. Ia antara cara terbaik untuk menggabungkan lawatan bandar dengan pengalaman pesisir yang sebenar.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/sydney/attraction-bondi-beach-and-the-bondi-to-coogee-coastal-walk.webp"
         },
         {
           "name": "Darling Harbour dan Barangaroo",
           "description": "Bahagian tepi air Sydney yang moden ini sesuai untuk memahami cara bandar mengimbangi rekreasi, pembangunan semula, muzium, restoran dan tarikan mesra keluarga. Ia kurang bersejarah berbanding The Rocks dan lebih menonjolkan kehidupan bandar masa kini.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/sydney/attraction-darling-harbour-and-barangaroo.webp"
         }
       ],
       "foods": [
         {
           "name": "Flat White",
           "description": "Budaya kafe Sydney bukan sekadar tentang kafein, tetapi tentang cara penduduk memulakan pagi. Flat white yang baik ialah sebahagian daripada rentak harian, bukan sekadar pelengkap lawatan.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/sydney/food-flat-white.webp"
         },
         {
           "name": "Sarapan Lewat Gaya Australia",
           "description": "Hidangan telur, roti sourdough, sayuran bermusim dan sajian yang mengutamakan bahan membentuk salah satu kategori makanan harian Sydney yang terbaik. Kafe kejiranan sering menawarkan hidangan yang lebih berkesan dalam ingatan berbanding restoran di zon pelancongan.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/sydney/food-australian-style-brunch.webp"
         },
         {
           "name": "Tiram Batu Sydney dan Makanan Laut",
           "description": "Lokasi Sydney di pelabuhan secara semula jadi menyokong budaya makanan laut yang kuat. Tiram, udang dan ikan yang disediakan dengan baik antara cara paling jelas untuk merasai identiti itu melalui hidangan.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/sydney/food-sydney-rock-oysters-and-seafood.webp"
         },
         {
           "name": "Ikan dan Kentang Goreng",
           "description": "Hidangan ini antara pilihan paling mudah untuk dinikmati bersama perjalanan feri, berjalan di pesisir atau masa di pantai. Di Sydney, ia sering terasa paling sesuai di tepi air berbanding di tengah daerah perniagaan pusat (CBD).",
-          "image": "/images/empty.png"
+          "image": "/images/guides/sydney/food-fish-and-chips.webp"
         },
         {
           "name": "Pai Daging",
           "description": "Sebagai hidangan ringkas klasik Australia, pai daging sesuai dinikmati di antara sesi berjalan atau pada hari yang banyak menggunakan pengangkutan. Ia mencerminkan sisi praktikal makanan tempatan lebih daripada suasana restoran mewah.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/sydney/food-meat-pie.webp"
         },
         {
           "name": "Hidangan Pelbagai Budaya",
           "description": "Antara kekuatan sebenar Sydney ialah hidangan Asia, Timur Tengah, Mediterranean dan Australia moden yang wujud bersama secara semula jadi. Perjalanan Sydney yang menyeronokkan sering merangkumi beberapa tradisi makanan, bukannya satu masakan utama sahaja.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/sydney/food-multicultural-dining.webp"
         }
       ],
       "tips": [
@@ -1897,69 +1897,69 @@
       "name": "Melbourne",
       "country": "Australia",
       "description": "Melbourne ialah bandar yang banyak bergantung pada trem, dengan lorong kecil, kafe, pasar, sukan, institusi seni dan budaya makanan harian yang semakin menyeronokkan apabila anda meluangkan lebih masa mendalami kehidupan bandarnya.",
-      "image": "/images/empty.png",
+      "image": "/images/guides/melbourne/hero.jpg",
       "attractions": [
         {
           "name": "Stesen Flinders Street dan Federation Square",
           "description": "Gabungan ini antara pengenalan paling jelas kepada pusat Melbourne, dengan muka bangunan stesen bersejarah berhadapan salah satu ruang perhimpunan awam terpenting bandar. Ia titik permulaan paling mudah untuk mengenali arah pada lawatan pertama.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/melbourne/attraction-flinders-street-station-and-federation-square.webp"
         },
         {
           "name": "Lorong Kecil dan Arked",
           "description": "Hosier Lane, Degraves Street, Block Arcade dan ruang seumpamanya menunjukkan mengapa Melbourne sering terasa seperti bandar yang kaya dengan butiran kecil berbanding monumen gergasi. Kopi, seni jalanan, kedai kecil dan laluan dalaman bersejarah semuanya memainkan peranan.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/melbourne/attraction-laneways-and-arcades.webp"
         },
         {
           "name": "Pasar Queen Victoria",
           "description": "Sebagai salah satu institusi harian Melbourne yang paling terkenal, pasar ini menawarkan hasil segar, budaya deli, snek, cenderamata dan gambaran jelas tentang rentak kehidupan penduduk. Ia antara tempat terbaik untuk merasai skala serta kepelbagaian Melbourne.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/melbourne/attraction-queen-victoria-market.webp"
         },
         {
           "name": "Southbank dan NGV",
           "description": "Southbank sesuai apabila anda mahukan laluan tepi sungai, restoran, galeri dan gabungan masa dalaman serta luaran yang selesa. Ia antara daerah paling mudah untuk mengisi seluruh petang tanpa terasa tergesa-gesa.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/melbourne/attraction-southbank-and-the-ngv.webp"
         },
         {
           "name": "Royal Botanic Gardens dan Shrine of Remembrance",
           "description": "Kawasan ini memperlahankan rentak bandar dan menawarkan antara gabungan ruang terbuka, seni bina peringatan serta sudut latar langit terbaik di Melbourne. Ia amat berguna untuk menyelang-selikan perjalanan kaki di CBD yang lebih padat.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/melbourne/attraction-royal-botanic-gardens-and-shrine-of-remembrance.webp"
         },
         {
           "name": "Pantai dan Jeti St Kilda",
           "description": "St Kilda menambah suasana pesisir kepada Melbourne, mudah dicapai dengan trem dan mengubah nuansa perjalanan. Laluan tepi laut, kafe, cahaya petang dan rentak lebih santai menjadikannya pilihan baik untuk lawatan separuh hari di luar CBD.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/melbourne/attraction-st-kilda-beach-and-pier.webp"
         }
       ],
       "foods": [
         {
           "name": "Kopi Istimewa dan Flat White",
           "description": "Budaya kafe Melbourne ialah salah satu kekuatan utama bandar, dan kopi di sini sering terasa seperti aktiviti teras, bukan sekadar pelengkap. Flat white, kopi turas dan budaya pemanggang kopi semuanya berbaloi diterokai.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/melbourne/food-specialty-coffee-and-flat-white.webp"
         },
         {
           "name": "Sarapan Lewat Melbourne",
           "description": "Sarapan lewat yang mengutamakan bahan ialah antara pilihan makanan paling boleh diharap di bandar. Telur, bijirin, sayur-sayuran, roti sourdough dan penyajian teliti membentuk gaya hidangan harian yang tersendiri.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/melbourne/food-melbourne-brunch.webp"
         },
         {
           "name": "Pai Daging dan Pastri Gulung Sosej",
           "description": "Makanan bakeri klasik Australia ini menunjukkan sisi praktikal hidangan tempatan dan sangat sesuai pada pagi di pasar atau hari yang banyak menggunakan trem antara kejiranan.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/melbourne/food-meat-pie-and-sausage-roll.webp"
         },
         {
           "name": "Hidangan Itali",
           "description": "Pengaruh Itali yang lama bertapak di Melbourne masih kuat membentuk bandar, menjadikan pasta, piza dan gelato bahagian penting dalam budaya makanan, bukan sekadar satu lagi pilihan import.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/melbourne/food-italian-dining.webp"
         },
         {
           "name": "Mi dan Ladu Asia",
           "description": "Dari Chinatown dan seterusnya, Melbourne menawarkan pelbagai hidangan santai Cina dan Asia Tenggara yang sesuai untuk makan tengah hari ringkas mahupun makan malam lewat. Ia antara gambaran paling jelas tentang sifat bandar yang berbilang budaya.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/melbourne/food-asian-noodles-and-dumplings.webp"
         },
         {
           "name": "Snek Pasar dan Pencuci Mulut",
           "description": "Melbourne sering sesuai dinikmati melalui beberapa persinggahan makan ringkas daripada hidangan lengkap yang besar sahaja. Pasar, bakeri dan kedai pencuci mulut menjadikan cara ini sangat mudah.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/melbourne/food-market-snacks-and-desserts.webp"
         }
       ],
       "tips": [
@@ -2019,69 +2019,69 @@
       "name": "Singapura",
       "country": "Singapura",
       "description": "Singapura menghimpunkan perjalanan MRT yang cekap, pemandangan latar langit futuristik, kejiranan pelbagai budaya yang jelas berbeza serta salah satu budaya makanan harian terbaik dunia dalam sebuah negara kota yang berbaloi dikunjungi walaupun sebentar.",
-      "image": "/images/empty.png",
+      "image": "/images/guides/singapore/hero.jpg",
       "attractions": [
         {
           "name": "Marina Bay dan Kawasan Merlion",
           "description": "Inilah pusat visual Singapura moden, tempat latar langit, laluan persiaran tepi air, hotel utama dan perancangan bandar berskala besar terlihat jelas. Kawasan ini sangat menarik dari lewat petang hingga malam apabila cahaya mengubah suasana teluk.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/singapore/attraction-marina-bay-and-the-merlion-area.webp"
         },
         {
           "name": "Gardens by the Bay",
           "description": "Hanya sedikit tempat memperlihatkan gabungan reka bentuk bandar dan kehijauan terurus Singapura sejelas tempat ini. Supertree, rumah tumbuhan berhawa sejuk dan lokasi di teluk menjadikannya mercu tanda serta gambaran cara bandar ini mahu dilihat.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/singapore/attraction-gardens-by-the-bay.webp"
         },
         {
           "name": "Chinatown",
           "description": "Kuil, rumah kedai, budaya penjaja dan tempat makan baharu semuanya berdekatan di sini. Chinatown antara kejiranan paling mudah untuk memahami kepelbagaian lapisan Singapura di sebalik latar langitnya yang kemas.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/singapore/attraction-chinatown.webp"
         },
         {
           "name": "Kampong Glam dan Masjid Sultan",
           "description": "Daerah ini memberi Singapura suasana yang lebih berlapis dan menonjolkan reka bentuk. Warisan Melayu-Islam, butik, kafe, mural serta jalan seperti Arab Street dan Haji Lane semuanya membentuk kawasan berjalan kaki yang padat.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/singapore/attraction-kampong-glam-and-sultan-mosque.webp"
         },
         {
           "name": "Little India",
           "description": "Warna, haruman, kuil, pasar dan restoran yang padat menjadikannya antara gambaran paling langsung tentang identiti pelbagai budaya Singapura. Suasananya terasa sangat hidup kerana bahagian lain bandar sering kelihatan begitu teratur dan terkawal.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/singapore/attraction-little-india.webp"
         },
         {
           "name": "Taman Botani Singapura",
           "description": "Taman Botani memperlihatkan sisi lain negara kota ini: ruang hijau yang ditata rapi, terasa jauh daripada kepadatan Marina Bay tetapi masih mudah dicapai dari pusat bandar.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/singapore/attraction-singapore-botanic-gardens.webp"
         }
       ],
       "foods": [
         {
           "name": "Nasi Ayam Hainan",
           "description": "Antara hidangan harian penting Singapura, nasi ayam paling sesuai dinikmati sebagai makanan penjaja dan bukannya hidangan mewah. Kuncinya ialah keseimbangan ayam rebus, nasi harum dan sos.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/singapore/food-hainanese-chicken-rice.webp"
         },
         {
           "name": "Laksa",
           "description": "Laksa mencerminkan identiti makanan Singapura yang berlapis melalui santan, rempah, mi dan cita rasa Asia Tenggara yang tersendiri. Ia antara hidangan paling jelas untuk memahami campuran budaya bandar ini.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/singapore/food-laksa.webp"
         },
         {
           "name": "Ketam Cili",
           "description": "Pengalaman makanan laut istimewa yang berasaskan sos manis pedas, ketam dan roti untuk menyerap sosnya. Hidangan ini agak berat, jadi paling sesuai dirancang sebagai makan malam dan bukannya snek santai.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/singapore/food-chili-crab.webp"
         },
         {
           "name": "Sate",
           "description": "Cucukan daging panggang arang dengan kuah kacang ini sangat sesuai pada waktu malam, apabila makan di tempat terbuka dan kemeriahan penjaja atau medan selera menjadi sebahagian daripada tarikannya.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/singapore/food-satay.webp"
         },
         {
           "name": "Roti Bakar Kaya dan Telur Separuh Masak",
           "description": "Ini antara gabungan sarapan Singapura yang paling dikenali dan cara termudah untuk memulakan hari dengan hidangan tempatan tanpa memperlahankan jadual perjalanan.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/singapore/food-kaya-toast-and-soft-boiled-eggs.webp"
         },
         {
           "name": "Makan di Pusat Penjaja",
           "description": "Budaya makanan Singapura lebih banyak dibentuk oleh pusat penjaja itu sendiri berbanding satu hidangan tertentu. Berkongsi beberapa hidangan kecil di satu tempat sering lebih menggambarkan bandar ini daripada mengejar satu restoran yang dianggap terbaik.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/singapore/food-hawker-centre-eating.webp"
         }
       ],
       "tips": [
@@ -2146,69 +2146,69 @@
         {
           "name": "Taipei 101 dan Latar Langit Xinyi",
           "description": "Taipei 101 masih merupakan mercu tanda moden bandar yang paling jelas. Gabungkan balai cerap atau pusat beli-belah di tingkat bawah dengan jalan beli-belah Xinyi berdekatan, Dewan Peringatan Sun Yat-sen dan pemandangan latar langit pada petang untuk gambaran pertama Taipei masa kini yang menarik.",
-          "image": "/images/taipei-hero.svg"
+          "image": "/images/guides/taipei/attraction-taipei-101-and-the-xinyi-skyline.webp"
         },
         {
           "name": "Muzium Istana Negara",
           "description": "Sebagai muzium utama untuk seni Cina dan koleksi diraja, Muzium Istana Negara wajar diberikan masa yang santai, bukan sekadar singgahan ringkas. Ia amat sesuai pada hari panas atau hujan, dan lokasinya di Shilin boleh digabungkan dengan Beitou atau makan malam di pasar malam.",
-          "image": "/images/taipei-hero.svg"
+          "image": "/images/guides/taipei/attraction-national-palace-museum.webp"
         },
         {
           "name": "Kuil Longshan dan Wanhua Lama",
           "description": "Kuil Longshan ialah antara tempat ibadat agama rakyat terpenting Taipei, dengan ukiran terperinci, colok, upacara sembahyang dan sejarah kejiranan dalam sebuah kuil aktif yang sibuk. Bopiliao dan Huaxi Street berdekatan menambah suasana bandar lama.",
-          "image": "/images/taipei-hero.svg"
+          "image": "/images/guides/taipei/attraction-longshan-temple-and-old-wanhua.webp"
         },
         {
           "name": "Ximending dan Ximen Red House",
           "description": "Ximending ialah daerah budaya belia dan perniagaan budaya pop Taipei, paling meriah dari petang hingga lewat malam. Red House menambah tumpuan warisan dan pasar kreatif, manakala jalan sekitarnya sesuai untuk snek, beli-belah dan melihat gelagat orang.",
-          "image": "/images/taipei-hero.svg"
+          "image": "/images/guides/taipei/attraction-ximending-and-ximen-red-house.webp"
         },
         {
           "name": "Dadaocheng dan Dihua Street",
           "description": "Dadaocheng memberikan Taipei rentak warisan yang lebih perlahan melalui rumah kedai dipulihkan, peniaga teh, kedai kain, kuil, laluan tepi sungai, kafe dan kedai kreatif. Ia antara kawasan terbaik untuk melihat bagaimana jalan perdagangan lama digunakan semula tanpa kehilangan suasana tempatannya.",
-          "image": "/images/taipei-hero.svg"
+          "image": "/images/guides/taipei/attraction-dadaocheng-and-dihua-street.webp"
         },
         {
           "name": "Mata Air Panas Beitou dan Kaki Gunung Yangmingshan",
           "description": "Beitou ialah tempat percutian mata air panas paling mudah dicapai dari pusat Taipei, dengan muzium, kolam mandi awam, rumah mandian persendirian dan wap yang naik dari lembah geoterma. Tambahkan Yangmingshan jika anda mahukan lebih banyak bunga, pemandangan gunung berapi atau udara lebih sejuk di atas lembangan.",
-          "image": "/images/taipei-hero.svg"
+          "image": "/images/guides/taipei/attraction-beitou-hot-springs-and-yangmingshan-foothills.webp"
         },
         {
           "name": "Gunung Gajah dan Maokong",
           "description": "Untuk perbezaan pemandangan latar langit dan gunung, daki Xiangshan bagi pemandangan klasik Taipei 101 atau naik Gondola Maokong menuju rumah teh dan bukit hijau. Kedua-duanya menunjukkan betapa cepat Taipei beralih daripada jalan padat kepada alam semula jadi.",
-          "image": "/images/taipei-hero.svg"
+          "image": "/images/guides/taipei/attraction-elephant-mountain-and-maokong.webp"
         }
       ],
       "foods": [
         {
           "name": "Sup Mi Daging Lembu",
           "description": "Taipei mempunyai beratus-ratus kedai mi daging lembu, daripada kaunter tempatan ringkas hingga nama terkenal. Cari kuah rebusan pekat, daging lembut, mi kenyal, sayur jeruk serta keseimbangan antara kekayaan dan kejernihan rasa.",
-          "image": "/images/taipei-food.svg"
+          "image": "/images/guides/taipei/food-beef-noodle-soup.webp"
         },
         {
           "name": "Xiaolongbao",
           "description": "Ladu sup berasal dari Jiangnan tetapi telah menjadi antara hidangan paling dikenali oleh pengunjung Taipei. Versi terbaik lembut dan ringan, dengan kulit nipis, kuah panas serta sentuhan akhir halia dan cuka yang segar.",
-          "image": "/images/taipei-food.svg"
+          "image": "/images/guides/taipei/food-xiaolongbao.webp"
         },
         {
           "name": "Lu Rou Fan",
           "description": "Nasi daging babi rebus ini ringkas, cepat dan sangat tempatan: daging babi cincang atau potong dimasak perlahan dalam sos berasaskan kicap lalu diletakkan di atas nasi, lazimnya dimakan bersama tauhu, telur, sayuran atau sup.",
-          "image": "/images/taipei-food.svg"
+          "image": "/images/guides/taipei/food-lu-rou-fan.webp"
         },
         {
           "name": "Gua Bao dan Lempeng Daun Bawang",
           "description": "Gua bao menggabungkan daging babi rebus, sayur jeruk, serbuk kacang tanah dan daun ketumbar dalam roti kukus lembut. Lempeng daun bawang berlapis pula sesuai sebagai snek santai ketika bergerak antara kejiranan.",
-          "image": "/images/taipei-food.svg"
+          "image": "/images/guides/taipei/food-gua-bao-and-scallion-pancake.webp"
         },
         {
           "name": "Hidangan Klasik Pasar Malam",
           "description": "Telur dadar tiram, roti lada, luwei, tauhu busuk, ayam goreng, bebola keladi dan cucukan panggang menjadikan pasar malam Taipei destinasi yang jauh melangkaui satu hidangan. Datang dengan perut lapar, kongsi pesanan dan biarkan pilihan pasar menentukan hidangan anda.",
-          "image": "/images/taipei-food.svg"
+          "image": "/images/guides/taipei/food-night-market-classics.webp"
         },
         {
           "name": "Teh Boba, Ais Kisar dan Kek Nanas",
           "description": "Hidangan manis Taipei sama penting dengan hidangan savurinya: kedai teh boba yang boleh disesuaikan pesanannya ada di merata tempat, ais kisar mangga atau keladi sesuai ketika cuaca panas, dan kek nanas kekal cenderamata makanan klasik.",
-          "image": "/images/taipei-food.svg"
+          "image": "/images/guides/taipei/food-bubble-tea-shaved-ice-and-pineapple-cake.webp"
         }
       ],
       "tips": [
@@ -2268,69 +2268,69 @@
       "name": "Shanghai",
       "country": "China",
       "description": "Shanghai menghimpunkan sejarah tepi air zaman Bund, latar langit futuristik Lujiazui, lorong bandar lama di sekitar Taman Yuyuan, laluan komersial utama dan budaya makanan harian yang mendalam, diterajui ladu, mi serta cita rasa kaya gaya Jiangnan.",
-      "image": "/images/empty.png",
+      "image": "/images/guides/shanghai/hero.jpg",
       "attractions": [
         {
           "name": "The Bund",
           "description": "Laluan tepi air paling terkenal di Shanghai ini ialah tempat identiti sejarah dan futuristik bandar paling jelas saling berhadapan. Bangunan kewangan zaman penjajahan berderet di satu sisi, manakala latar langit Pudong menjulang di seberang Sungai Huangpu, menjadikannya pengenalan terpantas kepada bandar.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/shanghai/attraction-the-bund.webp"
         },
         {
           "name": "Latar Langit dan Daerah Pemerhatian Lujiazui",
           "description": "Tumpuan menara di Pudong, termasuk bangunan pemerhatian mercu tanda, memberikan Shanghai imej paling moden. Ia mengagumkan pada siang hari, tetapi daerah ini jauh lebih berkesan dalam ingatan apabila dilihat bersama Bund dan sungai selepas gelap.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/shanghai/attraction-lujiazui-skyline-and-observation-district.webp"
         },
         {
           "name": "Taman Yuyuan dan Bazar Bandar Lama",
           "description": "Kawasan ini memperlihatkan Shanghai yang sangat berbeza, berpusat pada reka bentuk taman klasik, kemeriahan perdagangan bandar lama, motif seni bina tradisional dan pejalan kaki yang padat. Ia boleh sesak, tetapi antara cara terbaik untuk mengimbangi reputasi kaca serta keluli Shanghai dengan lapisan bandar yang lebih lama.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/shanghai/attraction-yuyuan-garden-and-the-old-city-bazaar.webp"
         },
         {
           "name": "Jalan Pejalan Kaki Nanjing Road",
           "description": "Sebagai salah satu jalan beli-belah klasik China, Nanjing Road sama penting untuk memahami rentak perdagangan Shanghai seperti membeli barangan tertentu. Gedung serbaneka, lampu, arus orang ramai dan identiti peruncitan bersejarah semuanya bertemu di sini.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/shanghai/attraction-nanjing-road-pedestrian-street.webp"
         },
         {
           "name": "Muzium Shanghai dan People's Square",
           "description": "People's Square ialah antara pusat budaya dan pengangkutan terpenting pusat Shanghai. Muzium Shanghai menambah kedalaman sebenar melalui koleksi utama gangsa purba Cina, seramik, kaligrafi dan bahan warisan lain.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/shanghai/attraction-shanghai-museum-and-people-s-square.webp"
         },
         {
           "name": "Bekas Konsesi Perancis dan Xintiandi",
           "description": "Jalan berbaris pokok, ciri rumah lorong, kafe, butik dan seni bina shikumen yang dipulihkan menjadikan bahagian Shanghai ini terasa lebih hidup serta berlapis berbanding daerah latar langit sahaja. Inilah bahagian bandar yang sering paling berbaloi diterokai perlahan-lahan.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/shanghai/attraction-former-french-concession-and-xintiandi.webp"
         }
       ],
       "foods": [
         {
           "name": "Xiaolongbao",
           "description": "Hidangan paling terkenal Shanghai ini bergantung pada keseimbangan teliti antara kulit nipis, kuah panas dan inti. Terdapat tempat pelancongan terkenal, tetapi sebahagian keseronokannya ialah membandingkan tekstur serta mutu sup di lebih daripada satu kedai.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/shanghai/food-xiaolongbao.webp"
         },
         {
           "name": "Shengjianbao",
           "description": "Pau goreng kuali ini rangup di bawah, lebih lembut di atas dan lebih terasa sebagai makanan harian berbanding xiaolongbao. Ia antara contoh paling jelas budaya sarapan serta snek tempatan Shanghai yang praktikal.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/shanghai/food-shengjianbao.webp"
         },
         {
           "name": "Cong You Ban Mian",
           "description": "Mi minyak daun bawang ialah hidangan Shanghai yang ringkas tetapi sangat bercirikan bandar ini. Ia memperlihatkan kehidupan harian dengan lebih jelas daripada banyak makanan utama terkenal dan sesuai jika anda mahukan makanan tempatan tanpa menjadikan hidangan suatu acara formal.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/shanghai/food-cong-you-ban-mian.webp"
         },
         {
           "name": "Paigu Niangao",
           "description": "Potongan daging babi dengan kuih beras ini terasa lebih sebagai hidangan kehidupan bandar daripada makanan untuk pelancong. Sos manis savuri dan kuih beras kenyal menjadikannya contoh baik cita rasa hidangan keselesaan Shanghai.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/shanghai/food-paigu-niangao.webp"
         },
         {
           "name": "Hongshao Rou",
           "description": "Daging babi rebus merah mencerminkan sisi masakan sekitar Shanghai yang dipengaruhi Jiangnan: lebih kaya, manis dan berkilat. Ia lebih berat daripada snek santai, jadi paling sesuai sebagai hidangan utama dalam sajian lengkap.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/shanghai/food-hongshao-rou.webp"
         },
         {
           "name": "Telur Ketam dan Hidangan Ketam Bermusim",
           "description": "Musim luruh boleh mengubah sepenuhnya jelajah makanan Shanghai melalui telur ketam dan hidangan istimewa bermusim yang berkaitan. Masa lawatan penting, tetapi jika datang pada tempoh yang tepat, ia menjadi antara kenangan makanan terkuat bandar ini.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/shanghai/food-crab-roe-and-seasonal-crab-dishes.webp"
         }
       ],
       "tips": [
@@ -2391,69 +2391,69 @@
       "name": "Hangzhou",
       "country": "China",
       "description": "Hangzhou ialah salah satu destinasi bandar paling anggun di China, menggabungkan pemandangan Tasik Barat, warisan Buddha di Lingyin, budaya teh Longjing, tanah lembap dan rentak bandar yang jauh lebih lembut daripada jangkaan kebanyakan pelawat kali pertama terhadap sebuah metropolis besar.",
-      "image": "/images/empty.png",
+      "image": "/images/guides/hangzhou/hero.jpg",
       "attractions": [
         {
           "name": "Tasik Barat",
           "description": "Tasik Barat bukan sekadar tarikan utama Hangzhou, malah identiti visual bandar ini. Tambak, pavilion, tebing yang dipagari pokok willow, bot dan bukit berlapis paling baik dinikmati secara perlahan dan lebih daripada sekali dalam pencahayaan yang berbeza.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/hangzhou/attraction-west-lake.webp"
         },
         {
           "name": "Kuil Lingyin dan Puncak Feilai",
           "description": "Tempat ini memberikan imbangan rohani dan sejarah yang paling kuat kepada kelembutan tasik. Dewan kuil, laluan berhutan dan ukiran batu menghasilkan suasana yang jauh lebih berat dan berusia daripada gambaran poskadnya.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/hangzhou/attraction-lingyin-temple-and-feilai-peak.webp"
         },
         {
           "name": "Kampung Teh Longjing",
           "description": "Teres teh dan laluan kampung menunjukkan mengapa teh bukan sekadar unsur sampingan di Hangzhou, tetapi salah satu pengalaman perjalanan utamanya. Tempat ini amat bermakna pada musim bunga apabila landskap dan musim teh sama-sama kembali hidup.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/hangzhou/attraction-longjing-tea-village.webp"
         },
         {
           "name": "Taman Tanah Lembap Negara Xixi",
           "description": "Sebagai peringatan bahawa Hangzhou bukan hanya Tasik Barat, Xixi memberikan dimensi ekologi dan perkampungan air yang lebih luas kepada bandar ini. Ia sesuai untuk setengah hari yang santai apabila anda mahukan ruang bernafas dan bukannya satu lagi zon monumen yang padat.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/hangzhou/attraction-xixi-national-wetland-park.webp"
         },
         {
           "name": "Jalan Hefang dan Jalan Diraja Song Selatan",
           "description": "Kawasan bandar lama ini menghimpunkan kedai tradisional, makanan ringan dan suasana berjalan kaki pada waktu malam. Ia paling baik dinikmati sebagai perjalanan santai melalui kejiranan yang berlapis, bukan sekadar lorong cenderamata.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/hangzhou/attraction-hefang-street-and-southern-song-imperial-street.webp"
         },
         {
           "name": "Pagoda Leifeng",
           "description": "Salah satu titik pandang terbaik ke Tasik Barat, terutamanya pada lewat petang dan ketika matahari terbenam. Dari sini, tasik, pinggir bandar dan imej klasik Hangzhou dirangkumkan dalam satu panorama luas.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/hangzhou/attraction-leifeng-pagoda.webp"
         }
       ],
       "foods": [
         {
           "name": "Daging Babi Dongpo",
           "description": "Hidangan paling terkenal di Hangzhou ini berkilat, kaya rasa dan direneh lama, menjadikannya hidangan utama dan bukannya tambahan biasa. Ia paling sesuai dikongsi bersama hidangan yang lebih ringan.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/hangzhou/food-dongpo-pork.webp"
         },
         {
           "name": "Udang Longjing",
           "description": "Hidangan tempatan yang halus ini menggabungkan haruman teh dengan udang yang lembut. Ia merupakan salah satu contoh paling jelas gaya masakan Hangzhou yang elegan.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/hangzhou/food-longjing-shrimp.webp"
         },
         {
           "name": "Ayam Pengemis",
           "description": "Dibungkus dan dimasak perlahan, hidangan klasik ini menawarkan persembahan yang dramatik serta rasa yang benar-benar mendalam. Ia antara hidangan tradisional yang meninggalkan kenangan kuat tentang Hangzhou.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/hangzhou/food-beggar-s-chicken.webp"
         },
         {
           "name": "Pian'erchuan",
           "description": "Sup mi ini ialah salah satu hidangan harian bandar yang paling mudah dinikmati, terutama apabila anda mahukan makanan tempatan yang tidak terlalu formal. Ia membantu memperlihatkan rentak makanan biasa di Hangzhou.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/hangzhou/food-pian-erchuan.webp"
         },
         {
           "name": "Ikan Cuka Tasik Barat",
           "description": "Hidangan tradisional istimewa yang berkait rapat dengan identiti tasik bandar ini. Rasanya mungkin tidak disukai semua orang, tetapi ia kekal sebagai salah satu simbol paling jelas masakan Hangzhou.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/hangzhou/food-west-lake-vinegar-fish.webp"
         },
         {
           "name": "Manisan Teh dan Persinggahan di Rumah Teh",
           "description": "Di Hangzhou, budaya teh hampir sama pentingnya dengan mana-mana hidangan. Berehat di rumah teh yang tenang sambil menikmati teh Longjing dan manisan ringan sering menjadi salah satu pengalaman yang paling mencerminkan bandar ini.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/hangzhou/food-tea-sweets-and-teahouse-stops.webp"
         }
       ],
       "tips": [
@@ -2514,69 +2514,69 @@
       "name": "Suzhou",
       "country": "China",
       "description": "Suzhou ialah salah satu gambaran paling jelas tentang keindahan bandar Jiangnan, tempat taman klasik, terusan, dinding putih dan bumbung gelap, budaya teh yang santai serta makanan tempatan halus bergabung dalam sebuah bandar yang terasa disusun dengan teliti dan bukan sekadar indah.",
-      "image": "/images/empty.png",
+      "image": "/images/guides/suzhou/hero.jpg",
       "attractions": [
         {
           "name": "Taman Humble Administrator",
           "description": "Taman klasik paling terkenal di Suzhou ini bukan hanya tentang tumbuhan, tetapi tentang garis pandangan yang dirancang, pantulan air, tingkap berbingkai dan pergerakan perlahan. Nikmatinya dengan berhenti seketika, bukan tergesa-gesa sebagai lokasi foto pantas.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/suzhou/attraction-humble-administrator-s-garden.webp"
         },
         {
           "name": "Muzium Suzhou",
           "description": "Gabungan kukuh antara seni bina moden dengan koleksi budaya serantau, muzium ini membantu menerangkan bahawa Suzhou lebih daripada sebuah bandar terusan yang cantik. Ia mudah digabungkan dengan kawasan taman berdekatan.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/suzhou/attraction-suzhou-museum.webp"
         },
         {
           "name": "Jalan Pingjiang",
           "description": "Jalan lama di tepi terusan ini memberikan salah satu pengalaman berjalan kaki berpenghuni yang paling anggun di Suzhou. Rumah teh, jambatan, air dan lorong sempit terasa paling menarik dari lewat petang hingga malam.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/suzhou/attraction-pingjiang-road.webp"
         },
         {
           "name": "Jalan Shantang",
           "description": "Daerah terusan yang lebih meriah dengan suasana malam lebih kuat dan aliran pelancong yang lebih jelas. Ia mungkin terasa lebih dipentaskan daripada Pingjiang, tetapi pencahayaan dan pergerakan di tepi air tetap mengesankan.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/suzhou/attraction-shantang-street.webp"
         },
         {
           "name": "Bukit Harimau",
           "description": "Salah satu tapak bersejarah simbolik Suzhou, menggabungkan pagoda condong, pemandangan dari tempat tinggi dan legenda tempatan yang mendalam. Ia menambah ruang terbuka serta kontras menegak kepada perjalanan yang kebanyakannya berpusat pada taman tertutup.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/suzhou/attraction-tiger-hill.webp"
         },
         {
           "name": "Taman Lingering",
           "description": "Salah satu lagi taman agung Suzhou, yang sering terasa lebih padat dan dramatik daripada Taman Humble Administrator. Ia sangat memuaskan bagi pengembara yang mahu memahami reka bentuk taman sebagai satu bentuk seni.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/suzhou/attraction-lingering-garden.webp"
         }
       ],
       "foods": [
         {
           "name": "Sup Mi Gaya Suzhou",
           "description": "Kuah manis-masin dan mi halus menjadikannya salah satu hidangan harian yang paling mudah dinikmati serta paling mencerminkan bandar ini. Hidangan ini mendedahkan rentak Suzhou dengan lebih baik daripada jamuan rasmi.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/suzhou/food-suzhou-style-noodle-soup.webp"
         },
         {
           "name": "Ikan Mandarin Berbentuk Tupai",
           "description": "Ikan dipotong dan digoreng sehingga berbentuk dramatik, kemudian disalut sos cerah. Ia salah satu hidangan Jiangnan paling terkenal dan meninggalkan gambaran visual yang kuat tentang pengalaman makan di Suzhou.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/suzhou/food-squirrel-shaped-mandarin-fish.webp"
         },
         {
           "name": "Daging Babi Reneh Gaya Suzhou",
           "description": "Rasa manis Jiangnan dan kemasan berkilat terserlah dalam hidangan ini, selalunya dengan sifat yang lebih lembut dan halus daripada jangkaan pelawat terhadap hidangan reneh serupa dari timur China.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/suzhou/food-suzhou-style-braised-pork.webp"
         },
         {
           "name": "Ketam Tasik Yangcheng dan Hidangan Telur Ketam",
           "description": "Pada musim luruh yang tepat, ketam menjadi salah satu sebab utama untuk tinggal lebih lama di Suzhou. Waktu kunjungan penting, tetapi hidangan ini boleh mengubah sepenuhnya kenangan makanan sepanjang perjalanan.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/suzhou/food-yangcheng-lake-crab-and-crab-roe-dishes.webp"
         },
         {
           "name": "Kuih Bulan Suzhou dan Pastri Tradisional",
           "description": "Manisan tempatan ini sering mempunyai rasa masin atau lapisan yang kaya sehingga mengejutkan pelawat yang hanya menjangkakan rasa manis. Ia sesuai sebagai kudapan santai ketika minum teh.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/suzhou/food-suzhou-mooncakes-and-traditional-pastries.webp"
         },
         {
           "name": "Teh Biluochun dan Kudapan Teh",
           "description": "Budaya teh menjadi teras identiti pelancongan Suzhou. Berehat dengan teh Biluochun dan manisan ringkas di rumah teh berhampiran terusan atau taman sering menjadi salah satu detik tenang terbaik sepanjang hari.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/suzhou/food-biluochun-tea-and-tea-snacks.webp"
         }
       ],
       "tips": [

@@ -47,6 +47,7 @@ export default function CityDetailContent({
           w="100%"
           h="100%"
           fallbackSrc="/images/empty.png"
+          fallbackStrategy="onError"
         />
         <Box
           position="absolute"
@@ -359,6 +360,7 @@ export default function CityDetailContent({
                   w="100%"
                   objectFit="cover"
                   fallbackSrc="/images/empty.png"
+                  fallbackStrategy="onError"
                 />
                 <Heading size="md" mb={3}>
                   {attraction.name}
@@ -402,6 +404,7 @@ export default function CityDetailContent({
                   w="100%"
                   objectFit="cover"
                   fallbackSrc="/images/empty.png"
+                  fallbackStrategy="onError"
                 />
                 <Heading size="md" mb={3}>
                   {food.name}

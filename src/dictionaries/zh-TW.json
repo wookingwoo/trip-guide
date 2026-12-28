@@ -54,69 +54,69 @@
       "name": "亞庇",
       "country": "馬來西亞",
       "description": "亞庇是婆羅洲沙巴州的首府，也是一座以自然體驗為主的目的地。世界級日落海灘、適合浮潛的島嶼和東南亞最高峰，都能從這裡在一天內抵達。",
-      "image": "/images/empty.png",
+      "image": "/images/guides/kotakinabalu/hero.jpg",
       "attractions": [
         {
           "name": "丹絨亞路海灘",
           "description": "這片棕櫚成蔭的海灘常被列為全球最佳日落觀賞地之一，也是亞庇最具代表性的景象。附近有不少小吃攤，方便把看日落延伸成一整個晚上的活動。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/kotakinabalu/attraction-tanjung-aru-beach.webp"
         },
         {
           "name": "東姑阿都拉曼海洋公園",
           "description": "從哲斯頓港搭快艇約20分鐘即可抵達這座由五個島嶼組成的海洋保護區。馬努幹島、沙比島和加雅島各有略有不同的珊瑚與沙灘組合，很適合串聯成一天的浮潛或潛水行程。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/kotakinabalu/attraction-tunku-abdul-rahman-marine-park.webp"
         },
         {
           "name": "加雅街週日市集",
           "description": "這座擁有百餘年歷史的市集只在週日上午佔滿加雅街。熱帶水果、當地小吃、手工藝品和古董，濃縮呈現了這座城市的日常生活。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/kotakinabalu/attraction-gaya-street-sunday-market.webp"
         },
         {
           "name": "亞庇市立清真寺",
           "description": "這座清真寺彷彿漂浮在人工湖面上，因此常被稱為“水上清真寺”。它比市中心的沙巴州立清真寺小，卻更受拍照遊客歡迎，尤其是黃昏亮燈、倒影映在水面上時。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/kotakinabalu/attraction-kota-kinabalu-city-mosque.webp"
         },
         {
           "name": "訊號山觀景臺",
           "description": "這處免費山頂觀景點離市中心不遠，可俯瞰城市、港口和遠處的南中國海。若想看日落，這裡比丹絨亞路更安靜，也更容易到達。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/kotakinabalu/attraction-signal-hill-observatory-platform.webp"
         },
         {
           "name": "馬裡馬裡文化村",
           "description": "文化村坐落在距市中心約25分鐘車程的叢林中，重現杜順、龍古斯、倫達耶、巴瑤和毛律五個婆羅洲族群的傳統房屋。通常以半日遊方式參觀，內容包括傳統遊戲、取火示範和表演。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/kotakinabalu/attraction-mari-mari-cultural-village.webp"
         },
         {
           "name": "京那巴魯公園（京那巴魯山）",
           "description": "這處聯合國教科文組織世界遺產以京那巴魯山為核心，該山是喜馬拉雅山與新幾內亞之間的最高峰。登頂需提前很久預約許可證和向導，但不登山也能在一天內遊覽公園的植物步道和高地景觀。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/kotakinabalu/attraction-kinabalu-park-mt-kinabalu.webp"
         }
       ],
       "foods": [
         {
           "name": "鬥亞蘭炒麵",
           "description": "這道蛋面起源於附近的鬥亞蘭鎮，以豬肉、海鮮和蔬菜大火翻炒，面條彈牙並帶一點焦香。它被廣泛視為沙巴最具代表性的麵食。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/kotakinabalu/food-tuaran-mee.webp"
         },
         {
           "name": "希納瓦生魚沙拉",
           "description": "這道卡達山—杜順族特色菜常被稱為沙巴版酸橘汁醃魚：新鮮生魚拌入青檸汁、紅蔥頭、辣椒和野芒果籽。酸爽鮮明的風味尤其適合炎熱天氣。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/kotakinabalu/food-hinava.webp"
         },
         {
           "name": "西那勞巴卡斯煙燻野豬肉",
           "description": "這道卡達山—杜順族菜餚把煙燻野豬肉配蔬菜食用，濃鬱煙香與一旁辛辣鮮明的參巴醬形成對比。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/kotakinabalu/food-sinalau-bakas.webp"
         },
         {
           "name": "奶油蝦與鹹蛋黃蟹",
           "description": "亞庇海鮮餐廳以濃鬱奶油醬大火炒蝦，以及裹滿鹹鮮鹹蛋黃醬的螃蟹聞名，兩者都是海濱餐飲區的常見招牌菜。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/kotakinabalu/food-butter-prawns-and-salted-egg-crab.webp"
         },
         {
           "name": "拉托海葡萄",
           "description": "這種海藻入口會像魚子醬一樣爆開，傳統上由巴瑤族製作，只需配參巴醬和青檸，便成了清爽又帶海味的小菜。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/kotakinabalu/food-latok-sea-grapes.webp"
         }
       ],
       "tips": [
@@ -177,69 +177,69 @@
       "name": "斯里巴加灣市",
       "country": "汶萊",
       "description": "汶萊首都斯里巴加灣市把金頂清真寺、全球最大的水上高腳屋聚落和原始雨林匯聚在一座安靜的小城中，至今仍是東南亞遊客最少的首都之一。",
-      "image": "/images/empty.png",
+      "image": "/images/guides/bandarseribegawan/hero.jpg",
       "attractions": [
         {
           "name": "蘇丹奧馬爾·阿里·賽義夫丁清真寺",
           "description": "汶萊最具代表性的清真寺，純金穹頂矗立在海濱，人工湖中還停著一艘皇家駁船。入夜亮燈後，建築倒映水中，格外醒目。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/bandarseribegawan/attraction-sultan-omar-ali-saifuddien-mosque.webp"
         },
         {
           "name": "甘榜亞逸水上村",
           "description": "這是全球最大的水上高腳屋聚落，40多個村莊約有13,000名居民，以總長38公里的木棧道相連。從海濱搭水上計程車只需幾分鐘，便能近距離觀察水上生活。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/bandarseribegawan/attraction-kampong-ayer.webp"
         },
         {
           "name": "傑米清真寺",
           "description": "這座清真寺於1994年建成，以紀念蘇丹登基25週年；29座金色穹頂象徵第29任蘇丹。它是東南亞規模最大的伊斯蘭建築之一。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/bandarseribegawan/attraction-jame-asr-hassanil-bolkiah-mosque.webp"
         },
         {
           "name": "皇家禮儀博物館",
           "description": "這座免費博物館展示皇家文物、加冕御輦，以及各國領導人贈予蘇丹的禮物，讓人得以瞭解君主制度和國家石油財富。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/bandarseribegawan/attraction-royal-regalia-museum.webp"
         },
         {
           "name": "金禧皇冠公園",
           "description": "這座海濱河畔公園是日落時觀賞甘榜亞逸和蘇丹奧馬爾·阿里·賽義夫丁清真寺水中倒影的最佳地點。傍晚會有許多當地人來散步和慢跑。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/bandarseribegawan/attraction-taman-mahkota-jubli-emas-park.webp"
         },
         {
           "name": "基安吉市場",
           "description": "這座河畔濕貨市場就在市中心邊緣，清晨起狹窄通道便擺滿鮮魚、熱帶水果、小吃和手工藝品，是最貼近城市日常生活的去處之一。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/bandarseribegawan/attraction-tamu-kianggeh-market.webp"
         },
         {
           "name": "烏魯淡布隆國家公園",
           "description": "這座原始雨林保護區只能經汶萊分隔在外的淡布隆區抵達，核心體驗包括50米高的樹冠步道，以及搭長舟逆流穿越急灘。這裡展現了市中心看不到的汶萊。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/bandarseribegawan/attraction-ulu-temburong-national-park.webp"
         }
       ],
       "foods": [
         {
           "name": "安布亞（Ambuyat）",
           "description": "汶萊國菜，以西谷椰樹澱粉製成黏稠糊狀，用名為candas的竹叉捲起，再蘸酸香的cacah binjai或參巴峇拉煎等醬料。糊本身味道溫和，醬料與進食儀式則濃縮了汶萊飲食文化。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/bandarseribegawan/food-ambuyat.webp"
         },
         {
           "name": "椰漿飯炸雞（Nasi Katok）",
           "description": "米飯配炸雞和參巴醬，用紙包裹，是汶萊隨處可見的平價主食。名字源自過去顧客夜間點餐時敲打賣家窗戶的動作，馬來語稱katok。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/bandarseribegawan/food-nasi-katok.webp"
         },
         {
           "name": "印尼辣醬炸雞（Ayam Penyet）",
           "description": "炸雞壓扁後配參巴醬、黃瓜和米飯，是一道體現馬來與印度尼西亞烹飪影響的熱門菜。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/bandarseribegawan/food-ayam-penyet.webp"
         },
         {
           "name": "海鮮與多元文化融合菜",
           "description": "沙嗲、咖哩叻沙以及新鮮河魚和海魚等菜餚，把汶萊的馬來、中華與印度風味融合在一起。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/bandarseribegawan/food-seafood-and-multicultural-fusion-dishes.webp"
         },
         {
           "name": "拉茶與南洋咖啡店早餐",
           "description": "拉茶和印度煎餅構成汶萊悠閒的傳統咖啡店早餐文化，最好在正午暑氣到來前享用。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/bandarseribegawan/food-teh-tarik-and-kopitiam-breakfast.webp"
         }
       ],
       "tips": [
@@ -305,69 +305,69 @@
         {
           "name": "淺草寺與仲見世商店街",
           "description": "東京最著名的寺院街區，把古老山門、香火與燈籠，同熱鬧的傳統小吃和紀念品商店街連在一起。",
-          "image": "/images/tokyo-hero.svg"
+          "image": "/images/guides/tokyo/attraction-senso-ji-and-nakamise.webp"
         },
         {
           "name": "明治神宮",
           "description": "這座寬闊的森林神社建築群位於原宿附近，雖處市中心卻出奇寧靜，是體驗東京精神文化一面的最佳地點之一。",
-          "image": "/images/tokyo-hero.svg"
+          "image": "/images/guides/tokyo/attraction-meiji-jingu.webp"
         },
         {
           "name": "澀谷十字路口與中央街",
           "description": "這裡是現代東京街頭活力的象徵：巨型螢幕、年輕人文化、不停流動的人潮、深夜餐飲，以及輕鬆可達的購物場所和觀景臺。",
-          "image": "/images/tokyo-hero.svg"
+          "image": "/images/guides/tokyo/attraction-shibuya-scramble-crossing-and-center-gai.webp"
         },
         {
           "name": "東京晴空塔",
           "description": "這座現代城市地標擁有開闊全景，也集購物與餐飲於一體，並可輕鬆前往淺草周邊較古老的東京東部街區。",
-          "image": "/images/tokyo-hero.svg"
+          "image": "/images/guides/tokyo/attraction-tokyo-skytree.webp"
         },
         {
           "name": "東京迪士尼樂園",
           "description": "這是美國以外第一座迪士尼樂園，位於舞濱的東京迪士尼度假區。園區以經典迪士尼主題園區、巡遊文化，以及東京迪士尼樂園獨有的遊樂設施和演出為核心。",
-          "image": "/images/tokyo-hero.svg"
+          "image": "/images/guides/tokyo/attraction-tokyo-disneyland.webp"
         },
         {
           "name": "東京迪士尼海洋",
           "description": "這是全球唯一以海洋神話與傳說為主題的迪士尼樂園，同樣位於舞濱的東京迪士尼度假區。主題港口、更宏大的氛圍和園區設計，讓它成為日本最獨特的目的地型樂園之一。",
-          "image": "/images/tokyo-hero.svg"
+          "image": "/images/guides/tokyo/attraction-tokyo-disneysea.webp"
         },
         {
           "name": "上野公園與東京國立博物館",
           "description": "這裡是經典文化區，博物館、四季綠意、寺院和當地日常生活匯聚於東京最值得步行探索的區域之一。",
-          "image": "/images/tokyo-hero.svg"
+          "image": "/images/guides/tokyo/attraction-ueno-park-and-the-tokyo-national-museum.webp"
         }
       ],
       "foods": [
         {
           "name": "江戶前壽司",
           "description": "源自江戶時代技法的傳統東京壽司，從快捷立食店到精緻的無選單料理都有。核心在於調味醋飯與細心處理海鮮之間的平衡。",
-          "image": "/images/tokyo-food.svg"
+          "image": "/images/guides/tokyo/food-edomae-sushi.webp"
         },
         {
           "name": "文字燒",
           "description": "東京知名的鐵板麵糊料理，最適合到整條街都專營這道菜的月島品嘗。它有點凌亂，重在分享與樂趣，並非正式料理。",
-          "image": "/images/tokyo-food.svg"
+          "image": "/images/guides/tokyo/food-monjayaki.webp"
         },
         {
           "name": "天婦羅",
           "description": "海鮮和蔬菜輕炸至酥脆，讓食材品質成為主角。無論傳統店還是高階店，東京至今都是日本品嘗天婦羅的最佳地點之一。",
-          "image": "/images/tokyo-food.svg"
+          "image": "/images/guides/tokyo/food-tempura.webp"
         },
         {
           "name": "東京拉麵",
           "description": "城中幾乎匯集所有想得到的風格，經典醬油拉麵和無數街區特色，也使東京成為全球最適合隨性尋味麵食的地方之一。",
-          "image": "/images/tokyo-food.svg"
+          "image": "/images/guides/tokyo/food-tokyo-ramen.webp"
         },
         {
           "name": "深川飯",
           "description": "這道米飯配蛤蜊的傳統下町料理，與東京昔日濱水勞動者街區關系密切，尤其以深川一帶聞名。",
-          "image": "/images/tokyo-food.svg"
+          "image": "/images/guides/tokyo/food-fukagawa-meshi.webp"
         },
         {
           "name": "人形燒與淺草甜點",
           "description": "淺草一帶的小塊海綿蛋糕和老派點心，很適合在各個景點之間隨手品嘗。",
-          "image": "/images/tokyo-food.svg"
+          "image": "/images/guides/tokyo/food-ningyo-yaki-and-asakusa-sweets.webp"
         }
       ],
       "tips": [
@@ -432,54 +432,54 @@
         {
           "name": "大淵笹場茶園",
           "description": "這裡是靜岡拍攝富士山從整齊翠綠茶壟後方升起的最佳地點之一，新茶季的景色尤其醒目。",
-          "image": "/images/fuji-hero.svg"
+          "image": "/images/guides/fuji/attraction-obuchi-sasaba-tea-fields.webp"
         },
         {
           "name": "富士之國田子之浦港公園",
           "description": "這座觀景公園俯瞰田子之浦港、沿海工廠和富士山，展現工業、海洋與高山交織的富士市獨特景觀。",
-          "image": "/images/fuji-hero.svg"
+          "image": "/images/guides/fuji/attraction-fujinokuni-tagonoura-port-park.webp"
         },
         {
           "name": "巖本山公園",
           "description": "這座大型山坡公園以梅花、櫻花、時令花卉和開闊的富士山景觀深受喜愛，很適合安排輕鬆的半日野餐。",
-          "image": "/images/fuji-hero.svg"
+          "image": "/images/guides/fuji/attraction-iwamotoyama-park.webp"
         },
         {
           "name": "富士山與輝夜姬博物館",
           "description": "這座地方博物館介紹富士市歷史、民間傳說、造紙業和日常生活，旁邊就是廣見公園和復原的歷史建築。",
-          "image": "/images/fuji-hero.svg"
+          "image": "/images/guides/fuji/attraction-mt-fuji-and-princess-kaguya-museum.webp"
         },
         {
           "name": "工廠夜景與嶽南電車沿線",
           "description": "日落後，工業區的煙囪、倉庫和鐵路線亮起燈光，形成意外上鏡的景觀，展現城市截然不同的一面。",
-          "image": "/images/fuji-hero.svg"
+          "image": "/images/guides/fuji/attraction-factory-night-view-and-the-gakunan-railway-area.webp"
         }
       ],
       "foods": [
         {
           "name": "鮮吻仔魚蓋飯",
           "description": "田子之浦一帶以吻仔魚聞名，蓋飯鋪上生吻仔魚或略煮過的吻仔魚，是品嘗海岸風味最直接的方式。",
-          "image": "/images/fuji-food.svg"
+          "image": "/images/guides/fuji/food-fresh-shirasu-don.webp"
         },
         {
           "name": "蘸汁拿坡里意麵",
           "description": "富士市最知名的當地B級美食：面條配濃鬱番茄蘸湯，常以起司、蘑菇或當地配料收尾。",
-          "image": "/images/fuji-food.svg"
+          "image": "/images/guides/fuji/food-tsuke-napolitan.webp"
         },
         {
           "name": "櫻花蝦料理",
           "description": "由於鄰近駿河灣，櫻花蝦常被做成什錦炸物、蓋飯和定食，為當地餐飲增添鮮明的駿河風味。",
-          "image": "/images/fuji-food.svg"
+          "image": "/images/guides/fuji/food-sakura-shrimp-dishes.webp"
         },
         {
           "name": "富士茶與茶甜點",
           "description": "茶田是城市景觀的一部分，當地咖啡館也常把這種特色化為綠茶口味的芭菲、霜淇淋和甜點。",
-          "image": "/images/fuji-food.svg"
+          "image": "/images/guides/fuji/food-fuji-tea-and-tea-desserts.webp"
         },
         {
           "name": "富士山湧泉飲品與清酒",
           "description": "經富士山過濾的水塑造了當地飲食文化，從清爽的清酒、柔滑豆腐，到使用格外純凈水源製作的飲品和甜點。",
-          "image": "/images/fuji-food.svg"
+          "image": "/images/guides/fuji/food-mt-fuji-spring-water-drinks-and-sake.webp"
         }
       ],
       "tips": [
@@ -543,54 +543,54 @@
         {
           "name": "駿府城公園",
           "description": "這裡是與德川家康密切相關的舊城遺址，如今護城河、城門、庭園和寬闊草坪，使它成為瞭解昔日駿府並在市中心輕鬆散步的最佳地點之一。",
-          "image": "/images/shizuoka-hero.svg"
+          "image": "/images/guides/shizuoka/attraction-sunpu-castle-park.webp"
         },
         {
           "name": "靜岡淺間神社",
           "description": "這座裝飾華麗的神社建築群位於山腳，以鮮艷朱紅建築，以及與當地精神和政治歷史的深厚聯系聞名。",
-          "image": "/images/shizuoka-hero.svg"
+          "image": "/images/guides/shizuoka/attraction-shizuoka-sengen-shrine.webp"
         },
         {
           "name": "久能山東照宮",
           "description": "可經石階或日本平索道抵達。這座華麗神社供奉德川家康，還能欣賞壯闊海景與清水海岸。",
-          "image": "/images/shizuoka-hero.svg"
+          "image": "/images/guides/shizuoka/attraction-kunozan-toshogu-shrine.webp"
         },
         {
           "name": "日本平夢露臺",
           "description": "這座全景觀景臺以富士山、駿河灣、茶田和清水港的遼闊景色聞名。請在晴朗早晨前往，山景最清晰。",
-          "image": "/images/shizuoka-hero.svg"
+          "image": "/images/guides/shizuoka/attraction-nihondaira-yume-terrace.webp"
         },
         {
           "name": "三保松原",
           "description": "這片著名松林與海岸景觀屬於富士山世界遺產的組成部分。黑松、海風與遠處富士山的組合，是經典靜岡風景。",
-          "image": "/images/shizuoka-hero.svg"
+          "image": "/images/guides/shizuoka/attraction-miho-no-matsubara.webp"
         }
       ],
       "foods": [
         {
           "name": "靜岡關東煮",
           "description": "深色湯底的關東煮，食用時撒魚粉和青海苔，是城市招牌暖心料理，在老派關東煮橫丁品嘗尤其合適。",
-          "image": "/images/shizuoka-food.svg"
+          "image": "/images/guides/shizuoka/food-shizuoka-oden.webp"
         },
         {
           "name": "清水港鮪魚",
           "description": "清水長期以鮪魚聞名，因此這裡的壽司和蓋飯通常格外新鮮，價格也比大城市遊客區合理。",
-          "image": "/images/shizuoka-food.svg"
+          "image": "/images/guides/shizuoka/food-shimizu-port-tuna.webp"
         },
         {
           "name": "櫻花蝦",
           "description": "這種產自駿河灣的粉紅小蝦，在產季常生食、製成什錦炸物或蓋在米飯上。甜美鹹鮮的風味與由比地區關系密切。",
-          "image": "/images/shizuoka-food.svg"
+          "image": "/images/guides/shizuoka/food-sakura-shrimp.webp"
         },
         {
           "name": "吻仔魚",
           "description": "駿河灣周邊的蓋飯、定食和居酒屋菜餚中常見生吻仔魚或略煮的吻仔魚，是當地海岸風味的代表。",
-          "image": "/images/shizuoka-food.svg"
+          "image": "/images/guides/shizuoka/food-whitebait-shirasu.webp"
         },
         {
           "name": "靜岡茶與茶甜點",
           "description": "從雅緻煎茶到抹茶甜點和茶味義式冰淇淋，靜岡茶文化貫穿全城，值得品飲、品嘗並選購。",
-          "image": "/images/shizuoka-food.svg"
+          "image": "/images/guides/shizuoka/food-shizuoka-tea-and-tea-sweets.webp"
         }
       ],
       "tips": [
@@ -654,54 +654,54 @@
         {
           "name": "大通公園",
           "description": "這座公園綿延1.5公里，是札幌冰雪節的主要會場。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/sapporo/attraction-odori-park.webp"
         },
         {
           "name": "札幌啤酒博物館",
           "description": "日本唯一的啤酒博物館，位於一座歷史悠久的紅磚建築內。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/sapporo/attraction-sapporo-beer-museum.webp"
         },
         {
           "name": "薄野",
           "description": "日本三大娛樂區之一，夜生活和餐廳十分熱鬧。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/sapporo/attraction-susukino.webp"
         },
         {
           "name": "北海道神宮",
           "description": "供奉北海道守護神的神社，也以櫻花聞名。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/sapporo/attraction-hokkaido-shrine.webp"
         },
         {
           "name": "白色戀人公園",
           "description": "可參觀著名“白色戀人”餅幹工廠的主題公園。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/sapporo/attraction-shiroi-koibito-park.webp"
         }
       ],
       "foods": [
         {
           "name": "味噌拉麵",
           "description": "札幌是味噌拉麵的發源地。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/sapporo/food-miso-ramen.webp"
         },
         {
           "name": "湯咖哩",
           "description": "以蔬菜和肉類搭配的清爽咖哩風味湯品。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/sapporo/food-soup-curry.webp"
         },
         {
           "name": "成吉思汗烤肉",
           "description": "以烤羊肉和蔬菜為主的北海道代表性鄉土料理。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/sapporo/food-genghis-khan.webp"
         },
         {
           "name": "海鮮蓋飯",
           "description": "米飯上滿滿鋪著新鮮海鮮的蓋飯。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/sapporo/food-kaisendon.webp"
         },
         {
           "name": "霜淇淋",
           "description": "使用新鮮北海道牛奶製成，口感濃鬱順滑。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/sapporo/food-soft-serve-ice-cream.webp"
         }
       ],
       "tips": [
@@ -774,17 +774,17 @@
         {
           "name": "萬神殿",
           "description": "供奉眾神的神殿，也是古羅馬建築傑作。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/rome/attraction-pantheon.webp"
         },
         {
           "name": "梵蒂岡博物館",
           "description": "全球最大的博物館之一，展出歷代教皇收藏的藝術品。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/rome/attraction-vatican-museums.webp"
         },
         {
           "name": "古羅馬廣場",
           "description": "古羅馬政治、經濟和宗教生活的中心。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/rome/attraction-roman-forum.webp"
         }
       ],
       "foods": [
@@ -801,17 +801,17 @@
         {
           "name": "起司胡椒意麵",
           "description": "只用起司和胡椒製成的傳統羅馬意麵。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/rome/food-cacio-e-pepe.webp"
         },
         {
           "name": "羅馬切片披薩",
           "description": "在長方形烤盤中烤制、按片售賣的羅馬式披薩。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/rome/food-pizza-al-taglio.webp"
         },
         {
           "name": "提拉米蘇",
           "description": "以咖啡、馬斯卡彭起司和可可粉製成的經典義大利甜點。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/rome/food-tiramisu.webp"
         }
       ],
       "tips": [
@@ -869,69 +869,69 @@
       "name": "梵蒂岡",
       "country": "梵蒂岡城國",
       "description": "梵蒂岡城國是世界上最小的主權國家，卻匯聚了聖彼得大教堂、梵蒂岡博物館和西斯廷禮拜堂，是歐洲宗教象徵與文藝復興藝術最密集的地方之一。",
-      "image": "/images/empty.png",
+      "image": "/images/guides/vatican/hero.jpg",
       "attractions": [
         {
           "name": "聖彼得大教堂",
           "description": "這座天主教世界的中心教堂先以宏大尺度震撼來訪者，隨後又以內部的雕塑、光線與莊嚴儀式感令人折服。與其匆匆看一眼外觀，更值得留出充足時間參觀內部。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/vatican/attraction-st-peter-s-basilica.webp"
         },
         {
           "name": "聖彼得廣場",
           "description": "貝爾尼尼設計的柱廊讓這座廣場成為建築塑造儀式空間的典範。清晨的寧靜、午後的流動人潮和傍晚的光線，在這裡呈現出截然不同的氛圍。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/vatican/attraction-st-peter-s-square.webp"
         },
         {
           "name": "梵蒂岡博物館",
           "description": "這裡與其說是一座博物館，不如說是一條穿越教皇收藏、雕塑、地圖、長廊和重要繪畫展廳的漫長路線。規模龐大，因此合理分配體力比試圖看遍一切更重要。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/vatican/attraction-vatican-museums.webp"
         },
         {
           "name": "西斯廷禮拜堂",
           "description": "這裡是大多數博物館參觀路線的高潮，現場氣氛比許多遊客預想的更受約束、更莊嚴。入場前瞭解畫作中的宗教影像，會讓短暫的觀賞時間更有意義。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/vatican/attraction-sistine-chapel.webp"
         },
         {
           "name": "聖彼得大教堂穹頂",
           "description": "登頂後可欣賞羅馬最出色的景觀之一，廣場、城市與大教堂的幾何結構在眼前融為一體。樓梯狹窄，攀登頗費力，但這番視角值得付出。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/vatican/attraction-st-peter-s-dome.webp"
         },
         {
           "name": "梵蒂岡墓窟",
           "description": "來到大教堂下方，氣氛變得更安靜、更具虔敬意味。這裡能幫助遊客理解聖彼得大教堂是一處仍在使用的朝聖地，而不只是一座著名古蹟。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/vatican/attraction-vatican-grottoes.webp"
         }
       ],
       "foods": [
         {
           "name": "羅馬式切片披薩",
           "description": "在普拉蒂和博爾戈皮奧一帶，按片售賣的披薩是長時間參觀博物館和大教堂前後最實用的餐食之一。需要快速補充能量又不想耽誤時間時尤其合適。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/vatican/food-roman-pizza-al-taglio.webp"
         },
         {
           "name": "Supplì炸飯團",
           "description": "這種羅馬炸飯團很適合在趕預約、排隊和長途步行之間食用。它並非梵蒂岡特產，卻提醒人們這一帶仍延續著羅馬的日常生活。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/vatican/food-suppli.webp"
         },
         {
           "name": "培根蛋醬義大利麵",
           "description": "參觀聖彼得大教堂或博物館後若想好好吃一頓羅馬午餐，培根蛋醬義大利麵仍是穩妥之選。相比古蹟正旁邊的餐館，普拉蒂一帶通常更安靜。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/vatican/food-carbonara.webp"
         },
         {
           "name": "黑胡椒乳酪義大利麵",
           "description": "這道菜簡單、帶胡椒辛香且極具羅馬特色，適合在漫長觀賞日後想吃本地食物又不願過於飽腹時選擇。梵蒂岡城牆外的街區很常見。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/vatican/food-cacio-e-pepe.webp"
         },
         {
           "name": "意式冰淇淋",
           "description": "在廣場、河畔散步和博物館疲勞之間，吃一份冰淇淋是短暫而有效的休整。梵蒂岡一日遊的站立時間和炎熱程度往往超出預期，短暫休息很重要。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/vatican/food-gelato.webp"
         },
         {
           "name": "Maritozzo奶油麵包配濃縮咖啡",
           "description": "這套羅馬早餐尤其適合清晨入場參觀梵蒂岡。分量輕巧，適合作為一天的開端，在附近社群咖啡吧享用又很有本地風味。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/vatican/food-maritozzo-and-espresso.webp"
         }
       ],
       "tips": [
@@ -992,69 +992,69 @@
       "name": "比薩",
       "country": "義大利",
       "description": "人們很容易把比薩簡化為一座斜塔，但若把它看作一座緊湊的托斯卡納大學城，會發現奇蹟廣場的宏偉、阿諾河畔風光和舒緩的本地節奏依然共存，城市魅力也更加完整。",
-      "image": "/images/empty.png",
+      "image": "/images/guides/pisa/hero.jpg",
       "attractions": [
         {
           "name": "奇蹟廣場",
           "description": "比薩的核心不只有斜塔，而是整片主教座堂建築群：主教座堂、洗禮堂、鐘塔和坎波桑托墓園共同構成宏偉整體。即使短暫停留，也值得繞場慢慢走一圈。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/pisa/attraction-piazza-dei-miracoli.webp"
         },
         {
           "name": "比薩斜塔",
           "description": "斜塔太過知名，幾乎讓人覺得早已熟悉，但親眼所見的傾斜感與大理石細節仍遠勝照片。採用定時入場，因此提前規劃比臨時起意更合適。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/pisa/attraction-leaning-tower-of-pisa.webp"
         },
         {
           "name": "比薩主教座堂與洗禮堂",
           "description": "兩者共同呈現比薩在海上共和國時代的強盛，遠比只看斜塔更完整。建築比例、石雕工藝和室內光線都使它們成為必看之處，而非可有可無的附加專案。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/pisa/attraction-duomo-and-baptistery.webp"
         },
         {
           "name": "坎波桑托紀念墓園",
           "description": "這座有迴廊的狹長墓園讓氣氛從明亮壯觀轉為沉靜深思。若想感受比薩的歷史深度，而不只是給地標拍照，這裡是最佳去處之一。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/pisa/attraction-camposanto-monumentale.webp"
         },
         {
           "name": "騎士廣場",
           "description": "這裡曾是城市政治與制度中心，證明比薩並非只有一個旅遊符號。廣場自然連線大學氛圍，讓市中心呈現更真實的生活氣息。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/pisa/attraction-piazza-dei-cavalieri.webp"
         },
         {
           "name": "阿諾河岸與《全世界》壁畫",
           "description": "沿阿諾河散步並停看凱斯·哈林的壁畫，會補上許多匆忙遊客完全錯過的現代與日常層面。比薩也從這裡重新像一座真實城市，而不只是一組明信片佈景。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/pisa/attraction-lungarni-and-tuttomondo.webp"
         }
       ],
       "foods": [
         {
           "name": "Cecina鷹嘴豆薄餅",
           "description": "這種薄薄的鷹嘴豆餅讓人以快捷樸實的方式嘗到托斯卡納海岸風味，尤其適合緊湊行程。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/pisa/food-cecina.webp"
         },
         {
           "name": "比薩式Bordatino濃湯",
           "description": "這道以玉米粉、豆類和蔬菜為主的鄉土濃湯，在本地小餐館品嘗比在古蹟旁的餐廳更合適。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/pisa/food-bordatino-alla-pisana.webp"
         },
         {
           "name": "比薩式鹽漬鱈魚",
           "description": "這道傳統鹽漬鱈魚反映比薩悠久的海上聯絡，地方特色鮮明卻不會過於厚重，也讓城市與昔日貿易身份重新相連。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/pisa/food-stoccafisso-alla-pisana.webp"
         },
         {
           "name": "托斯卡納冷切肉與佩科裡諾乳酪",
           "description": "簡單的醃肉乳酪拼盤往往比正式的目的地餐飲更適合比薩。想配著葡萄酒和交談放慢一天節奏時尤其合適。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/pisa/food-tuscan-salumi-and-pecorino.webp"
         },
         {
           "name": "野豬肉寬麵",
           "description": "這道濃鬱的野豬肉義大利麵屬於整個托斯卡納而非比薩獨有，卻仍是本地區最令人滿足的正餐之一。離開最繁忙的古蹟周邊後品嘗效果最佳。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/pisa/food-pappardelle-al-cinghiale.webp"
         },
         {
           "name": "Torta co' Bischeri傳統餡餅",
           "description": "這款本地傳統甜點帶有可可、堅果和香料風味，比普通冰淇淋更能為比薩之行畫上獨特甜蜜的句點，尤其適合在悠閒午後配咖啡享用。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/pisa/food-torta-co-bischeri.webp"
         }
       ],
       "tips": [
@@ -1114,69 +1114,69 @@
       "name": "佛羅倫斯",
       "country": "義大利",
       "description": "佛羅倫斯是歐洲最適合步行遊覽的偉大城市之一。文藝復興藝術與建築、佔據天際線的大教堂穹頂、阿諾河與奧爾特拉諾，以及濃鬱的托斯卡納飲食文化，都匯聚在格外緊湊的歷史核心區內。",
-      "image": "/images/empty.png",
+      "image": "/images/guides/florence/hero.jpg",
       "attractions": [
         {
           "name": "主教座堂廣場與聖母百花大教堂",
           "description": "對許多遊客而言，這裡一眼便定義了佛羅倫斯：大教堂、洗禮堂和喬托鐘樓密集坐落在一片仍顯莊嚴的空間中。值得從周圍小巷反覆換角度欣賞，而不只是正面匆匆一瞥。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/florence/attraction-piazza-del-duomo-and-santa-maria-del-fiore.webp"
         },
         {
           "name": "烏菲茲美術館",
           "description": "這裡是深入理解文藝復興繪畫的核心場所之一。館藏分量極重，與其從一間展廳沖到下一間，控制節奏、集中注意力更重要。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/florence/attraction-uffizi-gallery.webp"
         },
         {
           "name": "老橋",
           "description": "它不只是一座美麗上鏡的橋，也是連線佛羅倫斯莊嚴市中心與河南岸生活街區的關鍵過渡。正午最擁擠，把它納入一段更長的步行路線會好得多。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/florence/attraction-ponte-vecchio.webp"
         },
         {
           "name": "奧爾特拉諾與聖靈廣場",
           "description": "工坊、酒吧、社群廣場和更親切的尺度，從這裡開始平衡佛羅倫斯博物館密集的形象。哪怕只在此度過一個夜晚，也會改變對整座城市的感受。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/florence/attraction-oltrarno-and-santo-spirito.webp"
         },
         {
           "name": "領主廣場與舊宮",
           "description": "這裡自然交疊著市政歷史與戶外雕塑，前往烏菲茲和大教堂區都很方便，無論明亮白晝還是入夜後都適合到訪。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/florence/attraction-piazza-della-signoria-and-palazzo-vecchio.webp"
         },
         {
           "name": "米開朗琪羅廣場",
           "description": "這是一次看清整個佛羅倫斯天際線的經典全景觀景臺。日落聞名遐邇，但稍早到達通常能更好兼顧空間與光線。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/florence/attraction-piazzale-michelangelo.webp"
         }
       ],
       "foods": [
         {
           "name": "佛羅倫斯牛排",
           "description": "這道招牌牛排不是隨便吃吃的一餐，而是旅程中的重要安排。最適合多人分享，並把它當作一頓正式晚餐的主角。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/florence/food-bistecca-alla-fiorentina.webp"
         },
         {
           "name": "Ribollita托斯卡納麵包蔬菜湯",
           "description": "這道蔬菜麵包湯比華麗餐廳菜餚更能體現佛羅倫斯深厚的托斯卡納本色，天氣較涼時尤其令人滿足。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/florence/food-ribollita.webp"
         },
         {
           "name": "番茄麵包湯",
           "description": "口感柔軟、番茄味濃鬱而溫暖，是往返教堂和博物館之間想吃本地菜又不想太飽時很好的午餐選擇。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/florence/food-pappa-al-pomodoro.webp"
         },
         {
           "name": "Lampredotto牛肚包",
           "description": "這種佛羅倫斯經典街頭三明治，讓城市在正式托斯卡納晚餐之外擁有日常飲食個性。即使起初猶豫的遊客，往往也會留下比預期更鮮明的記憶。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/florence/food-lampredotto.webp"
         },
         {
           "name": "Schiacciata夾餡麵包",
           "description": "鹹香的托斯卡納麵包夾入醃肉、乳酪或蔬菜，是長時間步行日最實用的餐食之一。隨處可見，但值得仔細挑選。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/florence/food-schiacciata-sandwiches.webp"
         },
         {
           "name": "Cantucci杏仁脆餅配聖酒或意式冰淇淋",
           "description": "無論想在晚餐後享用傳統甜點搭配，還是夜間散步時吃得輕鬆些，它們都能為一天畫上很有托斯卡納風味的句點。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/florence/food-cantucci-with-vin-santo-or-gelato.webp"
         }
       ],
       "tips": [
@@ -1237,29 +1237,29 @@
       "name": "曼谷",
       "country": "泰國",
       "description": "泰國充滿活力的首都，以華美的神殿和熱鬧的街頭生活聞名。",
-      "image": "/images/empty.png",
+      "image": "/images/guides/bangkok/hero.jpg",
       "attractions": [
         {
           "name": "曼谷大皇宮",
           "description": "位於泰國曼谷市中心的建築群，曾是暹羅國王的正式居所。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/bangkok/attraction-grand-palace.webp"
         },
         {
           "name": "鄭王廟",
           "description": "又稱黎明寺，是一座位於泰國曼谷曼谷艾區、昭披耶河西岸吞武里一側的佛教寺廟。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/bangkok/attraction-wat-arun.webp"
         }
       ],
       "foods": [
         {
           "name": "泰式炒河粉",
           "description": "一種炒制米粉料理，在泰國常作為街頭小吃，也可在大多數餐廳吃到。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/bangkok/food-pad-thai.webp"
         },
         {
           "name": "冬陰功湯",
           "description": "一種酸辣泰式湯品，通常以蝦烹製。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/bangkok/food-tom-yum-goong.webp"
         }
       ],
       "tips": [
@@ -1317,29 +1317,29 @@
       "name": "芭達雅",
       "country": "泰國",
       "description": "泰國灣東岸的一座度假城市，以海灘聞名。",
-      "image": "/images/empty.png",
+      "image": "/images/guides/pattaya/hero.jpg",
       "attractions": [
         {
           "name": "真理寺",
           "description": "一座完全以木材建造的建築，遍佈取材於傳統佛教和印度教主題的雕刻。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/pattaya/attraction-sanctuary-of-truth.webp"
         },
         {
           "name": "東芭樂園",
           "description": "一座佔地500英畝的植物園和旅遊景點。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/pattaya/attraction-nong-nooch-tropical-garden.webp"
         }
       ],
       "foods": [
         {
           "name": "青木瓜沙拉",
           "description": "一道辛辣的青木瓜沙拉。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/pattaya/food-som-tum.webp"
         },
         {
           "name": "海鮮",
           "description": "來自泰國灣的新鮮海鮮。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/pattaya/food-seafood.webp"
         }
       ],
       "tips": [
@@ -1397,69 +1397,69 @@
       "name": "宿霧",
       "country": "菲律賓",
       "description": "宿霧是通往菲律賓中部的主要城市門戶，兼有西班牙殖民時期地標、深厚本地飲食文化、擁堵卻實用的城市基礎設施，並能快速前往麥克坦島度假村、海上活動和海島一日遊。",
-      "image": "/images/empty.png",
+      "image": "/images/guides/cebu/hero.jpg",
       "attractions": [
         {
           "name": "聖嬰聖殿與麥哲倫十字架",
           "description": "這是宿霧歷史區的核心，天主教信仰、殖民記憶和持續不斷的遊客活動在緊湊區域內交疊。若想理解宿霧為何在菲律賓宗教史上如此重要，這裡是最直觀的地方之一。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/cebu/attraction-basilica-minore-del-santo-nino-and-magellan-s-cross.webp"
         },
         {
           "name": "聖佩德羅堡",
           "description": "這座緊湊的西班牙時代堡壘不到一小時即可參觀完畢，卻仍透過城牆、庭院和小型展覽，清楚說明宿霧作為防禦型貿易與殖民據點的角色。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/cebu/attraction-fort-san-pedro.webp"
         },
         {
           "name": "帕裡安區與宿霧遺產紀念碑",
           "description": "這片文化遺產群透過紀念碑、祖屋博物館和附近歷史街道，把傳教歷史、昔日商人街區與宿霧層層累積的城市過去連線起來。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/cebu/attraction-parian-district-and-the-heritage-of-cebu-monument.webp"
         },
         {
           "name": "Tops觀景臺與布賽高地",
           "description": "城市上方的高地可俯瞰宿霧密集城區、港口、麥克坦海峽和夜間燈火，日落前後及入夜後尤其值得前往。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/cebu/attraction-tops-lookout-and-the-busay-highlands.webp"
         },
         {
           "name": "麥克坦紀念碑與拉普拉普海濱",
           "description": "這裡既是與麥克坦戰役及拉普拉普人物相關的歷史景點，也屬於更廣闊的沿海區域；度假村、海鮮餐廳和海濱遊覽呈現宿霧都會區的另一面。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/cebu/attraction-mactan-shrine-and-the-lapu-lapu-waterfront.webp"
         },
         {
           "name": "麥克坦跳島路線",
           "description": "乘船浮潛前往希魯東岸、納盧蘇安或卡奧哈甘等地，會讓人清楚看到宿霧不只是一段城市旅行。都會區直接連線城市體驗與熱帶海洋時光。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/cebu/attraction-mactan-island-hopping-routes.webp"
         }
       ],
       "foods": [
         {
           "name": "宿霧烤乳豬",
           "description": "宿霧最著名的菜餚以酥脆外皮、芳香填料和濃鬱調味的肉為特色。它通常被認為比馬尼拉風格烤乳豬味道更強烈，最知名的店家可能很早售罄。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/cebu/food-cebu-lechon.webp"
         },
         {
           "name": "Sutukil海鮮",
           "description": "名稱是sugba、tula和kilaw的縮寫，可在一餐中比較燒烤、湯煮和輕醃等海鮮做法。這是結伴探索宿霧海鮮特色最實用的方式之一。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/cebu/food-sutukil-seafood.webp"
         },
         {
           "name": "Puso吊米飯與街頭燒烤",
           "description": "用葉片編織包裹的吊米飯Puso，是宿霧最具辨識度的主食之一。搭配烤肉時，在簡單食肆和燒烤街吃比精緻餐廳更有本地味道。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/cebu/food-puso-and-street-barbecue.webp"
         },
         {
           "name": "Larsian燒烤夜",
           "description": "Larsian風格燒烤把煙霧、熱氣、開放式烤爐和隨意點餐都變成旅行體驗的一部分。重點不在精緻，而在融入宿霧夜間飲食節奏。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/cebu/food-larsian-grilled-nights.webp"
         },
         {
           "name": "芒果甜點與芒果乾",
           "description": "宿霧很適合品嘗菲律賓芒果的各種形式，從冰沙、蛋糕到袋裝芒果乾；後者是顯而易見卻不顯普通的伴手禮。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/cebu/food-mango-desserts-and-dried-mango.webp"
         },
         {
           "name": "Danggit魚乾與Silog早餐",
           "description": "酥脆魚乾、蒜香米飯和雞蛋組成極具本地特色的早餐，比單吃度假村自助餐更能體會宿霧日常。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/cebu/food-danggit-and-silog-breakfasts.webp"
         }
       ],
       "tips": [
@@ -1524,69 +1524,69 @@
         {
           "name": "清水寺、三年坂與二年坂",
           "description": "這條經典東山路線串聯清水寺山坡上的木造舞臺、市景、音羽瀑布和石板購物街。早點出發會安靜得多，也方便自然續行至八坂塔與老町屋街道。",
-          "image": "/images/kyoto-hero.svg"
+          "image": "/images/guides/kyoto/attraction-kiyomizu-dera-sannenzaka-and-ninenzaka.webp"
         },
         {
           "name": "伏見稻荷大社",
           "description": "數千座朱紅鳥居沿稻荷山林坡向上延伸，造就京都最鮮明的視覺體驗之一。山腳段可輕鬆淺嘗，繼續往高處走則人群很快減少，神社氛圍也更濃。",
-          "image": "/images/kyoto-hero.svg"
+          "image": "/images/guides/kyoto/attraction-fushimi-inari-taisha.webp"
         },
         {
           "name": "嵐山、竹林小徑與渡月橋",
           "description": "嵐山不應只是匆匆拍照的一站，因為竹徑、渡月橋、大堰川、天龍寺庭園和嵯峨野小巷都相距不遠。櫻花與紅葉季非常擁擠，清晨到訪並規劃經過龜山公園的路線會很有幫助。",
-          "image": "/images/kyoto-hero.svg"
+          "image": "/images/guides/kyoto/attraction-arashiyama-bamboo-grove-and-togetsukyo-bridge.webp"
         },
         {
           "name": "金閣寺",
           "description": "正式名稱為鹿苑寺，金閣是京都北部代表性景觀，貼金舍利殿倒映在池泉庭園中。參觀本身緊湊，但公車可能擁擠，地下鐵加公車往往比全程乘一班直達公車更可靠。",
-          "image": "/images/kyoto-hero.svg"
+          "image": "/images/guides/kyoto/attraction-kinkaku-ji.webp"
         },
         {
           "name": "祇園、花見小路與八坂神社",
           "description": "茶屋街、木造外牆、八坂神社和白川沿岸步道，讓這裡成為京都最適合夜間漫步的區域之一。這裡也是藝伎與舞伎工作的街區，請尊重當地生活：不要追著拍照，也別把私人巷道當作舞臺。",
-          "image": "/images/kyoto-hero.svg"
+          "image": "/images/guides/kyoto/attraction-gion-hanamikoji-and-yasaka-shrine.webp"
         },
         {
           "name": "錦市場、寺町與新京極",
           "description": "錦市場素有“京都廚房”之稱，可集中認識海鰻、昆布、漬物、玉子燒、生麩和抹茶甜點等本地食材。不提倡邊走邊吃，應在購買店鋪門前或店內空間食用。",
-          "image": "/images/kyoto-food.svg"
+          "image": "/images/guides/kyoto/attraction-nishiki-market-teramachi-and-shinkyogoku.webp"
         },
         {
           "name": "二條城",
           "description": "這座世界遺產城堡為寺院密集的京都旅程補上政治層面。二之丸御殿、彩繪內飾、庭園、城門、護城河和德川歷史，呈現出不同於宗教建築的權力形式。",
-          "image": "/images/kyoto-hero.svg"
+          "image": "/images/guides/kyoto/attraction-nijo-castle.webp"
         }
       ],
       "foods": [
         {
           "name": "京懷石",
           "description": "京都精緻的多道式料理把季節、器皿、色彩、溫度和上菜節奏視為一件完整作品。價格昂貴，卻是體驗京都美學與待客之道最直接的方式之一。",
-          "image": "/images/kyoto-food.svg"
+          "image": "/images/guides/kyoto/food-kyo-kaiseki.webp"
         },
         {
           "name": "京都家常菜（Obanzai）",
           "description": "以當季蔬菜、豆腐、魚、燉煮料理和小菜組成的京都家常味。比懷石更平易近人，也更能體會本地日常飲食文化如何運作。",
-          "image": "/images/kyoto-food.svg"
+          "image": "/images/guides/kyoto/food-obanzai.webp"
         },
         {
           "name": "湯豆腐與精進料理",
           "description": "熱豆腐和佛教素食料理在南禪寺與嵐山周邊格外自然。魅力含蓄而安靜：水質、昆布高湯、豆腐口感和庭園景色與調味同等重要。",
-          "image": "/images/kyoto-food.svg"
+          "image": "/images/guides/kyoto/food-yudofu-and-shojin-ryori.webp"
         },
         {
           "name": "鯡魚蕎麥麵與京都拉麵",
           "description": "鋪上甜煮鯡魚的蕎麥麵充滿古都風情，一乘寺和京都站周邊的拉麵則展現城市濃鬱的日常一面。傳統料理與隨意餐食都留出空間，最能吃懂京都。",
-          "image": "/images/kyoto-food.svg"
+          "image": "/images/guides/kyoto/food-nishin-soba-and-kyoto-ramen.webp"
         },
         {
           "name": "宇治抹茶與和菓子",
           "description": "京都和附近宇治共同支撐日本最重要的茶文化之一，從抹茶芭菲、茶道中的茶碗，到細膩時令和菓子及焙茶甜點都值得嘗試。寺院參觀後安靜喝茶，能改變整天節奏。",
-          "image": "/images/kyoto-food.svg"
+          "image": "/images/guides/kyoto/food-uji-matcha-and-wagashi.webp"
         },
         {
           "name": "漬物、生麩與八橋",
           "description": "京都醬菜、柔韌的小麥麵筋生麩和帶肉桂香的八橋，都適合隨意品嘗或買作禮物。錦市場與百貨地下食品賣場便於比較選購。",
-          "image": "/images/kyoto-food.svg"
+          "image": "/images/guides/kyoto/food-tsukemono-namafu-and-yatsuhashi.webp"
         }
       ],
       "tips": [
@@ -1647,74 +1647,74 @@
       "name": "大阪",
       "country": "日本",
       "description": "大阪把城郭歷史、霓虹閃耀的夜生活、巨型鐵路樞紐、市場活力和日常飲食文化濃縮在一座城市裡；這裡雖顯密集，卻出乎意料地適合短途遊覽。",
-      "image": "/images/empty.png",
+      "image": "/images/guides/osaka/hero.jpg",
       "attractions": [
         {
           "name": "大阪城天守閣與大阪城公園",
           "description": "作為城市最鮮明的象徵之一，大阪城一帶串聯起豐臣氏歷史、大阪之陣的記憶、寬闊護城河、石垣，以及如今作為博物館和觀景點使用的復建天守閣。這裡更適合被當作一個完整街區，而非單獨一棟建築來理解。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/osaka/attraction-osaka-castle-museum-and-osaka-castle-park.webp"
         },
         {
           "name": "道頓堀",
           "description": "大阪最著名的南區娛樂街融合運河沿岸步道、巨型霓虹招牌、劇場傳統、誇張的店面設計和密集不間斷的餐飲選擇。重點並非某一處地標，而是全方位感受大阪高昂的商業活力。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/osaka/attraction-dotonbori.webp"
         },
         {
           "name": "日本環球影城",
           "description": "這座位於此花區的大型主題樂園自2001年開園以來不斷發展，尤其以大片主題遊樂設施和大型園區聞名，包括超級任天堂世界、哈利·波特魔法世界和小黃人樂園。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/osaka/attraction-universal-studios-japan.webp"
         },
         {
           "name": "黑門市場",
           "description": "這條位於日本橋附近、長約580米的市場街，是認識大阪“美食之城”名聲最直接的地方之一。海鮮、水果、燒烤、壽司和小吃攤集中在一起，不過午餐高峰時會非常擁擠。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/osaka/attraction-kuromon-market.webp"
         },
         {
           "name": "新世界與通天閣",
           "description": "這片以通天閣為中心的復古街區，保留著比北部精緻購物區更粗獷、更平民化的大阪形象。炸串店、密集招牌、比利肯福神形象和夜間氛圍是主要看點。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/osaka/attraction-shinsekai-and-tsutenkaku-tower.webp"
         },
         {
           "name": "梅田藍天大廈空中庭園展望臺",
           "description": "這是北區的重要地標，可廣覽梅田高樓群和城市澱川一側。白天也適合參觀，但從傍晚到入夜的景色最令人滿足。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/osaka/attraction-umeda-sky-building-floating-garden-observatory.webp"
         },
         {
           "name": "中之島",
           "description": "堂島川與土佐堀川之間的島區彙集博物館、市政建築、橋景、濱水步道和安靜的咖啡館，是體驗大阪市中心較為寧靜且富有人文氣息一面的最佳地點之一。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/osaka/attraction-nakanoshima.webp"
         }
       ],
       "foods": [
         {
           "name": "章魚燒",
           "description": "大阪最具代表性的日常街頭小吃講究反差：外皮微脆、內裡柔軟滾燙，各家店會在麵糊、章魚大小、醬汁平衡和收尾配料上展現差異。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/osaka/food-takoyaki.webp"
         },
         {
           "name": "大阪燒",
           "description": "這道大阪家常美食以鐵板煎制的麵糊、捲心菜和通常會加入的豬肉為核心，底味常來自高湯，有時加入山藥增添柔軟口感。它分量紮實，足以作為正餐，而不只是小吃。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/osaka/food-okonomiyaki.webp"
         },
         {
           "name": "炸串",
           "description": "將肉類、海鮮和蔬菜穿串炸至酥脆，在輕鬆隨意的環境中享用。新世界尤其以炸串聞名，而醬汁“不可重複蘸取”的規矩也是經典大阪體驗的一部分。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/osaka/food-kushikatsu.webp"
         },
         {
           "name": "豆皮烏冬麵",
           "description": "這道代表性大阪麵食使用較軟的烏冬和溫和清爽的湯底，再鋪上調味炸豆腐。想從城裡偏油重的炸物中換換口味時，它是很好的選擇。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/osaka/food-kitsune-udon.webp"
         },
         {
           "name": "大阪壽司與箱壽司",
           "description": "壓制的箱壽司及相關大阪風格壽司反映了城市的商業歷史，與江戶前壽司明顯不同，也為大阪美食行程增添歷史和地域色彩。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/osaka/food-osaka-sushi-and-hakozushi.webp"
         },
         {
           "name": "豬肉包",
           "description": "豬肉蒸包是大阪最實用的即買即走食品之一，介於點心與簡餐之間。相比許多更有名的餐館菜餚，它更能體現這座城市的日常飲食文化。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/osaka/food-butaman.webp"
         }
       ],
       "tips": [
@@ -1775,69 +1775,69 @@
       "name": "雪梨",
       "country": "澳洲",
       "description": "雪梨融合世界聞名的海港風光、以渡輪為特色的交通、早期殖民歷史、濃厚海灘文化，以及同樣由咖啡、早午餐、海鮮和多元餐飲塑造的美食版圖。",
-      "image": "/images/empty.png",
+      "image": "/images/guides/sydney/hero.jpg",
       "attractions": [
         {
           "name": "雪梨歌劇院",
           "description": "雪梨最具代表性的地標不只是拍照點。把建築與周邊海港觀景位置結合最為理想；若加入內部導覽或觀看演出，而非只繞外部一圈，體驗會豐富許多。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/sydney/attraction-sydney-opera-house.webp"
         },
         {
           "name": "環形碼頭與岩石區",
           "description": "這裡既是雪梨市中心的交通核心，也是快速理解這座城市最容易的地點之一。環形碼頭可同時看到歌劇院和海港大橋，岩石區則增添早期殖民街道、酒吧、週末市集和更深的歷史層次。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/sydney/attraction-circular-quay-and-the-rocks.webp"
         },
         {
           "name": "雪梨海港大橋與橋塔景觀",
           "description": "大橋定義了海港格局，也是城內最醒目的視覺錨點之一。即使不參加完整攀橋，前往橋塔瞭望臺或米爾遜角附近濱水步道，也能更真切地感受海港的尺度與形態。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/sydney/attraction-sydney-harbour-bridge-and-pylon-views.webp"
         },
         {
           "name": "皇家植物園與麥考利夫人座椅",
           "description": "這裡最能說明雪梨的魅力有多少來自視角與開闊空間，而不只是紀念建築。園中漫步、水景和經典天際線角度在此自然連成一體。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/sydney/attraction-royal-botanic-garden-and-mrs-macquarie-s-chair.webp"
         },
         {
           "name": "邦迪海灘與邦迪至庫吉海岸步道",
           "description": "衝浪、懸崖步道、海水泳池、咖啡館和明亮晨光匯聚於此，是理解雪梨海灘文化最直接的地方，也是把城市旅行與真實海岸感受結合起來的最佳方式之一。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/sydney/attraction-bondi-beach-and-the-bondi-to-coogee-coastal-walk.webp"
         },
         {
           "name": "達令港與巴朗加魯",
           "description": "這片現代濱水區域展現雪梨如何結合休閒、城市更新、博物館、餐館和親子景點。它不如岩石區古老，更側重當代都市生活。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/sydney/attraction-darling-harbour-and-barangaroo.webp"
         }
       ],
       "foods": [
         {
           "name": "馥列白",
           "description": "雪梨咖啡文化不只關乎咖啡因，也塑造著城市的清晨節奏。一杯好馥芮白是一天韻律的一部分，而非觀光的附屬品。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/sydney/food-flat-white.webp"
         },
         {
           "name": "澳式早午餐",
           "description": "蛋類、酸麵包、時令蔬菜和突出食材本味的拼盤，構成雪梨最強的日常飲食類別之一。社群咖啡館往往比遊客區餐廳更令人難忘。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/sydney/food-australian-style-brunch.webp"
         },
         {
           "name": "雪梨巖蠔與海鮮",
           "description": "海港環境自然孕育出濃厚海鮮文化；牡蠣、對蝦和精心烹調的魚，是從味覺上感受雪梨身份最直接的方式。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/sydney/food-sydney-rock-oysters-and-seafood.webp"
         },
         {
           "name": "炸魚薯條",
           "description": "這道餐點最容易與渡輪、濱水散步或海灘時光搭配。在雪梨，比起中央商務區，在水邊吃往往更對味。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/sydney/food-fish-and-chips.webp"
         },
         {
           "name": "肉派",
           "description": "這道經典澳洲快餐適合步行與頻繁搭車的日子中途充飢，比精緻餐廳更能體現本地飲食實用的一面。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/sydney/food-meat-pie.webp"
         },
         {
           "name": "多元文化餐飲",
           "description": "雪梨真正的優勢之一，是亞洲、中東、地中海和現代澳洲料理自然共存。精彩旅程通常會接觸多個不同飲食世界，而非只追逐一道招牌菜。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/sydney/food-multicultural-dining.webp"
         }
       ],
       "tips": [
@@ -1897,69 +1897,69 @@
       "name": "墨爾本",
       "country": "澳洲",
       "description": "墨爾本是一座以有軌電車為脈絡的城市，巷弄、咖啡館、市場、體育、藝術機構和日常飲食文化交織其中；越長時間沉浸在它的都市肌理中，越能體會其魅力。",
-      "image": "/images/empty.png",
+      "image": "/images/guides/melbourne/hero.jpg",
       "attractions": [
         {
           "name": "弗林德斯街車站與聯邦廣場",
           "description": "這一組合是認識墨爾本市中心最直接的方式之一：歷史車站立面與城內最重要的公共聚會空間之一隔街相對，也是初訪者最容易建立方位感的起點。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/melbourne/attraction-flinders-street-station-and-federation-square.webp"
         },
         {
           "name": "巷弄與拱廊",
           "description": "霍西爾巷、德格雷夫斯街、街區拱廊等空間說明瞭墨爾本為何更像一座由細節而非巨型紀念物構成的城市。咖啡、街頭藝術、小型零售與歷史室內通道都扮演重要角色。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/melbourne/attraction-laneways-and-arcades.webp"
         },
         {
           "name": "維多利亞女王市場",
           "description": "作為墨爾本最著名的日常機構之一，這裡集合農產品、熟食文化、小吃和紀念品，鮮明呈現城市的生活節奏，也是感受墨爾本規模與多樣性的最佳地點之一。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/melbourne/attraction-queen-victoria-market.webp"
         },
         {
           "name": "南岸與維多利亞國家美術館",
           "description": "想沿河散步、用餐、看展並舒適結合室內外時間時，南岸很合適。這裡最容易安排出充實而不匆忙的整個下午。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/melbourne/attraction-southbank-and-the-ngv.webp"
         },
         {
           "name": "皇家植物園與戰爭紀念館",
           "description": "這片區域放慢城市節奏，結合開闊綠地、紀念建築與天際線視角，尤其適合用來調節密集的中央商務區步行。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/melbourne/attraction-royal-botanic-gardens-and-shrine-of-remembrance.webp"
         },
         {
           "name": "聖基爾達海灘與碼頭",
           "description": "聖基爾達為墨爾本增添海岸層次，乘電車即可抵達，也會改變旅程氣氛。海濱散步、咖啡館、傍晚光線與鬆弛節奏，使它成為中央商務區之外很棒的半日延伸。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/melbourne/attraction-st-kilda-beach-and-pier.webp"
         }
       ],
       "foods": [
         {
           "name": "精品咖啡與馥列白",
           "description": "咖啡館文化是墨爾本最鮮明的優勢之一，喝咖啡往往是核心活動，而不只是輔助細節。馥芮白、手沖和烘焙文化都值得探索。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/melbourne/food-specialty-coffee-and-flat-white.webp"
         },
         {
           "name": "墨爾本早午餐",
           "description": "突出食材的早午餐是城裡最穩定可靠的飲食類別之一，蛋、穀物、蔬菜、酸麵包和講究擺盤構成標誌性的日常餐食風格。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/melbourne/food-melbourne-brunch.webp"
         },
         {
           "name": "肉派與香腸卷",
           "description": "這些經典澳洲烘焙食品展現本地飲食實用的一面，尤其適合逛市場的清晨或頻繁乘電車穿梭街區的日子。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/melbourne/food-meat-pie-and-sausage-roll.webp"
         },
         {
           "name": "義大利料理",
           "description": "墨爾本由來已久的義大利影響至今深刻塑造城市，意麵、披薩與意式冰淇淋是飲食版圖的重要組成，而非普通的外來選項。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/melbourne/food-italian-dining.webp"
         },
         {
           "name": "亞洲麵食與餃子",
           "description": "從唐人街向外，墨爾本有廣泛的中式和東南亞休閒餐飲，既適合快捷午餐，也適合深夜晚餐，是城市多元文化最清晰的表達之一。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/melbourne/food-asian-noodles-and-dumplings.webp"
         },
         {
           "name": "市場小吃與甜點",
           "description": "墨爾本很適合少量多次進食，而非只安排大份套餐；市場、麵包店和甜品店讓這種方式格外容易。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/melbourne/food-market-snacks-and-desserts.webp"
         }
       ],
       "tips": [
@@ -2019,69 +2019,69 @@
       "name": "新加坡",
       "country": "新加坡",
       "description": "新加坡把高效的地鐵交通、未來感天際線、界限鮮明的多元文化街區和世界頂尖的日常美食文化濃縮在一個城邦中，即使短暫停留也收穫豐富。",
-      "image": "/images/empty.png",
+      "image": "/images/guides/singapore/hero.jpg",
       "attractions": [
         {
           "name": "濱海灣與魚尾獅一帶",
           "description": "這裡是現代新加坡的視覺核心，天際線、濱水步道、大型飯店和城市尺度的規劃集中呈現。從傍晚到夜間，海灣隨燈光轉變氣質，尤其精彩。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/singapore/attraction-marina-bay-and-the-merlion-area.webp"
         },
         {
           "name": "濱海灣花園",
           "description": "很少有地方能如此清楚地解釋新加坡如何結合城市設計與人工管理的綠意。擎天樹、恆溫溫室和海灣背景，讓這裡既像地標，也像城市希望展示自身形象的一份宣言。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/singapore/attraction-gardens-by-the-bay.webp"
         },
         {
           "name": "牛車水",
           "description": "寺廟、店屋、小販文化和新式餐飲在此緊密相鄰，使牛車水成為理解新加坡在精緻天際線之外多重層次最容易的街區之一。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/singapore/attraction-chinatown.webp"
         },
         {
           "name": "甘榜格南與蘇丹回教堂",
           "description": "馬來穆斯林傳統、精品店、咖啡館、壁畫，以及阿拉伯街和哈芝巷等街道，共同構成緊湊步行區，讓新加坡展現更有質感且重視設計的一面。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/singapore/attraction-kampong-glam-and-sultan-mosque.webp"
         },
         {
           "name": "小印度",
           "description": "色彩、香氣、寺廟、市場和密集餐館文化，使這裡成為新加坡多元文化身份最直觀的例子之一。由於城市其他地方通常井然有序，這裡的鮮明活力更顯突出。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/singapore/attraction-little-india.webp"
         },
         {
           "name": "新加坡植物園",
           "description": "植物園展示城邦的另一面：精心維護的綠色空間，氣氛彷彿遠離濱海灣的密度，卻依然能從城市核心輕鬆抵達。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/singapore/attraction-singapore-botanic-gardens.webp"
         }
       ],
       "foods": [
         {
           "name": "海南雞飯",
           "description": "這是新加坡必吃的日常餐點之一，最好把它當作小販美食，而非奢華料理來品嚐。水煮雞、香飯與醬料之間的平衡才是重點。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/singapore/food-hainanese-chicken-rice.webp"
         },
         {
           "name": "叻沙",
           "description": "椰香、辛香、麵條和鮮明東南亞風味交織，濃縮了新加坡層次豐富的飲食身份，是理解這座城市文化融合最直接的一碗。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/singapore/food-laksa.webp"
         },
         {
           "name": "辣椒螃蟹",
           "description": "以甜辣醬汁、螃蟹和用來蘸盡醬汁的小饅頭構成的招牌海鮮體驗。它並不輕盈，適合作為特意安排的晚餐，而非隨意小吃。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/singapore/food-chili-crab.webp"
         },
         {
           "name": "沙嗲",
           "description": "炭烤肉串配花生醬，尤其適合在夜晚露天環境中享用，小販中心或美食廣場的熱鬧也是吸引力的一部分。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/singapore/food-satay.webp"
         },
         {
           "name": "咖椰吐司與半熟蛋",
           "description": "這是新加坡最具辨識度的早餐組合之一，也是在不拖慢行程的情況下用本地風味開啟一天最容易的方式。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/singapore/food-kaya-toast-and-soft-boiled-eggs.webp"
         },
         {
           "name": "小販中心用餐",
           "description": "新加坡飲食文化的核心並非單一道菜，而是小販中心這種組織方式。在同一處分享多份小菜，往往比追逐一家所謂“最佳”餐廳更能體現城市特色。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/singapore/food-hawker-centre-eating.webp"
         }
       ],
       "tips": [
@@ -2146,69 +2146,69 @@
         {
           "name": "臺北101與信義區天際線",
           "description": "臺北101仍是城市最鮮明的現代地標。把觀景臺或下層商場與附近信義商圈、國父紀念館和夜間天際線結合，能強烈感受當代臺北的第一印象。",
-          "image": "/images/taipei-hero.svg"
+          "image": "/images/guides/taipei/attraction-taipei-101-and-the-xinyi-skyline.webp"
         },
         {
           "name": "臺北故宮博物院",
           "description": "這座收藏中國藝術與宮廷文物的重要博物館值得從容參觀，而非匆匆打卡。炎熱或雨天尤其合適，士林位置也便於與北投或夜市晚餐搭配。",
-          "image": "/images/taipei-hero.svg"
+          "image": "/images/guides/taipei/attraction-national-palace-museum.webp"
         },
         {
           "name": "龍山寺與萬華老城",
           "description": "龍山寺是臺北最重要的民間信仰場所之一，雕刻細節、香火、參拜儀式和街區歷史集中在仍繁忙運作的寺廟中。附近剝皮寮和華西街增添老城質感。",
-          "image": "/images/taipei-hero.svg"
+          "image": "/images/guides/taipei/attraction-longshan-temple-and-old-wanhua.webp"
         },
         {
           "name": "西門町與西門紅樓",
           "description": "西門町是臺北的青年文化和潮流零售區，下午到深夜最熱鬧。紅樓提供歷史建築與創意市集焦點，周邊街道適合吃小吃、購物和觀察人群。",
-          "image": "/images/taipei-hero.svg"
+          "image": "/images/guides/taipei/attraction-ximending-and-ximen-red-house.webp"
         },
         {
           "name": "大稻埕與迪化街",
           "description": "修復後的店屋、茶商、布行、廟宇、河濱步道、咖啡館和創意小店，為大稻埕帶來較慢的歷史節奏。這裡最能看到老商街如何在保留本地感的同時重新利用。",
-          "image": "/images/taipei-hero.svg"
+          "image": "/images/guides/taipei/attraction-dadaocheng-and-dihua-street.webp"
         },
         {
           "name": "北投溫泉與陽明山山麓",
           "description": "北投是從臺北市中心最容易抵達的溫泉度假地，有博物館、公共浴場、私人湯屋和地熱谷升騰的蒸汽。若想看更多花卉、火山地貌或到盆地上方呼吸涼爽空氣，可加入陽明山。",
-          "image": "/images/taipei-hero.svg"
+          "image": "/images/guides/taipei/attraction-beitou-hot-springs-and-yangmingshan-foothills.webp"
         },
         {
           "name": "象山與貓空",
           "description": "想看天際線與山景對比，可登象山欣賞經典臺北101角度，或乘貓空纜車前往茶館與青翠山丘。兩者都顯示臺北如何迅速從密集街道切換到自然。",
-          "image": "/images/taipei-hero.svg"
+          "image": "/images/guides/taipei/attraction-elephant-mountain-and-maokong.webp"
         }
       ],
       "foods": [
         {
           "name": "牛肉麵",
           "description": "臺北有數百家牛肉麵店，從快捷本地小店到名店皆有。可留意濃鬱紅燒湯、軟嫩牛肉、有嚼勁麵條、酸菜，以及醇厚與清爽之間的平衡。",
-          "image": "/images/taipei-food.svg"
+          "image": "/images/guides/taipei/food-beef-noodle-soup.webp"
         },
         {
           "name": "小籠包",
           "description": "小籠包源自江南，卻已成為臺北最具辨識度的遊客餐點之一。上佳版本輕巧而不厚重，皮薄、湯汁滾燙，最後以清爽姜醋收尾。",
-          "image": "/images/taipei-food.svg"
+          "image": "/images/guides/taipei/food-xiaolongbao.webp"
         },
         {
           "name": "滷肉飯",
           "description": "滷肉飯樸實、快捷且極具本地味：肉末或切碎豬肉在醬油滷汁中慢煮後澆在米飯上，常配豆腐、雞蛋、青菜或湯。",
-          "image": "/images/taipei-food.svg"
+          "image": "/images/guides/taipei/food-lu-rou-fan.webp"
         },
         {
           "name": "刈包與蔥油餅",
           "description": "刈包把滷豬肉、酸菜、花生粉和香菜夾入柔軟蒸包；層次酥香的蔥油餅則很適合穿梭街區時隨手吃。",
-          "image": "/images/taipei-food.svg"
+          "image": "/images/guides/taipei/food-gua-bao-and-scallion-pancake.webp"
         },
         {
           "name": "夜市經典小吃",
           "description": "蚵仔煎、胡椒餅、滷味、臭豆腐、炸雞、芋圓和烤串，讓臺北夜市遠不止單一菜色。空腹前往、分享小份餐點，讓市場決定這頓飯。",
-          "image": "/images/taipei-food.svg"
+          "image": "/images/guides/taipei/food-night-market-classics.webp"
         },
         {
           "name": "珍珠奶茶、刨冰與鳳梨酥",
           "description": "臺北甜味的一面與鹹食同樣重要：可自選甜度冰量的珍珠奶茶店隨處可見，芒果或芋頭刨冰適合暖熱天氣，鳳梨酥則是經典可食用伴手禮。",
-          "image": "/images/taipei-food.svg"
+          "image": "/images/guides/taipei/food-bubble-tea-shaved-ice-and-pineapple-cake.webp"
         }
       ],
       "tips": [
@@ -2268,69 +2268,69 @@
       "name": "上海",
       "country": "中國",
       "description": "上海融合外灘時代的濱水歷史、陸家嘴的未來感天際線、豫園周邊老城巷弄、主要商業走廊，以及以點心、麵食和濃鬱江南風味為主的深厚日常飲食文化。",
-      "image": "/images/empty.png",
+      "image": "/images/guides/shanghai/hero.jpg",
       "attractions": [
         {
           "name": "外灘",
           "description": "這條上海最著名的濱水步道，是城市歷史與未來身份最清晰對望之處。一側排列殖民時期金融建築，黃浦江對岸則聳立浦東天際線，是最快認識上海的方式。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/shanghai/attraction-the-bund.webp"
         },
         {
           "name": "陸家嘴天際線與觀景區",
           "description": "浦東密集的高塔，包括多座標誌性觀景建築，塑造上海最鮮明的超現代形象。白天已很壯觀，入夜後與外灘和江景一同欣賞更令人難忘。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/shanghai/attraction-lujiazui-skyline-and-observation-district.webp"
         },
         {
           "name": "豫園與老城隍廟商圈",
           "description": "這裡展示截然不同的上海，以古典園林設計、老城商業活力、傳統建築元素和密集人流為中心。雖然可能擁擠，卻最能用較古老的城市層次平衡上海玻璃鋼鐵的印象。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/shanghai/attraction-yuyuan-garden-and-the-old-city-bazaar.webp"
         },
         {
           "name": "南京路步行街",
           "description": "作為中國經典商業街之一，南京路的意義不僅在購物，也在理解上海商業節奏。百貨商店、燈光、人流和歷史零售身份在此交疊。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/shanghai/attraction-nanjing-road-pedestrian-street.webp"
         },
         {
           "name": "上海博物館與人民廣場",
           "description": "人民廣場是上海市中心重要的文化與交通樞紐，上海博物館則透過中國古代青銅器、陶瓷、書法等重要館藏增添真正的文化深度。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/shanghai/attraction-shanghai-museum-and-people-s-square.webp"
         },
         {
           "name": "原法租界與新天地",
           "description": "林蔭街道、里弄住宅氣質、咖啡館、精品店和修復的石庫門建築，讓這一帶比天際線區域更有生活感和層次，也是最值得放慢腳步的上海街區。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/shanghai/attraction-former-french-concession-and-xintiandi.webp"
         }
       ],
       "foods": [
         {
           "name": "小籠包",
           "description": "上海最著名的點心講究薄皮、熱湯與餡料的細緻平衡。雖有著名遊客店，比較多家店的口感與湯汁也是樂趣之一。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/shanghai/food-xiaolongbao.webp"
         },
         {
           "name": "生煎包",
           "description": "生煎底部酥脆、頂部柔軟，比小籠包更有日常氣息，是上海實用的本地早餐與小吃文化最清晰的例子之一。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/shanghai/food-shengjianbao.webp"
         },
         {
           "name": "蔥油拌麵",
           "description": "這道簡單卻極具上海特色的麵食，比許多招牌菜更能展現城市日常一面，適合想吃本地味又不想把一餐變成正式活動時享用。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/shanghai/food-cong-you-ban-mian.webp"
         },
         {
           "name": "排骨年糕",
           "description": "排骨年糕較少迎合遊客，更有真實都市生活感。甜鹹醬汁和有嚼勁的年糕，很能說明上海家常美食吃起來是什麼樣。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/shanghai/food-paigu-niangao.webp"
         },
         {
           "name": "紅燒肉",
           "description": "紅燒肉展現上海周邊江南菜較濃鬱、甜潤而油亮的一面。它比隨意小吃厚重，更適合作為一頓正餐的主角。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/shanghai/food-hongshao-rou.webp"
         },
         {
           "name": "蟹粉與時令蟹菜",
           "description": "秋季蟹粉和相關時令美食能徹底改變上海美食之旅。時機很重要，但若趕上合適季節，它會成為最深刻的飲食記憶之一。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/shanghai/food-crab-roe-and-seasonal-crab-dishes.webp"
         }
       ],
       "tips": [
@@ -2391,69 +2391,69 @@
       "name": "杭州",
       "country": "中國",
       "description": "杭州是中國最優雅的城市旅行目的地之一，融合西湖風景、靈隱佛教遺產、龍井茶文化、溼地，以及比初訪者對大都市預期柔和得多的城市節奏。",
-      "image": "/images/empty.png",
+      "image": "/images/guides/hangzhou/hero.jpg",
       "attractions": [
         {
           "name": "西湖",
           "description": "西湖不僅是杭州最主要的景點，也是城市視覺身份。堤岸、亭閣、垂柳湖岸、遊船和層疊山色適合慢慢觀賞，並在不同光線下多看幾次。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/hangzhou/attraction-west-lake.webp"
         },
         {
           "name": "靈隱寺與飛來峰",
           "description": "這裡以更深沉古老的精神與歷史氛圍，平衡西湖的柔美。寺殿、林間小徑和石刻營造出的感覺，遠比明信片風景厚重。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/hangzhou/attraction-lingyin-temple-and-feilai-peak.webp"
         },
         {
           "name": "龍井茶村",
           "description": "茶園梯田和村中小徑說明茶並非杭州旅行的點綴，而是核心體驗之一。春季景色與採茶季同時甦醒，格外有意義。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/hangzhou/attraction-longjing-tea-village.webp"
         },
         {
           "name": "西溪國家溼地公園",
           "description": "西溪提醒人們杭州不只有西湖，為城市增添更廣闊的生態與水鄉維度。想留出呼吸空間而非繼續逛密集景點時，適合安排悠閒的半天。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/hangzhou/attraction-xixi-national-wetland-park.webp"
         },
         {
           "name": "河坊街與南宋御街",
           "description": "這片老城區域彙集傳統店鋪、小吃和夜間步行活力。最好把它視為有豐富肌理的街區漫步，而非只是一條紀念品走廊。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/hangzhou/attraction-hefang-street-and-southern-song-imperial-street.webp"
         },
         {
           "name": "雷峰塔",
           "description": "這裡是俯瞰西湖最佳地點之一，尤其適合傍晚和日落時分。杭州的湖面、城市邊緣與古典意象在一幅寬闊全景中匯聚。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/hangzhou/attraction-leifeng-pagoda.webp"
         }
       ],
       "foods": [
         {
           "name": "東坡肉",
           "description": "杭州最著名的菜色油亮濃鬱、長時間燜煮，更適合作為一餐主角而非隨意附加，最好與清淡菜餚分享搭配。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/hangzhou/food-dongpo-pork.webp"
         },
         {
           "name": "龍井蝦仁",
           "description": "這道精緻本地菜結合茶香與鮮嫩蝦仁，是杭州優雅烹飪風格最清晰的例子之一。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/hangzhou/food-longjing-shrimp.webp"
         },
         {
           "name": "叫花雞",
           "description": "包裹後慢慢烹製，這道經典菜既有戲劇化故事，也有真正深厚的味道，是令人對杭州留下強烈記憶的傳統餐點之一。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/hangzhou/food-beggar-s-chicken.webp"
         },
         {
           "name": "片兒川",
           "description": "這碗麵湯是城裡最日常實用的餐點之一，想吃本地風味又不想太正式時尤其合適，也能看見杭州普通飲食節奏。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/hangzhou/food-pian-erchuan.webp"
         },
         {
           "name": "西湖醋魚",
           "description": "這道招牌傳統菜與西湖身份直接相連。口味可能見仁見智，但仍是杭州菜最具象徵性的美食之一。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/hangzhou/food-west-lake-vinegar-fish.webp"
         },
         {
           "name": "茶點與茶館小憩",
           "description": "在杭州，茶文化幾乎與任何一道菜同等重要。在安靜茶館喝龍井、配輕巧甜點，常成為最能定義這座城市的體驗之一。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/hangzhou/food-tea-sweets-and-teahouse-stops.webp"
         }
       ],
       "tips": [
@@ -2514,69 +2514,69 @@
       "name": "蘇州",
       "country": "中國",
       "description": "蘇州是江南城市之美最鮮明的體現之一：古典園林、河道、白牆黛瓦、緩慢茶文化和精緻本地菜匯聚成一座彷彿經過刻意構圖、而不只是風景優美的城市。",
-      "image": "/images/empty.png",
+      "image": "/images/guides/suzhou/hero.jpg",
       "attractions": [
         {
           "name": "拙政園",
           "description": "蘇州最知名的古典園林真正的重點不只在植物，而在經過設計的視線、水中倒影、框景窗和緩慢移動。應帶著停頓體驗，而不是匆匆拍照打卡。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/suzhou/attraction-humble-administrator-s-garden.webp"
         },
         {
           "name": "蘇州博物館",
           "description": "現代建築與地域文化收藏在此有力結合，幫助人們理解蘇州不只是一座美麗水城，也自然適合與附近園林區一同遊覽。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/suzhou/attraction-suzhou-museum.webp"
         },
         {
           "name": "平江路",
           "description": "這條沿河老街提供蘇州最優雅、最有生活氣息的步行體驗之一。茶館、橋、水面與窄巷從午後到夜間格外迷人。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/suzhou/attraction-pingjiang-road.webp"
         },
         {
           "name": "山塘街",
           "description": "這是一片更活躍的運河街區，夜間能量更強，觀光動線也更明顯。它可能比平江路更具表演感，但濱水燈光與流動景象令人難忘。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/suzhou/attraction-shantang-street.webp"
         },
         {
           "name": "虎丘",
           "description": "蘇州象徵性歷史景點之一，結合斜塔、高處景觀和深厚地方傳說，為一趟多聚焦封閉園林的旅程增添開闊感和垂直對比。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/suzhou/attraction-tiger-hill.webp"
         },
         {
           "name": "留園",
           "description": "蘇州另一座園林傑作，常比拙政園更緊湊且更有戲劇性。想把園林設計作為藝術形式理解的遊客，會格外有收穫。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/suzhou/attraction-lingering-garden.webp"
         }
       ],
       "foods": [
         {
           "name": "蘇式湯麵",
           "description": "甜鹹湯底和細麵讓它成為最親切、最能定義城市的日常餐食之一，比正式宴席更能展現蘇州節奏。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/suzhou/food-suzhou-style-noodle-soup.webp"
         },
         {
           "name": "松鼠桂魚",
           "description": "魚肉切花炸成醒目形狀，再淋上鮮亮醬汁；這是最著名的江南菜之一，也會留下強烈的蘇州用餐視覺記憶。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/suzhou/food-squirrel-shaped-mandarin-fish.webp"
         },
         {
           "name": "蘇式燜肉",
           "description": "江南的甜味與油亮質感在此清楚呈現，口感通常比遊客對類似華東燉肉的預期更柔和細膩。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/suzhou/food-suzhou-style-braised-pork.webp"
         },
         {
           "name": "陽澄湖大閘蟹與蟹粉菜",
           "description": "在合適的秋季，螃蟹會成為留在蘇州的重要理由之一。時節很關鍵，卻能徹底重塑旅程的美食記憶。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/suzhou/food-yangcheng-lake-crab-and-crab-roe-dishes.webp"
         },
         {
           "name": "蘇式月餅與傳統糕點",
           "description": "這些本地糕點常帶鹹香或層層酥潤，讓原以為只有甜味的遊客意外，也適合搭茶慢慢享用。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/suzhou/food-suzhou-mooncakes-and-traditional-pastries.webp"
         },
         {
           "name": "碧螺春與茶點",
           "description": "茶文化是蘇州旅行身份的核心。在河邊或園林附近茶館，以碧螺春配簡單甜點小憩，常成為一天安靜的亮點。",
-          "image": "/images/empty.png"
+          "image": "/images/guides/suzhou/food-biluochun-tea-and-tea-snacks.webp"
         }
       ],
       "tips": [
