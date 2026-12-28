@@ -3,6 +3,12 @@
     "title": "Scopri la tua prossima avventura",
     "subtitle": "Esplora Sapporo, Shizuoka, Fuji City, Tokyo, Roma, Vaticano, Pisa, Firenze, Bangkok, Pattaya, Cebu, Kyoto, Osaka, Sydney, Melbourne, Singapore, Taipei, Shanghai, Hangzhou, Suzhou, Kota Kinabalu e Bandar Seri Begawan con la nostra guida premium.",
     "explore": "Esplora le città",
+    "searchLabel": "Cerca città",
+    "searchPlaceholder": "Cerca per nome della città",
+    "countryLabel": "Filtra per paese",
+    "allCountries": "Tutti i paesi",
+    "noResults": "Nessuna città corrisponde ai filtri",
+    "noResultsHint": "Prova a cambiare la ricerca o il paese.",
     "tokyo": "Tokyo",
     "fuji": "Fuji City",
     "shizuoka": "Shizuoka",
@@ -48,69 +54,69 @@
       "name": "Kota Kinabalu",
       "country": "Malesia",
       "description": "Kota Kinabalu è la capitale dello stato di Sabah, nel Borneo malese, una destinazione all'insegna della natura dove una spiaggia al tramonto tra le più famose al mondo, isole per lo snorkeling e la vetta più alta del Sud-est asiatico sono tutte raggiungibili in giornata.",
-      "image": "/images/empty.png",
+      "image": "/images/guides/kotakinabalu/hero.jpg",
       "attractions": [
         {
           "name": "Spiaggia di Tanjung Aru",
           "description": "Spesso considerata tra i migliori punti del mondo per ammirare il tramonto, questa spiaggia bordata di palme è una delle immagini simbolo di Kota Kinabalu. Le bancarelle di cibo lì vicino rendono facile trasformare il tramonto in un'intera serata.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/kotakinabalu/attraction-tanjung-aru-beach.webp"
         },
         {
           "name": "Tunku Abdul Rahman Marine Park",
           "description": "Una riserva marina di cinque isole raggiungibile con 20 minuti di motoscafo da Jesselton Point. Manukan, Sapi e Gaya offrono ciascuna un mix leggermente diverso di corallo e sabbia, facili da combinare per una giornata di snorkeling o immersioni.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/kotakinabalu/attraction-tunku-abdul-rahman-marine-park.webp"
         },
         {
           "name": "Mercato domenicale di Gaya Street",
           "description": "Un mercato con oltre un secolo di storia che riempie Jalan Gaya solo la domenica mattina. Frutta tropicale, snack locali, artigianato e oggetti d'antiquariato restituiscono un quadro compatto della vita quotidiana in città.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/kotakinabalu/attraction-gaya-street-sunday-market.webp"
         },
         {
           "name": "Kota Kinabalu City Mosque",
           "description": "Spesso chiamata la 'moschea galleggiante' per come sembra poggiare su una laguna artificiale, è più piccola della Sabah State Mosque in centro ma più popolare come punto fotografico, specialmente quando si illumina al crepuscolo e si riflette nell'acqua.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/kotakinabalu/attraction-kota-kinabalu-city-mosque.webp"
         },
         {
           "name": "Signal Hill Observatory Platform",
           "description": "Un punto panoramico gratuito su una collina non lontana dal centro, con una vista ampia sulla città, il porto e, più lontano, il Mar Cinese Meridionale. È un'alternativa più tranquilla e facile da raggiungere rispetto a Tanjung Aru per il tramonto.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/kotakinabalu/attraction-signal-hill-observatory-platform.webp"
         },
         {
           "name": "Mari Mari Cultural Village",
           "description": "Immerso nella giungla a circa 25 minuti dal centro, questo villaggio ricrea le case tradizionali di cinque gruppi etnici del Borneo: Dusun, Rungus, Lundayeh, Bajau e Murut. Di solito si visita con un tour di mezza giornata che include giochi tradizionali, dimostrazioni di accensione del fuoco ed esibizioni.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/kotakinabalu/attraction-mari-mari-cultural-village.webp"
         },
         {
           "name": "Kinabalu Park (Monte Kinabalu)",
           "description": "Un sito Patrimonio dell'Umanità UNESCO costruito attorno al Monte Kinabalu, la vetta più alta tra l'Himalaya e la Nuova Guinea. Per la salita servono un permesso e una guida prenotati con largo anticipo, ma i sentieri botanici del parco e i paesaggi d'altura si possono visitare in giornata anche senza scalare.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/kotakinabalu/attraction-kinabalu-park-mt-kinabalu.webp"
         }
       ],
       "foods": [
         {
           "name": "Tuaran Mee",
           "description": "Un piatto di noodle all'uovo saltati, originario della vicina cittadina di Tuaran, cotti a fuoco vivo con maiale, frutti di mare e verdure fino a risultare elastici e leggermente abbrustoliti. È considerato il piatto di noodle simbolo di Sabah.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/kotakinabalu/food-tuaran-mee.webp"
         },
         {
           "name": "Hinava",
           "description": "Una specialità Kadazan-Dusun spesso descritta come la risposta di Sabah al ceviche: pesce crudo fresco condito con succo di lime, scalogno, peperoncino e semi di bambangan. Il sapore deciso e acidulo si sposa bene con il caldo.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/kotakinabalu/food-hinava.webp"
         },
         {
           "name": "Sinalau Bakas",
           "description": "Cinghiale selvatico affumicato servito con verdure, un piatto Kadazan-Dusun costruito sul contrasto tra la profondità affumicata della carne e un sambal pungente servito a fianco.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/kotakinabalu/food-sinalau-bakas.webp"
         },
         {
           "name": "Gamberi al burro e granchio all'uovo salato",
           "description": "I ristoranti di pesce di Kota Kinabalu sono noti per i gamberi saltati in una ricca salsa al burro e per il granchio ricoperto da una salsa sapida a base di uovo salato, entrambi capisaldi della scena gastronomica del Waterfront.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/kotakinabalu/food-butter-prawns-and-salted-egg-crab.webp"
         },
         {
           "name": "Latok (uva di mare)",
           "description": "Un'alga dalla consistenza che scoppietta in bocca come caviale, tradizionalmente preparata dalle comunità Bajau e servita semplicemente con sambal e lime per un boccone fresco e sapido di mare.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/kotakinabalu/food-latok-sea-grapes.webp"
         }
       ],
       "tips": [
@@ -171,69 +177,69 @@
       "name": "Bandar Seri Begawan",
       "country": "Brunei",
       "description": "Bandar Seri Begawan, la capitale del Brunei, racchiude moschee dalle cupole d'oro, il più grande insediamento su palafitte al mondo e una foresta pluviale incontaminata in una città piccola e tranquilla, tra le capitali meno visitate del Sud-est asiatico.",
-      "image": "/images/empty.png",
+      "image": "/images/guides/bandarseribegawan/hero.jpg",
       "attractions": [
         {
           "name": "Sultan Omar Ali Saifuddien Mosque",
           "description": "La moschea più iconica del Brunei, con una cupola d'oro puro, che sorge sul Waterfront accanto a un'imbarcazione reale ormeggiata in una laguna artificiale. È particolarmente suggestiva quando si illumina dopo il tramonto e si riflette nell'acqua.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/bandarseribegawan/attraction-sultan-omar-ali-saifuddien-mosque.webp"
         },
         {
           "name": "Kampong Ayer",
           "description": "Il più grande insediamento su palafitte al mondo, dove vivono circa 13.000 persone distribuite in oltre 40 villaggi collegati da 38 chilometri di passerelle in legno. Un taxi d'acqua dal Waterfront ci arriva in pochi minuti, per lo sguardo più ravvicinato possibile sulla vita sull'acqua.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/bandarseribegawan/attraction-kampong-ayer.webp"
         },
         {
           "name": "Jame'Asr Hassanil Bolkiah Mosque",
           "description": "Completata nel 1994 per celebrare il 25° anno di regno del sultano, questa moschea porta 29 cupole dorate a simboleggiare il 29° sultano. È tra i più grandi edifici islamici del Sud-est asiatico.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/bandarseribegawan/attraction-jame-asr-hassanil-bolkiah-mosque.webp"
         },
         {
           "name": "Royal Regalia Museum",
           "description": "Un museo gratuito che espone oggetti reali, il carro dell'incoronazione e doni inviati al sultano da capi di stato di tutto il mondo: uno sguardo sia sulla monarchia sia sulla ricchezza petrolifera del paese.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/bandarseribegawan/attraction-royal-regalia-museum.webp"
         },
         {
           "name": "Taman Mahkota Jubli Emas Park",
           "description": "Un parco fluviale lungo il Waterfront, il punto migliore per vedere Kampong Ayer e la Sultan Omar Ali Saifuddien Mosque riflessi nell'acqua al tramonto. La sera si riempie di residenti che passeggiano e fanno jogging.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/bandarseribegawan/attraction-taman-mahkota-jubli-emas-park.webp"
         },
         {
           "name": "Mercato di Tamu Kianggeh",
           "description": "Un mercato rionale sul fiume proprio ai margini del centro, animato fin dal primo mattino da pesce fresco, frutta tropicale, snack e artigianato lungo vicoli stretti: uno degli scorci più autentici sulla vita quotidiana in città.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/bandarseribegawan/attraction-tamu-kianggeh-market.webp"
         },
         {
           "name": "Ulu Temburong National Park",
           "description": "Una riserva di foresta pluviale incontaminata raggiungibile solo spostandosi nel distretto separato di Temburong, costruita attorno a un camminamento sospeso a 50 metri d'altezza e a percorsi in longboat controcorrente tra le rapide. Mostra un lato del Brunei che il centro città non può offrire.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/bandarseribegawan/attraction-ulu-temburong-national-park.webp"
         }
       ],
       "foods": [
         {
           "name": "Ambuyat",
           "description": "Il piatto nazionale del Brunei, una pasta collosa ricavata dall'amido di palma da sago che si avvolge su una forchetta di bambù chiamata candas e si intinge in salse come la pungente cacah binjai o il sambal belacan. La pasta in sé ha un sapore neutro, ma le salse e il rituale con cui si mangia raccontano bene la cultura gastronomica del Brunei.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/bandarseribegawan/food-ambuyat.webp"
         },
         {
           "name": "Nasi Katok",
           "description": "Riso con pollo fritto e sambal avvolti nella carta, il piatto economico più diffuso del Brunei. Il nome deriva dall'abitudine di bussare, katok, alla finestra del venditore per ordinare di notte.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/bandarseribegawan/food-nasi-katok.webp"
         },
         {
           "name": "Ayam Penyet",
           "description": "Pollo fritto schiacciato e servito con sambal, cetriolo e riso, un piatto popolare che riflette l'influenza culinaria malese e indonesiana.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/bandarseribegawan/food-ayam-penyet.webp"
         },
         {
           "name": "Pesce e piatti fusion multiculturali",
           "description": "Le influenze malese, cinese e indiana del Brunei si ritrovano insieme in piatti come il satay e la curry laksa, accanto a pesce fresco di fiume e di mare.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/bandarseribegawan/food-seafood-and-multicultural-fusion-dishes.webp"
         },
         {
           "name": "Teh tarik e colazione da kopitiam",
           "description": "Il tè al latte tirato (teh tarik) e il pane roti sono alla base della rilassata cultura della colazione nei kopitiam del Brunei, da godersi prima che arrivi il caldo di mezzogiorno.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/bandarseribegawan/food-teh-tarik-and-kopitiam-breakfast.webp"
         }
       ],
       "tips": [
@@ -294,74 +300,74 @@
       "name": "Tokyo",
       "country": "Giappone",
       "description": "La capitale del Giappone è un intreccio densissimo di quartieri storici, cucina globale, shopping d'avanguardia, grandi musei, santuari immersi nel verde e passeggiate urbane che cambiano volto a ogni ora.",
-      "image": "/images/tokyo-hero.svg",
+      "image": "/images/guides/tokyo/hero.jpg",
       "attractions": [
         {
           "name": "Senso-ji e Nakamise",
           "description": "Il distretto templare più celebre di Tokyo unisce porte storiche, incenso e lanterne a una via commerciale piena di snack tradizionali e souvenir.",
-          "image": "/images/tokyo-hero.svg"
+          "image": "/images/guides/tokyo/attraction-senso-ji-and-nakamise.webp"
         },
         {
           "name": "Meiji Jingu",
           "description": "Un grande santuario immerso nel bosco vicino a Harajuku che trasmette una calma sorprendente nonostante la posizione centrale. È uno dei luoghi migliori per percepire il lato spirituale di Tokyo.",
-          "image": "/images/tokyo-hero.svg"
+          "image": "/images/guides/tokyo/attraction-meiji-jingu.webp"
         },
         {
           "name": "Shibuya Scramble Crossing e Center-Gai",
           "description": "L'icona dell'energia urbana di Tokyo moderna: maxischermi, cultura giovanile, folla continua, locali aperti fino a tardi e accesso immediato a shopping e punti panoramici.",
-          "image": "/images/tokyo-hero.svg"
+          "image": "/images/guides/tokyo/attraction-shibuya-scramble-crossing-and-center-gai.webp"
         },
         {
           "name": "Tokyo Skytree",
           "description": "Un simbolo contemporaneo della città con viste immense, negozi, ristoranti e comodi collegamenti con i quartieri più tradizionali dell'est come Asakusa.",
-          "image": "/images/tokyo-hero.svg"
+          "image": "/images/guides/tokyo/attraction-tokyo-skytree.webp"
         },
         {
           "name": "Tokyo Disneyland",
           "description": "Il primo parco Disney aperto fuori dagli Stati Uniti, parte del Tokyo Disney Resort a Maihama. Si distingue per la struttura classica dei Disney park, la forte cultura delle parate e attrazioni e spettacoli presenti solo a Tokyo Disneyland.",
-          "image": "/images/tokyo-hero.svg"
+          "image": "/images/guides/tokyo/attraction-tokyo-disneyland.webp"
         },
         {
           "name": "Tokyo DisneySea",
           "description": "L'unico parco Disney al mondo ispirato ai miti e alle leggende del mare, anch'esso all'interno del Tokyo Disney Resort di Maihama. I suoi porti tematici, l'atmosfera più scenografica e il design del parco lo rendono una delle destinazioni più particolari del Giappone.",
-          "image": "/images/tokyo-hero.svg"
+          "image": "/images/guides/tokyo/attraction-tokyo-disneysea.webp"
         },
         {
           "name": "Ueno Park e Tokyo National Museum",
           "description": "Una classica zona culturale dove musei, verde stagionale, templi e vita quotidiana locale si incontrano in uno degli itinerari pedonali più gratificanti della città.",
-          "image": "/images/tokyo-hero.svg"
+          "image": "/images/guides/tokyo/attraction-ueno-park-and-the-tokyo-national-museum.webp"
         }
       ],
       "foods": [
         {
           "name": "Sushi Edomae",
           "description": "Il sushi tradizionale in stile Tokyo, radicato nelle tecniche dell'epoca Edo. Va dai banconi veloci ai raffinati omakase, ma il cuore resta l'equilibrio tra riso condito e pesce preparato con precisione.",
-          "image": "/images/tokyo-food.svg"
+          "image": "/images/guides/tokyo/food-edomae-sushi.webp"
         },
         {
           "name": "Monjayaki",
           "description": "Il celebre piatto alla piastra di Tokyo, da provare soprattutto a Tsukishima dove intere strade sono specializzate. È conviviale, informale e molto divertente.",
-          "image": "/images/tokyo-food.svg"
+          "image": "/images/guides/tokyo/food-monjayaki.webp"
         },
         {
           "name": "Tempura",
           "description": "Frutti di mare e verdure fritti con una leggerezza che esalta la qualità degli ingredienti. Tokyo rimane uno dei posti migliori del Giappone per provarla sia in modo classico sia ad alto livello.",
-          "image": "/images/tokyo-food.svg"
+          "image": "/images/guides/tokyo/food-tempura.webp"
         },
         {
           "name": "Ramen di Tokyo",
           "description": "La città offre ogni stile immaginabile, ma il classico shoyu ramen e le tante varianti di quartiere fanno di Tokyo uno dei migliori luoghi al mondo per la caccia informale ai noodle.",
-          "image": "/images/tokyo-food.svg"
+          "image": "/images/guides/tokyo/food-tokyo-ramen.webp"
         },
         {
           "name": "Fukagawa-meshi",
           "description": "Piatto storico di riso e vongole legato ai vecchi quartieri operai sul waterfront di Tokyo, soprattutto nell'area di Fukagawa.",
-          "image": "/images/tokyo-food.svg"
+          "image": "/images/guides/tokyo/food-fukagawa-meshi.webp"
         },
         {
           "name": "Ningyo-yaki e dolci di Asakusa",
           "description": "Piccole tortine soffici e snack tradizionali facili da gustare ad Asakusa durante una pausa tra una visita e l'altra.",
-          "image": "/images/tokyo-food.svg"
+          "image": "/images/guides/tokyo/food-ningyo-yaki-and-asakusa-sweets.webp"
         }
       ],
       "tips": [
@@ -421,59 +427,59 @@
       "name": "Fuji City",
       "country": "Giappone",
       "description": "Ai piedi sud-occidentali del Monte Fuji, Fuji City è una città locale concreta ma ricca di panorami sul monte, campi di tè, sorgenti, paesaggi portuali e un'identità industriale molto distinta.",
-      "image": "/images/fuji-hero.svg",
+      "image": "/images/guides/fuji/hero.jpg",
       "attractions": [
         {
           "name": "Campi di tè di Obuchi Sasaba",
           "description": "Uno dei migliori luoghi della prefettura per fotografare il Monte Fuji che si alza direttamente dietro filari ordinati di tè verde. Il panorama è particolarmente forte durante la stagione del tè novello.",
-          "image": "/images/fuji-hero.svg"
+          "image": "/images/guides/fuji/attraction-obuchi-sasaba-tea-fields.webp"
         },
         {
           "name": "Fujinokuni Tagonoura Port Park",
           "description": "Un parco panoramico che domina il porto di Tagonoura, le fabbriche costiere e il Monte Fuji. Riassume bene il mix di industria, mare e montagna che rende unica Fuji City.",
-          "image": "/images/fuji-hero.svg"
+          "image": "/images/guides/fuji/attraction-fujinokuni-tagonoura-port-park.webp"
         },
         {
           "name": "Iwamotoyama Park",
           "description": "Un grande parco collinare amato per pruni, ciliegi, fiori stagionali e ampie viste verso il Monte Fuji. È perfetto per una mezza giornata tranquilla all'aperto.",
-          "image": "/images/fuji-hero.svg"
+          "image": "/images/guides/fuji/attraction-iwamotoyama-park.webp"
         },
         {
           "name": "Mt. Fuji and Princess Kaguya Museum",
           "description": "Un museo locale che racconta la storia, il folklore, l'industria cartaria e la vita quotidiana di Fuji City, accanto a Hiromi Park e a edifici storici ricostruiti.",
-          "image": "/images/fuji-hero.svg"
+          "image": "/images/guides/fuji/attraction-mt-fuji-and-princess-kaguya-museum.webp"
         },
         {
           "name": "Vista notturna industriale e area della Gakunan Railway",
           "description": "Dopo il tramonto, l'area industriale si illumina con ciminiere, magazzini e binari creando un paesaggio sorprendentemente fotogenico e molto diverso dal volto diurno della città.",
-          "image": "/images/fuji-hero.svg"
+          "image": "/images/guides/fuji/attraction-factory-night-view-and-the-gakunan-railway-area.webp"
         }
       ],
       "foods": [
         {
           "name": "Don di shirasu fresco",
           "description": "La zona di Tagonoura è nota per i bianchetti, e una ciotola di riso con shirasu crudo o appena bollito è il modo più diretto per assaggiare il mare locale.",
-          "image": "/images/fuji-food.svg"
+          "image": "/images/guides/fuji/food-fresh-shirasu-don.webp"
         },
         {
           "name": "Tsuke Napolitan",
           "description": "Il più famoso piatto B-grade di Fuji City: noodles serviti con un ricco sugo al pomodoro in cui intingere, spesso completato con formaggio, funghi o ingredienti locali.",
-          "image": "/images/fuji-food.svg"
+          "image": "/images/guides/fuji/food-tsuke-napolitan.webp"
         },
         {
           "name": "Piatti a base di gamberetti Sakura",
           "description": "Grazie alla vicinanza della baia di Suruga, i gamberetti sakura compaiono in kakiage, ciotole di riso e menù fissi, aggiungendo un sapore tipicamente surughese alla cucina locale.",
-          "image": "/images/fuji-food.svg"
+          "image": "/images/guides/fuji/food-sakura-shrimp-dishes.webp"
         },
         {
           "name": "Tè di Fuji e dessert al tè",
           "description": "I campi di tè fanno parte del paesaggio cittadino, e i caffè locali trasformano questa identità in parfait, soft serve e dolci al tè verde.",
-          "image": "/images/fuji-food.svg"
+          "image": "/images/guides/fuji/food-fuji-tea-and-tea-desserts.webp"
         },
         {
           "name": "Bevande e sake con acqua sorgiva del Monte Fuji",
           "description": "L'acqua filtrata dal Monte Fuji plasma la cultura gastronomica locale, dal sake dal gusto pulito al tofu morbido, fino a bevande e dolci realizzati con acqua di grande purezza.",
-          "image": "/images/fuji-food.svg"
+          "image": "/images/guides/fuji/food-mt-fuji-spring-water-drinks-and-sake.webp"
         }
       ],
       "tips": [
@@ -532,59 +538,59 @@
       "name": "Shizuoka",
       "country": "Giappone",
       "description": "Città portuale storica tra la baia di Suruga e le montagne, Shizuoka unisce eredità dei Tokugawa, cultura del tè, magnifici punti panoramici sul Monte Fuji e alcuni dei migliori frutti di mare del Giappone centrale.",
-      "image": "/images/shizuoka-hero.svg",
+      "image": "/images/guides/shizuoka/hero.jpg",
       "attractions": [
         {
           "name": "Sunpu Castle Park",
           "description": "L'antico complesso del castello legato a Tokugawa Ieyasu. Oggi fossati, porte, giardini e grandi prati lo rendono uno dei luoghi migliori per capire la vecchia Sumpu con una piacevole passeggiata nel centro cittadino.",
-          "image": "/images/shizuoka-hero.svg"
+          "image": "/images/guides/shizuoka/attraction-sunpu-castle-park.webp"
         },
         {
           "name": "Santuario Shizuoka Sengen",
           "description": "Un complesso di santuari riccamente decorato ai piedi delle montagne, noto per i suoi edifici vermigli e per il profondo legame con la storia spirituale e politica della regione.",
-          "image": "/images/shizuoka-hero.svg"
+          "image": "/images/guides/shizuoka/attraction-shizuoka-sengen-shrine.webp"
         },
         {
           "name": "Santuario Kunozan Toshogu",
           "description": "Raggiungibile tramite una lunga scalinata o con la funivia di Nihondaira, questo santuario sontuoso custodisce Tokugawa Ieyasu e regala splendide viste sul mare e sulla costa di Shimizu.",
-          "image": "/images/shizuoka-hero.svg"
+          "image": "/images/guides/shizuoka/attraction-kunozan-toshogu-shrine.webp"
         },
         {
           "name": "Nihondaira Yume Terrace",
           "description": "Un osservatorio panoramico celebre per le ampie vedute sul Monte Fuji, sulla baia di Suruga, sui campi di tè e sul porto di Shimizu. Al mattino, con cielo limpido, la vista è particolarmente nitida.",
-          "image": "/images/shizuoka-hero.svg"
+          "image": "/images/guides/shizuoka/attraction-nihondaira-yume-terrace.webp"
         },
         {
           "name": "Miho no Matsubara",
           "description": "Una celebre pineta costiera che fa parte del paesaggio del sito patrimonio mondiale del Monte Fuji. L'insieme di pini, brezza marina e montagna sullo sfondo rappresenta al meglio Shizuoka.",
-          "image": "/images/shizuoka-hero.svg"
+          "image": "/images/guides/shizuoka/attraction-miho-no-matsubara.webp"
         }
       ],
       "foods": [
         {
           "name": "Shizuoka Oden",
           "description": "Oden cotto in un brodo scuro e servito con polvere di pesce e alga verde. È uno dei piatti simbolo della città, perfetto soprattutto nei vicoli tradizionali dedicati all'oden.",
-          "image": "/images/shizuoka-food.svg"
+          "image": "/images/guides/shizuoka/food-shizuoka-oden.webp"
         },
         {
           "name": "Tonno del porto di Shimizu",
           "description": "Shimizu è nota da tempo per il tonno, quindi sushi e ciotole di riso qui risultano spesso molto freschi e più convenienti rispetto alle grandi aree turistiche.",
-          "image": "/images/shizuoka-food.svg"
+          "image": "/images/guides/shizuoka/food-shimizu-port-tuna.webp"
         },
         {
           "name": "Gamberetti Sakura",
           "description": "Questi piccoli gamberi rosa della baia di Suruga si gustano crudi in stagione, in kakiage fritto o sul riso. Il loro sapore dolce e marino è strettamente legato alla zona di Yui.",
-          "image": "/images/shizuoka-food.svg"
+          "image": "/images/guides/shizuoka/food-sakura-shrimp.webp"
         },
         {
           "name": "Shirasu",
           "description": "Le bianchetti fresche o leggermente bollite compaiono in donburi, menù fissi e piatti da izakaya lungo la baia. Sono un gusto tipicamente costiero della regione.",
-          "image": "/images/shizuoka-food.svg"
+          "image": "/images/guides/shizuoka/food-whitebait-shirasu.webp"
         },
         {
           "name": "Tè di Shizuoka e dolci al tè",
           "description": "Dal raffinato sencha ai dessert matcha e al gelato al tè, la cultura del tè di Shizuoka si può bere, assaggiare e acquistare in tutta la città.",
-          "image": "/images/shizuoka-food.svg"
+          "image": "/images/guides/shizuoka/food-shizuoka-tea-and-tea-sweets.webp"
         }
       ],
       "tips": [
@@ -648,54 +654,54 @@
         {
           "name": "Parco Odori",
           "description": "Un parco che si estende per 1,5 km e funge da sito principale del Festival della Neve di Sapporo.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/sapporo/attraction-odori-park.webp"
         },
         {
           "name": "Museo della Birra di Sapporo",
           "description": "L'unico museo della birra in Giappone, situato in uno storico edificio in mattoni.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/sapporo/attraction-sapporo-beer-museum.webp"
         },
         {
           "name": "Susukino",
           "description": "Uno dei tre principali quartieri di intrattenimento del Giappone, vivace con vita notturna e ristoranti.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/sapporo/attraction-susukino.webp"
         },
         {
           "name": "Santuario di Hokkaido",
           "description": "Un santuario dedicato alle divinità protettrici di Hokkaido, famoso anche per i fiori di ciliegio.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/sapporo/attraction-hokkaido-shrine.webp"
         },
         {
           "name": "Parco Shiroi Koibito",
           "description": "Un parco a tema dove è possibile visitare la fabbrica del famoso biscotto 'Shiroi Koibito'.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/sapporo/attraction-shiroi-koibito-park.webp"
         }
       ],
       "foods": [
         {
           "name": "Miso Ramen",
           "description": "Sapporo è la città natale del Miso Ramen.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/sapporo/food-miso-ramen.webp"
         },
         {
           "name": "Soup Curry",
           "description": "Una zuppa leggera al gusto di curry servita con verdure e carne.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/sapporo/food-soup-curry.webp"
         },
         {
           "name": "Genghis Khan",
           "description": "Un piatto locale rappresentativo di Hokkaido a base di agnello alla griglia e verdure.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/sapporo/food-genghis-khan.webp"
         },
         {
           "name": "Kaisendon",
           "description": "Una ciotola di riso ricoperta generosamente di frutti di mare freschi.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/sapporo/food-kaisendon.webp"
         },
         {
           "name": "Gelato Soft",
           "description": "Gelato ricco e morbido fatto con latte fresco di Hokkaido.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/sapporo/food-soft-serve-ice-cream.webp"
         }
       ],
       "tips": [
@@ -768,17 +774,17 @@
         {
           "name": "Pantheon",
           "description": "Un tempio per tutti gli dei, un capolavoro dell'antica architettura romana.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/rome/attraction-pantheon.webp"
         },
         {
           "name": "Musei Vaticani",
           "description": "Uno dei musei più grandi del mondo, che espone arte collezionata dai papi nel corso della storia.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/rome/attraction-vatican-museums.webp"
         },
         {
           "name": "Foro Romano",
           "description": "Il centro della vita politica, economica e religiosa nell'antica Roma.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/rome/attraction-roman-forum.webp"
         }
       ],
       "foods": [
@@ -795,17 +801,17 @@
         {
           "name": "Cacio e Pepe",
           "description": "Un piatto di pasta tradizionale romano fatto solo con formaggio e pepe.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/rome/food-cacio-e-pepe.webp"
         },
         {
           "name": "Pizza al Taglio",
           "description": "Pizza in stile romano cotta in teglie rettangolari e venduta al taglio.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/rome/food-pizza-al-taglio.webp"
         },
         {
           "name": "Tiramisù",
           "description": "Un classico dessert italiano fatto con caffè, mascarpone e cacao in polvere.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/rome/food-tiramisu.webp"
         }
       ],
       "tips": [
@@ -863,69 +869,69 @@
       "name": "Vaticano",
       "country": "Città del Vaticano",
       "description": "La Città del Vaticano è lo stato sovrano più piccolo del mondo, ma concentra Basilica di San Pietro, Musei Vaticani e Cappella Sistina in uno dei luoghi più densi d'Europa per simboli religiosi, arte rinascimentale e ritualità viva.",
-      "image": "/images/empty.png",
+      "image": "/images/guides/vatican/hero.jpg",
       "attractions": [
         {
           "name": "Basilica di San Pietro",
           "description": "Il cuore del cattolicesimo colpisce prima per la scala e poi per la luce, le sculture e il peso cerimoniale dello spazio interno. Vale la pena dedicarle tempo vero, non solo una foto in facciata.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/vatican/attraction-st-peter-s-basilica.webp"
         },
         {
           "name": "Piazza San Pietro",
           "description": "Il colonnato di Bernini mostra in modo chiarissimo come l'architettura possa organizzare uno spazio rituale. Mattina, pomeriggio e sera qui sembrano quasi tre luoghi diversi.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/vatican/attraction-st-peter-s-square.webp"
         },
         {
           "name": "Musei Vaticani",
           "description": "Più che un museo unico, sono un lungo percorso attraverso collezioni papali, gallerie, sculture, mappe e grandi sale dipinte. La quantità è tale che conta molto di più il ritmo della visita che la pretesa di vedere tutto.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/vatican/attraction-vatican-museums.webp"
         },
         {
           "name": "Cappella Sistina",
           "description": "È il culmine della maggior parte delle visite e dal vivo appare più solenne e controllata di quanto molti immaginino. Entrarci con un minimo di contesto iconografico cambia parecchio l'esperienza.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/vatican/attraction-sistine-chapel.webp"
         },
         {
           "name": "Cupola di San Pietro",
           "description": "La salita regala una delle viste più forti di Roma, con la piazza, la città e la geometria della basilica che finalmente si ricompongono insieme. Le scale sono strette e impegnative, ma ne vale la pena.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/vatican/attraction-st-peter-s-dome.webp"
         },
         {
           "name": "Grotte Vaticane",
           "description": "Sotto la basilica l'atmosfera cambia completamente e diventa molto più raccolta e devozionale. Aiutano a capire San Pietro come luogo di pellegrinaggio vivo, non solo come monumento celebre.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/vatican/attraction-vatican-grottoes.webp"
         }
       ],
       "foods": [
         {
           "name": "Pizza al taglio romana",
           "description": "Tra Prati e Borgo Pio è una delle soluzioni più pratiche prima o dopo musei e basilica. Permette di mangiare bene senza perdere troppo tempo nel mezzo della giornata.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/vatican/food-roman-pizza-al-taglio.webp"
         },
         {
           "name": "Suppli",
           "description": "Il classico fritto di riso romano è perfetto tra una coda e un ingresso prenotato. Non è propriamente 'cucina vaticana', ma racconta bene il fatto che l'area vive comunque del ritmo quotidiano di Roma.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/vatican/food-suppli.webp"
         },
         {
           "name": "Carbonara",
           "description": "Se vuoi un pranzo seduto e davvero romano dopo San Pietro o i musei, resta una scelta molto affidabile. In zona Prati spesso si mangia con più calma che accanto ai monumenti.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/vatican/food-carbonara.webp"
         },
         {
           "name": "Cacio e pepe",
           "description": "Semplice, intensa e molto romana, funziona bene quando vuoi qualcosa di locale ma non eccessivamente pesante dopo ore di visita. È facile trovarla bene nei quartieri subito fuori dal confine vaticano.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/vatican/food-cacio-e-pepe.webp"
         },
         {
           "name": "Gelato",
           "description": "Una pausa piccola ma utile tra piazza, passeggiate sul Tevere e stanchezza da museo. Nelle giornate vaticane si cammina e si aspetta più di quanto sembri.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/vatican/food-gelato.webp"
         },
         {
           "name": "Maritozzo ed espresso",
           "description": "Una colazione molto adatta alle mattine con ingresso presto. Leggera ma locale, si gestisce bene nei bar di quartiere prima di entrare.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/vatican/food-maritozzo-and-espresso.webp"
         }
       ],
       "tips": [
@@ -986,69 +992,69 @@
       "name": "Pisa",
       "country": "Italia",
       "description": "Pisa viene spesso ridotta alla Torre Pendente, ma la città funziona molto meglio se letta come un piccolo centro toscano universitario dove Piazza dei Miracoli, il lungarno e un ritmo locale più calmo convivono ancora con grande forza.",
-      "image": "/images/empty.png",
+      "image": "/images/guides/pisa/hero.jpg",
       "attractions": [
         {
           "name": "Piazza dei Miracoli",
           "description": "Il cuore di Pisa non è la torre da sola ma l'intero insieme monumentale di Duomo, Battistero, Torre e Camposanto. Anche con poco tempo conviene girarla con calma e guardarla come un'unica composizione.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/pisa/attraction-piazza-dei-miracoli.webp"
         },
         {
           "name": "Torre Pendente di Pisa",
           "description": "È talmente famosa da sembrare quasi scontata, ma dal vivo inclinazione e dettaglio marmoreo hanno un impatto molto più forte del previsto. L'ingresso a orario la rende una visita da pianificare, non da improvvisare.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/pisa/attraction-leaning-tower-of-pisa.webp"
         },
         {
           "name": "Duomo e Battistero",
           "description": "Raccontano la forza di Pisa in epoca di repubblica marinara molto meglio di quanto faccia la torre da sola. Proporzioni, luce e materia li rendono fondamentali, non semplici aggiunte.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/pisa/attraction-duomo-and-baptistery.webp"
         },
         {
           "name": "Camposanto Monumentale",
           "description": "Il lungo chiostro funerario cambia il tono della visita e porta dentro una dimensione più raccolta e storica. È uno dei luoghi migliori per sentire il peso del tempo, non solo per fare una foto.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/pisa/attraction-camposanto-monumentale.webp"
         },
         {
           "name": "Piazza dei Cavalieri",
           "description": "Rivela che Pisa non è soltanto un'immagine da cartolina. Qui emergono il lato civile, universitario e istituzionale della città, molto utile per darle profondità.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/pisa/attraction-piazza-dei-cavalieri.webp"
         },
         {
           "name": "Lungarni e Tuttomondo",
           "description": "La passeggiata sull'Arno e il murale di Keith Haring aggiungono un livello moderno e quotidiano che molti visitatori frettolosi saltano del tutto. È qui che Pisa torna a sembrare una città vera.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/pisa/attraction-lungarni-and-tuttomondo.webp"
         }
       ],
       "foods": [
         {
           "name": "Cecina",
           "description": "La sottile torta di ceci è uno dei modi più semplici per assaggiare la costa toscana in forma veloce e concreta. Si adatta benissimo a itinerari brevi.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/pisa/food-cecina.webp"
         },
         {
           "name": "Bordatino alla pisana",
           "description": "Una zuppa rustica a base di farina di mais, fagioli e verdure che ha più senso in trattorie locali che nei ristoranti attaccati ai monumenti.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/pisa/food-bordatino-alla-pisana.webp"
         },
         {
           "name": "Stoccafisso alla pisana",
           "description": "Piatto tradizionale che riflette bene il legame storico di Pisa con il mare e i commerci. È locale senza risultare eccessivamente pesante.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/pisa/food-stoccafisso-alla-pisana.webp"
         },
         {
           "name": "Salumi toscani e pecorino",
           "description": "A Pisa spesso funzionano meglio soluzioni semplici e molto territoriali rispetto a una ristorazione troppo costruita. Con un calice di vino rallentano bene la giornata.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/pisa/food-tuscan-salumi-and-pecorino.webp"
         },
         {
           "name": "Pappardelle al cinghiale",
           "description": "Non sono esclusive di Pisa ma restano uno dei pasti più soddisfacenti dell'area toscana. Conviene mangiarle un po' lontano dagli indirizzi più turistici.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/pisa/food-pappardelle-al-cinghiale.webp"
         },
         {
           "name": "Torta co' bischeri",
           "description": "Dolce tradizionale con cacao, frutta secca e spezie che dà a Pisa una chiusura più specifica della semplice pausa gelato. Funziona molto bene nel pomeriggio con il caffè.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/pisa/food-torta-co-bischeri.webp"
         }
       ],
       "tips": [
@@ -1108,69 +1114,69 @@
       "name": "Firenze",
       "country": "Italia",
       "description": "Firenze è una delle grandi città europee da vivere a piedi, dove arte e architettura rinascimentale, il profilo dominante del Duomo, l'Arno e l'Oltrarno, e una cucina toscana molto densa convivono in un centro storico sorprendentemente compatto.",
-      "image": "/images/empty.png",
+      "image": "/images/guides/florence/hero.jpg",
       "attractions": [
         {
           "name": "Piazza del Duomo e Santa Maria del Fiore",
           "description": "Per molti visitatori Firenze comincia qui: cattedrale, battistero e campanile di Giotto concentrati in uno spazio che resta solenne anche quando è pieno. Conviene guardarlo da più angoli nelle vie intorno, non solo frontalmente.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/florence/attraction-piazza-del-duomo-and-santa-maria-del-fiore.webp"
         },
         {
           "name": "Galleria degli Uffizi",
           "description": "Uno dei luoghi centrali per capire davvero la pittura rinascimentale. Più del numero di opere conta il ritmo con cui riesci a vederle e l'energia che riesci a conservare.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/florence/attraction-uffizi-gallery.webp"
         },
         {
           "name": "Ponte Vecchio",
           "description": "Non è solo un ponte fotografico ma anche il passaggio simbolico tra la Firenze più cerimoniale e quella più vissuta sull'altra riva. Rende meglio dentro una passeggiata più ampia che come tappa isolata.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/florence/attraction-ponte-vecchio.webp"
         },
         {
           "name": "Oltrarno e Santo Spirito",
           "description": "Qui laboratori, wine bar, piazze di quartiere e un tono più umano bilanciano l'immagine di Firenze come città-museo. Basta una sera in questa zona per cambiare la percezione del viaggio.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/florence/attraction-oltrarno-and-santo-spirito.webp"
         },
         {
           "name": "Piazza della Signoria e Palazzo Vecchio",
           "description": "Uno spazio in cui storia civica e scultura all'aperto si sovrappongono naturalmente. Si collega molto bene con Uffizi e area Duomo e funziona tanto di giorno quanto dopo il tramonto.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/florence/attraction-piazza-della-signoria-and-palazzo-vecchio.webp"
         },
         {
           "name": "Piazzale Michelangelo",
           "description": "Il punto panoramico classico per leggere insieme tutto lo skyline fiorentino. Il tramonto è celebre, ma arrivare un po' prima spesso regala un equilibrio migliore di luce e spazio.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/florence/attraction-piazzale-michelangelo.webp"
         }
       ],
       "foods": [
         {
           "name": "Bistecca alla fiorentina",
           "description": "È il pasto simbolo di Firenze ma va pensato come una cena importante, non come una portata qualsiasi. Di solito ha molto più senso condividerla.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/florence/food-bistecca-alla-fiorentina.webp"
         },
         {
           "name": "Ribollita",
           "description": "Mostra il lato toscano più profondo e domestico della città molto meglio di tanti piatti turistici. Con il fresco rende ancora di più.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/florence/food-ribollita.webp"
         },
         {
           "name": "Pappa al pomodoro",
           "description": "Morbida, confortante e poco pesante, è un'ottima soluzione a pranzo tra una chiesa e un museo. Ha quella semplicità toscana che a Firenze funziona molto bene.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/florence/food-pappa-al-pomodoro.webp"
         },
         {
           "name": "Lampredotto",
           "description": "Il panino di strada più identitario di Firenze, capace di raccontare la quotidianità cittadina meglio di una cena formale. Anche chi parte diffidente spesso se lo ricorda a lungo.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/florence/food-lampredotto.webp"
         },
         {
           "name": "Schiacciata ripiena",
           "description": "Pane toscano saporito con salumi, formaggi o verdure, perfetto per le giornate molto pedonali. È facile trovarla, ma la qualità cambia parecchio da un posto all'altro.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/florence/food-schiacciata-sandwiches.webp"
         },
         {
           "name": "Cantucci con vin santo o gelato",
           "description": "Sono due chiusure molto diverse ma entrambe molto fiorentine: una più tradizionale dopo cena, l'altra più leggera durante una passeggiata serale.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/florence/food-cantucci-with-vin-santo-or-gelato.webp"
         }
       ],
       "tips": [
@@ -1231,29 +1237,29 @@
       "name": "Bangkok",
       "country": "Thailandia",
       "description": "La vibrante capitale della Thailandia, nota per i suoi santuari decorati e la vivace vita di strada.",
-      "image": "/images/empty.png",
+      "image": "/images/guides/bangkok/hero.jpg",
       "attractions": [
         {
           "name": "Grande Palazzo Reale",
           "description": "Un complesso di edifici nel cuore di Bangkok, Thailandia. Il palazzo è stato la residenza ufficiale dei re del Siam.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/bangkok/attraction-grand-palace.webp"
         },
         {
           "name": "Wat Arun",
           "description": "Il Tempio dell'Alba, un tempio buddista nel distretto di Bangkok Yai a Bangkok, Thailandia, sulla riva occidentale di Thonburi del fiume Chao Phraya.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/bangkok/attraction-wat-arun.webp"
         }
       ],
       "foods": [
         {
           "name": "Pad Thai",
           "description": "Un piatto di spaghetti di riso saltati in padella comunemente servito come cibo di strada e nella maggior parte dei ristoranti in Thailandia.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/bangkok/food-pad-thai.webp"
         },
         {
           "name": "Tom Yum Goong",
           "description": "Un tipo di zuppa thailandese piccante e aspra, solitamente cucinata con gamberi.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/bangkok/food-tom-yum-goong.webp"
         }
       ],
       "tips": [
@@ -1311,29 +1317,29 @@
       "name": "Pattaya",
       "country": "Thailandia",
       "description": "Una città turistica in Thailandia sulla costa orientale del Golfo di Thailandia, nota per le sue spiagge.",
-      "image": "/images/empty.png",
+      "image": "/images/guides/pattaya/hero.jpg",
       "attractions": [
         {
           "name": "Santuario della Verità",
           "description": "Un edificio interamente in legno pieno di sculture basate su motivi tradizionali buddisti e indù.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/pattaya/attraction-sanctuary-of-truth.webp"
         },
         {
           "name": "Giardino Tropicale di Nong Nooch",
           "description": "Un giardino botanico di 500 acri e attrazione turistica.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/pattaya/attraction-nong-nooch-tropical-garden.webp"
         }
       ],
       "foods": [
         {
           "name": "Som Tum",
           "description": "Un'insalata di papaya verde piccante.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/pattaya/food-som-tum.webp"
         },
         {
           "name": "Frutti di mare",
           "description": "Frutti di mare freschi dal Golfo di Thailandia.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/pattaya/food-seafood.webp"
         }
       ],
       "tips": [
@@ -1391,69 +1397,69 @@
       "name": "Cebu",
       "country": "Filippine",
       "description": "Cebu è la principale porta urbana delle Filippine centrali e mescola monumenti dell'epoca coloniale spagnola, una cucina locale molto forte, infrastrutture cittadine pratiche ma trafficate e accessi rapidi ai resort di Mactan, al mare e alle gite tra le isole.",
-      "image": "/images/empty.png",
+      "image": "/images/guides/cebu/hero.jpg",
       "attractions": [
         {
           "name": "Basilica Minore del Santo Nino e Croce di Magellano",
           "description": "È il cuore della Cebu storica, dove devozione cattolica, memoria coloniale e flusso continuo di visitatori convivono nello stesso spazio. È uno dei luoghi migliori per capire perché Cebu abbia un peso così forte nella storia religiosa del paese.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/cebu/attraction-basilica-minore-del-santo-nino-and-magellan-s-cross.webp"
         },
         {
           "name": "Fort San Pedro",
           "description": "Una piccola fortificazione di epoca spagnola che si visita facilmente, ma che attraverso mura, cortile e piccole esposizioni spiega bene il ruolo di Cebu come avamposto commerciale e coloniale sul mare.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/cebu/attraction-fort-san-pedro.webp"
         },
         {
           "name": "Quartiere Parian e Heritage of Cebu Monument",
           "description": "Questa zona mette insieme tracce del passato mercantile, memoria missionaria, monumenti e case storiche, permettendo di leggere la crescita urbana di Cebu con uno spostamento relativamente compatto.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/cebu/attraction-parian-district-and-the-heritage-of-cebu-monument.webp"
         },
         {
           "name": "Tops Lookout e alture di Busay",
           "description": "Dall'alto si apre una vista ampia sul centro urbano, sul porto, sul canale di Mactan e sulle luci serali. È un posto che dà il meglio verso il tramonto e nelle prime ore della notte.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/cebu/attraction-tops-lookout-and-the-busay-highlands.webp"
         },
         {
           "name": "Mactan Shrine e waterfront di Lapu-Lapu",
           "description": "È un punto legato alla battaglia di Mactan e alla figura di Lapu-Lapu, ma anche parte di una zona costiera dove resort, ristoranti di mare e uscite sull'acqua mostrano un lato molto diverso della metropoli.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/cebu/attraction-mactan-shrine-and-the-lapu-lapu-waterfront.webp"
         },
         {
           "name": "Itinerari di island hopping da Mactan",
           "description": "Le uscite in barca e snorkeling verso Hilutungan, Nalusuan o Caohagan fanno capire subito che Cebu non è solo una città. Qui il passaggio tra ritmo urbano e mare tropicale è diretto e pratico.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/cebu/attraction-mactan-island-hopping-routes.webp"
         }
       ],
       "foods": [
         {
           "name": "Lechon di Cebu",
           "description": "Il piatto simbolo di Cebu punta su pelle croccante, ripieno aromatico e carne ben condita. In molti lo trovano più deciso del lechon di Manila, e i locali più famosi possono terminare presto.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/cebu/food-cebu-lechon.webp"
         },
         {
           "name": "Seafood Sutukil",
           "description": "Il nome richiama sugba, tula e kilaw e permette di assaggiare pesce e frutti di mare grigliati, in brodo o marinati leggermente nello stesso pasto. È un ottimo formato per capire la cucina marina locale.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/cebu/food-sutukil-seafood.webp"
         },
         {
           "name": "Puso e barbecue di strada",
           "description": "Il puso, il riso racchiuso nelle foglie di cocco intrecciate, è uno dei simboli più immediati di Cebu. Con la carne alla griglia rende meglio nelle zone popolari e nei barbecue spot che nei ristoranti più eleganti.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/cebu/food-puso-and-street-barbecue.webp"
         },
         {
           "name": "Le grigliate di Larsian",
           "description": "Mangiare in stile Larsian significa entrare in un'atmosfera fatta di fumo, calore, griglie aperte e ordinazioni informali. È un'esperienza serale molto più legata al ritmo locale che alla raffinatezza.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/cebu/food-larsian-grilled-nights.webp"
         },
         {
           "name": "Dolci al mango e mango essiccato",
           "description": "Cebu è uno dei luoghi più facili per godersi il mango filippino in molte forme, tra frullati, dessert e confezioni di mango essiccato che funzionano davvero come souvenir.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/cebu/food-mango-desserts-and-dried-mango.webp"
         },
         {
           "name": "Danggit e colazioni silog",
           "description": "Pesce essiccato croccante, riso all'aglio e uova compongono una colazione molto locale, utile per capire la quotidianità di Cebu oltre il comfort standard dei resort.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/cebu/food-danggit-and-silog-breakfasts.webp"
         }
       ],
       "tips": [
@@ -1513,74 +1519,74 @@
       "name": "Kyoto",
       "country": "Giappone",
       "description": "Kyoto è l'antica capitale imperiale e una delle città culturali più profonde del Giappone, dove templi e santuari Patrimonio dell'Umanità, vicoli storici, giardini stagionali, cultura del tè, artigianato e cucina raffinata formano un itinerario del Kansai ricchissimo ma da pianificare con cura.",
-      "image": "/images/kyoto-hero.svg",
+      "image": "/images/guides/kyoto/hero.jpg",
       "attractions": [
         {
           "name": "Kiyomizu-dera, Sannenzaka e Ninenzaka",
           "description": "Questo classico percorso di Higashiyama unisce la grande terrazza lignea del tempio, le viste sulla città, la cascata Otowa e le strade lastricate piene di botteghe. Partire presto rende l'esperienza molto più calma e permette di proseguire naturalmente verso la pagoda di Yasaka e le vecchie case machiya.",
-          "image": "/images/kyoto-hero.svg"
+          "image": "/images/guides/kyoto/attraction-kiyomizu-dera-sannenzaka-and-ninenzaka.webp"
         },
         {
           "name": "Fushimi Inari Taisha",
           "description": "Migliaia di torii vermigli salgono nel bosco del monte Inari, creando una delle immagini più forti di Kyoto. La parte bassa si visita facilmente, ma salendo un po' di più la folla diminuisce e il santuario diventa molto più atmosferico.",
-          "image": "/images/kyoto-hero.svg"
+          "image": "/images/guides/kyoto/attraction-fushimi-inari-taisha.webp"
         },
         {
           "name": "Arashiyama, foresta di bambù e ponte Togetsukyo",
           "description": "Arashiyama merita più di una foto veloce: foresta di bambù, ponte Togetsukyo, fiume Oi, giardino di Tenryu-ji e sentieri di Sagano stanno tutti nella stessa zona. Nei periodi di ciliegi e foliage è molto affollata, quindi mattina presto e passaggio da Kameyama Park aiutano molto.",
-          "image": "/images/kyoto-hero.svg"
+          "image": "/images/guides/kyoto/attraction-arashiyama-bamboo-grove-and-togetsukyo-bridge.webp"
         },
         {
           "name": "Kinkaku-ji",
           "description": "Ufficialmente Rokuon-ji, il Padiglione d'Oro è uno dei simboli del nord di Kyoto, con la sala reliquiario dorata riflessa nello stagno del giardino. La visita è compatta, ma gli autobus possono essere affollati: spesso conviene combinare metropolitana e bus invece di dipendere da una sola linea diretta.",
-          "image": "/images/kyoto-hero.svg"
+          "image": "/images/guides/kyoto/attraction-kinkaku-ji.webp"
         },
         {
           "name": "Gion, Hanamikoji e Yasaka Shrine",
           "description": "Vie di case da tè, facciate in legno, Yasaka Shrine e passeggiate lungo Shirakawa rendono questa una delle migliori zone serali di Kyoto. È anche un quartiere di lavoro per geiko e maiko, quindi è importante non inseguirle, non fotografarle senza permesso e rispettare le strade private.",
-          "image": "/images/kyoto-hero.svg"
+          "image": "/images/guides/kyoto/attraction-gion-hanamikoji-and-yasaka-shrine.webp"
         },
         {
           "name": "Nishiki Market, Teramachi e Shinkyogoku",
           "description": "Conosciuto come la cucina di Kyoto, Nishiki Market fa capire in poco spazio ingredienti locali come hamo, kombu, sottaceti, omelette arrotolata, namafu e dolci al matcha. Mangiare camminando è sconsigliato: è meglio usare lo spazio davanti al negozio o l'area interna dove si è comprato il cibo.",
-          "image": "/images/kyoto-food.svg"
+          "image": "/images/guides/kyoto/attraction-nishiki-market-teramachi-and-shinkyogoku.webp"
         },
         {
           "name": "Nijo Castle",
           "description": "Questo castello Patrimonio dell'Umanità aggiunge uno strato politico a un viaggio spesso dominato dai templi. Il palazzo Ninomaru, gli interni dipinti, i giardini, i portali, i fossati e la storia Tokugawa mostrano un'altra forma di potere a Kyoto.",
-          "image": "/images/kyoto-hero.svg"
+          "image": "/images/guides/kyoto/attraction-nijo-castle.webp"
         }
       ],
       "foods": [
         {
           "name": "Kyo-kaiseki",
           "description": "La cucina cerimoniale di Kyoto costruisce un percorso in cui stagionalità, stoviglie, colori, temperatura e ritmo del servizio lavorano insieme. È costosa, ma resta uno dei modi più chiari per capire l'estetica e l'ospitalità della città.",
-          "image": "/images/kyoto-food.svg"
+          "image": "/images/guides/kyoto/food-kyo-kaiseki.webp"
         },
         {
           "name": "Obanzai",
           "description": "Cucina domestica in stile Kyoto basata su verdure stagionali, tofu, pesce, piccoli piatti cotti o marinati. È molto più accessibile del kaiseki e mostra meglio come funziona la cultura alimentare locale nella vita quotidiana.",
-          "image": "/images/kyoto-food.svg"
+          "image": "/images/guides/kyoto/food-obanzai.webp"
         },
         {
           "name": "Yudofu e shojin ryori",
           "description": "Tofu caldo e cucina vegetariana buddhista sono particolarmente adatti alle zone di Nanzen-ji e Arashiyama. Il fascino è silenzioso: qualità dell'acqua, brodo di kombu, consistenza del tofu e vista sul giardino contano quanto il condimento.",
-          "image": "/images/kyoto-food.svg"
+          "image": "/images/guides/kyoto/food-yudofu-and-shojin-ryori.webp"
         },
         {
           "name": "Nishin soba e ramen di Kyoto",
           "description": "La nishin soba, con aringa cotta dolcemente, racconta una Kyoto più antica, mentre il ramen di Ichijoji e dell'area di Kyoto Station mostra il lato più quotidiano e intenso della città. Conviene lasciare spazio a entrambe le anime.",
-          "image": "/images/kyoto-food.svg"
+          "image": "/images/guides/kyoto/food-nishin-soba-and-kyoto-ramen.webp"
         },
         {
           "name": "Matcha di Uji e wagashi",
           "description": "Kyoto e la vicina Uji sono centrali nella cultura del tè giapponese, tra parfait al matcha, cerimonie del tè, dolci stagionali e dessert all'hojicha. Una pausa in una sala da tè dopo i templi può cambiare il ritmo dell'intera giornata.",
-          "image": "/images/kyoto-food.svg"
+          "image": "/images/guides/kyoto/food-uji-matcha-and-wagashi.webp"
         },
         {
           "name": "Tsukemono, namafu e yatsuhashi",
           "description": "Sottaceti di Kyoto, namafu dalla consistenza elastica e yatsuhashi profumato alla cannella sono facili da assaggiare o comprare come souvenir. Nishiki Market e i depachika dei grandi magazzini sono perfetti per confrontarli.",
-          "image": "/images/kyoto-food.svg"
+          "image": "/images/guides/kyoto/food-tsukemono-namafu-and-yatsuhashi.webp"
         }
       ],
       "tips": [
@@ -1641,74 +1647,74 @@
       "name": "Osaka",
       "country": "Giappone",
       "description": "Osaka concentra in spazi relativamente compatti la storia del castello, i neon di Dotonbori, l'energia dei mercati, i grandi terminal ferroviari di Umeda e una cultura gastronomica quotidiana che rende la città molto densa ma anche sorprendentemente gestibile.",
-      "image": "/images/empty.png",
+      "image": "/images/guides/osaka/hero.jpg",
       "attractions": [
         {
           "name": "Museo del Castello di Osaka e Osaka Castle Park",
           "description": "È uno dei simboli più forti della città e collega la memoria di Toyotomi Hideyoshi, le campagne di Osaka, i grandi fossati, le mura in pietra e la torre ricostruita che oggi funziona da museo e punto panoramico. Va vissuto come un intero distretto storico, non come un singolo edificio.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/osaka/attraction-osaka-castle-museum-and-osaka-castle-park.webp"
         },
         {
           "name": "Dotonbori",
           "description": "Il tratto più famoso di Minami unisce passeggiate lungo il canale, insegne gigantesche, una forte tradizione di spettacolo e una densità continua di locali. Più che un semplice luogo da fotografare, è il punto in cui l'energia commerciale di Osaka si sente al massimo volume.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/osaka/attraction-dotonbori.webp"
         },
         {
           "name": "Universal Studios Japan",
           "description": "Grande parco a tema di Osaka, nel quartiere di Konohana, in continua evoluzione dalla sua apertura nel 2001. È particolarmente noto per le attrazioni di richiamo internazionale e per aree tematiche come Super Nintendo World, The Wizarding World of Harry Potter e Minion Park.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/osaka/attraction-universal-studios-japan.webp"
         },
         {
           "name": "Mercato di Kuromon",
           "description": "Questo mercato coperto di circa 580 metri vicino a Nipponbashi è una delle introduzioni più immediate alla reputazione gastronomica di Osaka. Pesce, frutta, sushi, fritti e piccoli assaggi convivono in poco spazio, anche se nelle ore di punta la folla è notevole.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/osaka/attraction-kuromon-market.webp"
         },
         {
           "name": "Shinsekai e Tsutenkaku",
           "description": "Attorno a Tsutenkaku sopravvive una Osaka più popolare, retrò e meno levigata rispetto ai quartieri commerciali del nord. Insegne fitte, kushikatsu, la figura di Billiken e l'atmosfera serale sono gli elementi che danno carattere a tutta la zona.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/osaka/attraction-shinsekai-and-tsutenkaku-tower.webp"
         },
         {
           "name": "Umeda Sky Building e Floating Garden Observatory",
           "description": "È uno dei grandi punti panoramici di Kita e offre viste ampie sui grattacieli di Umeda e verso il lato del fiume Yodo. Funziona bene di giorno, ma la fascia tra tardo pomeriggio e notte è la più suggestiva.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/osaka/attraction-umeda-sky-building-floating-garden-observatory.webp"
         },
         {
           "name": "Nakanoshima",
           "description": "L'isola urbana tra i fiumi Dojima e Tosabori propone musei, architettura civica, ponti scenografici, passeggiate sull'acqua e caffè più tranquilli. È uno dei modi migliori per scoprire un volto più elegante e culturale del centro di Osaka.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/osaka/attraction-nakanoshima.webp"
         }
       ],
       "foods": [
         {
           "name": "Takoyaki",
           "description": "Il simbolo più immediato dello street food di Osaka vive sul contrasto tra l'esterno appena dorato e l'interno morbido e bollente. Ogni negozio cambia impasto, quantità di polpo, salsa e finitura, quindi il confronto tra più tappe è parte del piacere.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/osaka/food-takoyaki.webp"
         },
         {
           "name": "Okonomiyaki",
           "description": "Uno dei grandi comfort food della città, costruito su pastella alla piastra, cavolo e spesso maiale, con un'identità più da pasto completo che da semplice spuntino. Molti locali usano una base con dashi e a volte yam per una consistenza più soffice.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/osaka/food-okonomiyaki.webp"
         },
         {
           "name": "Kushikatsu",
           "description": "Spiedini di carne, pesce o verdure fritti in modo leggero e serviti in ambienti molto informali. Shinsekai è l'area più associata a questo stile, e la regola del non intingere due volte nella salsa resta parte del rito classico di Osaka.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/osaka/food-kushikatsu.webp"
         },
         {
           "name": "Kitsune Udon",
           "description": "Un piatto di noodle molto rappresentativo di Osaka, con udon più morbidi, brodo delicato e tofu fritto condito. È perfetto quando vuoi una pausa più equilibrata rispetto alle specialità fritte e più pesanti.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/osaka/food-kitsune-udon.webp"
         },
         {
           "name": "Osaka sushi e hakozushi",
           "description": "Il sushi pressato in scatola e altre forme di sushi in stile Osaka raccontano bene la storia commerciale della città e si distinguono chiaramente dall'Edomae. Aggiungono una nota più storica e regionale all'itinerario gastronomico.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/osaka/food-osaka-sushi-and-hakozushi.webp"
         },
         {
           "name": "Butaman",
           "description": "I panini al vapore ripieni di carne sono uno dei cibi più pratici da prendere al volo a Osaka, a metà tra snack e piccolo pasto. Raccontano la quotidianità cittadina meglio di molti piatti più celebrati.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/osaka/food-butaman.webp"
         }
       ],
       "tips": [
@@ -1769,69 +1775,69 @@
       "name": "Sydney",
       "country": "Australia",
       "description": "Sydney unisce il paesaggio del porto più riconoscibile d'Australia, spostamenti in traghetto, storia coloniale, cultura da spiaggia e una scena gastronomica fatta tanto di brunch e caffè quanto di seafood e cucina multiculturale.",
-      "image": "/images/empty.png",
+      "image": "/images/guides/sydney/hero.jpg",
       "attractions": [
         {
           "name": "Sydney Opera House",
           "description": "È il simbolo assoluto della città, ma funziona meglio quando non la tratti come un semplice punto foto. Le viste circostanti, un tour degli interni o uno spettacolo aiutano a capire perché questo edificio conti così tanto nell'identità di Sydney.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/sydney/attraction-sydney-opera-house.webp"
         },
         {
           "name": "Circular Quay e The Rocks",
           "description": "Qui si concentrano insieme il nodo dei trasporti e una delle letture più immediate della città. Circular Quay mette nello stesso sguardo Opera House e Harbour Bridge, mentre The Rocks aggiunge vicoli storici, pub, mercatini e il lato più antico della Sydney coloniale.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/sydney/attraction-circular-quay-and-the-rocks.webp"
         },
         {
           "name": "Sydney Harbour Bridge e Pylon Lookout",
           "description": "Il ponte dà forma visiva a tutto il porto e aiuta a percepire la scala reale di Sydney. Anche senza fare una bridge climb completa, il Pylon o le passeggiate sul lato di Milsons Point bastano per ottenere viste molto forti.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/sydney/attraction-sydney-harbour-bridge-and-pylon-views.webp"
         },
         {
           "name": "Royal Botanic Garden e Mrs Macquarie's Chair",
           "description": "È uno dei punti migliori per capire che Sydney vive tanto di prospettive aperte e di luce quanto di monumenti. Giardini, acqua e skyline si fondono in modo estremamente naturale.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/sydney/attraction-royal-botanic-garden-and-mrs-macquarie-s-chair.webp"
         },
         {
           "name": "Bondi Beach e Bondi to Coogee Coastal Walk",
           "description": "È la porta d'ingresso più chiara alla cultura balneare di Sydney, con scogliere, piscine oceaniche, surf, caffè e un senso di apertura che cambia davvero il viaggio urbano.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/sydney/attraction-bondi-beach-and-the-bondi-to-coogee-coastal-walk.webp"
         },
         {
           "name": "Darling Harbour e Barangaroo",
           "description": "Questo lato più contemporaneo della città è utile per vedere come Sydney combina waterfront, ristorazione, grandi spazi pubblici, musei e riqualificazione urbana. È molto meno storico di The Rocks e molto più legato alla Sydney attuale.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/sydney/attraction-darling-harbour-and-barangaroo.webp"
         }
       ],
       "foods": [
         {
           "name": "Flat White",
           "description": "A Sydney il flat white non è solo un caffè ma parte del ritmo quotidiano. La cultura del bar qui conta davvero e merita tempo, non solo una sosta rapida.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/sydney/food-flat-white.webp"
         },
         {
           "name": "Brunch australiano",
           "description": "Pane, uova, verdure stagionali e piatti curati sono una delle espressioni più forti della Sydney di tutti i giorni. I quartieri un po' più locali spesso lasciano ricordi migliori delle zone puramente turistiche.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/sydney/food-australian-style-brunch.webp"
         },
         {
           "name": "Seafood e Sydney Rock Oysters",
           "description": "La presenza del porto si sente chiaramente a tavola, e ostriche, gamberi e pesce ben preparato sono uno dei modi più diretti per entrare nel carattere gastronomico della città.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/sydney/food-sydney-rock-oysters-and-seafood.webp"
         },
         {
           "name": "Fish and Chips",
           "description": "È uno dei pasti più facili da legare a traghetti, passeggiate sul lungomare o giornate di spiaggia. A Sydney ha più senso vicino all'acqua che nel cuore del CBD.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/sydney/food-fish-and-chips.webp"
         },
         {
           "name": "Meat Pie",
           "description": "È uno dei cibi australiani più pratici da mangiare al volo e funziona bene tra un tratto a piedi e uno in trasporto pubblico. Racconta il lato quotidiano, non quello patinato, della cucina locale.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/sydney/food-meat-pie.webp"
         },
         {
           "name": "Cucina multiculturale",
           "description": "Uno dei veri punti forti di Sydney è la facilità con cui convivono tavole asiatiche, mediorientali, mediterranee e modern australian. La città funziona meglio quando la vivi come un mosaico di cucine, non come una sola specialità.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/sydney/food-multicultural-dining.webp"
         }
       ],
       "tips": [
@@ -1891,69 +1897,69 @@
       "name": "Melbourne",
       "country": "Australia",
       "description": "Melbourne è una città di tram, laneway, caffè, mercati, sport, arte e cultura urbana quotidiana, e tende a piacere di più a chi resta abbastanza a lungo da assorbirne il ritmo invece di inseguire solo grandi icone.",
-      "image": "/images/empty.png",
+      "image": "/images/guides/melbourne/hero.jpg",
       "attractions": [
         {
           "name": "Flinders Street Station e Federation Square",
           "description": "La facciata storica della stazione e la piazza contemporanea di fronte costruiscono una delle scene urbane più riconoscibili della città. È il punto più semplice da cui partire per orientarsi.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/melbourne/attraction-flinders-street-station-and-federation-square.webp"
         },
         {
           "name": "Laneway e arcades",
           "description": "Hosier Lane, Degraves Street, Block Arcade e spazi simili spiegano bene perché Melbourne sia più una città di dettagli che di monumenti giganti. Murales, piccoli bar, boutique e passaggi storici danno spessore al centro.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/melbourne/attraction-laneways-and-arcades.webp"
         },
         {
           "name": "Queen Victoria Market",
           "description": "È una delle istituzioni quotidiane più importanti di Melbourne e un ottimo luogo per leggere la città attraverso prodotti freschi, food hall, snack, negozi e mescolanza culturale.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/melbourne/attraction-queen-victoria-market.webp"
         },
         {
           "name": "Southbank e NGV",
           "description": "Riverside, musei, ristoranti e cultura convivono qui in una forma molto facile da vivere. È perfetto quando vuoi un pomeriggio che alterni passeggiata e spazi interni senza sentirti mai forzato.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/melbourne/attraction-southbank-and-the-ngv.webp"
         },
         {
           "name": "Royal Botanic Gardens e Shrine of Remembrance",
           "description": "Questa zona rallenta il ritmo del centro e aggiunge verde, architettura commemorativa e buone prospettive sullo skyline. Funziona bene come pausa tra parti più dense del CBD.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/melbourne/attraction-royal-botanic-gardens-and-shrine-of-remembrance.webp"
         },
         {
           "name": "St Kilda Beach e molo",
           "description": "St Kilda porta il mare dentro un viaggio urbano senza complicare troppo la logistica, grazie al collegamento in tram. Passeggiate, caffè e luce serale cambiano l'atmosfera dell'intera giornata.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/melbourne/attraction-st-kilda-beach-and-pier.webp"
         }
       ],
       "foods": [
         {
           "name": "Specialty coffee e flat white",
           "description": "La cultura del caffè a Melbourne è una delle vere identità della città, e non va trattata come un dettaglio secondario. Il bar qui è parte integrante dell'esperienza urbana.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/melbourne/food-specialty-coffee-and-flat-white.webp"
         },
         {
           "name": "Brunch in stile Melbourne",
           "description": "Uova, pane, verdure, piatti curati e ingredienti di qualità fanno del brunch una delle categorie gastronomiche più affidabili e rappresentative della città.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/melbourne/food-melbourne-brunch.webp"
         },
         {
           "name": "Meat pie e sausage roll",
           "description": "Sono classici da bakery e mercato, pratici e perfetti per una città che spesso si esplora in movimento. Mostrano il lato più concreto dell'alimentazione australiana.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/melbourne/food-meat-pie-and-sausage-roll.webp"
         },
         {
           "name": "Italian dining",
           "description": "L'eredità italiana è ancora molto visibile nella vita gastronomica di Melbourne, tra pasta, pizza e gelato. Non è una semplice aggiunta internazionale ma una parte strutturale della città.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/melbourne/food-italian-dining.webp"
         },
         {
           "name": "Noodle e cucina asiatica casual",
           "description": "Dalla Chinatown in poi, la città offre un ventaglio molto ampio di cucina cinese e del Sud-est asiatico che si inserisce perfettamente nei pranzi veloci e nelle serate senza formalità.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/melbourne/food-asian-noodles-and-dumplings.webp"
         },
         {
           "name": "Snack di mercato e dessert",
           "description": "Melbourne si presta bene a mangiare per tappe brevi tra mercati, bakery e dolci, più che soltanto attraverso grandi pasti strutturati. Questo stile si adatta molto bene al modo in cui si vive la città.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/melbourne/food-market-snacks-and-desserts.webp"
         }
       ],
       "tips": [
@@ -2013,69 +2019,69 @@
       "name": "Singapore",
       "country": "Singapore",
       "description": "Singapore concentra in uno spazio molto compatto una rete MRT estremamente efficiente, skyline futuristici, quartieri culturali nettamente distinti e una delle più forti culture gastronomiche quotidiane del mondo grazie agli hawker centre.",
-      "image": "/images/empty.png",
+      "image": "/images/guides/singapore/hero.jpg",
       "attractions": [
         {
           "name": "Marina Bay e area del Merlion",
           "description": "È il cuore visivo della Singapore contemporanea, con passeggiate sul lungomare, hotel iconici, skyline finanziario e una trasformazione molto evidente tra luce del giorno e sera.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/singapore/attraction-marina-bay-and-the-merlion-area.webp"
         },
         {
           "name": "Gardens by the Bay",
           "description": "Pochi luoghi raccontano il rapporto tra urbanistica e verde di Singapore meglio di questo complesso. Supertree, serre climatizzate e waterfront formano un insieme che è insieme attrazione e dichiarazione d'identità urbana.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/singapore/attraction-gardens-by-the-bay.webp"
         },
         {
           "name": "Chinatown",
           "description": "Templi, shophouse, hawker culture e nuovi ristoranti convivono a distanza molto ravvicinata, rendendo Chinatown uno dei quartieri più utili per leggere la profondità culturale della città al di là del suo lato più lucido.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/singapore/attraction-chinatown.webp"
         },
         {
           "name": "Kampong Glam e Sultan Mosque",
           "description": "Qui la città mostra un lato più stratificato, con eredità malese-musulmana, boutique, caffè, murales e strade come Arab Street e Haji Lane che cambiano subito il ritmo del viaggio.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/singapore/attraction-kampong-glam-and-sultan-mosque.webp"
         },
         {
           "name": "Little India",
           "description": "Colori, templi, mercati, profumi e ristorazione fitta rendono questo quartiere una delle espressioni più dirette della Singapore multiculturale. Colpisce ancora di più proprio perché il resto della città appare così ordinato.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/singapore/attraction-little-india.webp"
         },
         {
           "name": "Singapore Botanic Gardens",
           "description": "Mostrano l'altro volto della città-stato: uno spazio verde curato e ampio che si stacca dalla densità di Marina Bay pur restando ben integrato nella mobilità urbana.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/singapore/attraction-singapore-botanic-gardens.webp"
         }
       ],
       "foods": [
         {
           "name": "Hainanese Chicken Rice",
           "description": "È uno dei piatti quotidiani più rappresentativi di Singapore, costruito sull'equilibrio tra pollo, riso profumato e salse. Nei contesti hawker rende spesso più che nei locali formali.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/singapore/food-hainanese-chicken-rice.webp"
         },
         {
           "name": "Laksa",
           "description": "Noodle in brodo ricco di cocco e spezie che raccontano bene la stratificazione culturale della cucina locale. È uno dei piatti che meglio fa percepire il carattere del Sud-est asiatico in città.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/singapore/food-laksa.webp"
         },
         {
           "name": "Chili Crab",
           "description": "Uno dei grandi simboli gastronomici di Singapore, basato su salsa agrodolce-piccante, granchio e panini per raccogliere tutto il condimento. Funziona meglio come cena vera e propria.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/singapore/food-chili-crab.webp"
         },
         {
           "name": "Satay",
           "description": "Spiedini alla griglia con salsa di arachidi che danno il meglio in contesti serali all'aperto, quando il cibo si intreccia con il clima e con l'energia degli hawker o delle food court.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/singapore/food-satay.webp"
         },
         {
           "name": "Kaya Toast e uova morbide",
           "description": "È una delle colazioni più riconoscibili della città, leggera ma fortemente locale, ideale per iniziare la giornata senza appesantire troppo il programma.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/singapore/food-kaya-toast-and-soft-boiled-eggs.webp"
         },
         {
           "name": "Mangiare negli hawker centre",
           "description": "La vera identità gastronomica di Singapore non sta solo in un piatto ma nel sistema degli hawker centre, dove condividere più piccoli assaggi è spesso più rivelatore di qualsiasi singolo ristorante famoso.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/singapore/food-hawker-centre-eating.webp"
         }
       ],
       "tips": [
@@ -2135,74 +2141,74 @@
       "name": "Taipei",
       "country": "Taiwan",
       "description": "Taipei unisce cibo da night market, cortili templari, una delle grandi collezioni di arte cinese al mondo, spostamenti facili in MRT, sorgenti termali e skyline incorniciati dalle montagne in una capitale compatta, facile da iniziare ma più interessante quando la rallenti.",
-      "image": "/images/taipei-hero.svg",
+      "image": "/images/guides/taipei/hero.jpg",
       "attractions": [
         {
           "name": "Taipei 101 e skyline di Xinyi",
           "description": "Taipei 101 resta il riferimento moderno più chiaro della città. Abbina osservatorio o mall ai viali commerciali di Xinyi, al Sun Yat-sen Memorial Hall e alle viste serali dello skyline per un primo contatto forte con la Taipei contemporanea.",
-          "image": "/images/taipei-hero.svg"
+          "image": "/images/guides/taipei/attraction-taipei-101-and-the-xinyi-skyline.webp"
         },
         {
           "name": "National Palace Museum",
           "description": "È uno dei musei fondamentali per l'arte cinese e le collezioni imperiali, da visitare senza fretta invece che come semplice tappa rapida. Funziona molto bene nelle giornate calde o piovose e, trovandosi a Shilin, si combina bene con Beitou o con una cena da night market.",
-          "image": "/images/taipei-hero.svg"
+          "image": "/images/guides/taipei/attraction-national-palace-museum.webp"
         },
         {
           "name": "Longshan Temple e vecchia Wanhua",
           "description": "Longshan Temple è uno dei luoghi di culto popolare più importanti di Taipei, con sculture, incenso, rituali e storia di quartiere concentrati in un tempio ancora molto vissuto. Bopiliao e Huaxi Street aggiungono un forte senso di città antica.",
-          "image": "/images/taipei-hero.svg"
+          "image": "/images/guides/taipei/attraction-longshan-temple-and-old-wanhua.webp"
         },
         {
           "name": "Ximending e Ximen Red House",
           "description": "Ximending è il distretto della cultura giovane, del retail pop e dello street food leggero, più vivo dal pomeriggio alla sera. La Red House porta un ancoraggio storico e creativo, mentre le strade intorno funzionano bene per snack, shopping e osservare il flusso della città.",
-          "image": "/images/taipei-hero.svg"
+          "image": "/images/guides/taipei/attraction-ximending-and-ximen-red-house.webp"
         },
         {
           "name": "Dadaocheng e Dihua Street",
           "description": "Dadaocheng mostra una Taipei più lenta, fatta di shophouse restaurate, negozi di tè, tessuti, templi, passeggiate sul fiume, caffè e piccole botteghe creative. È una delle zone migliori per vedere come una strada commerciale storica possa rinnovarsi senza perdere carattere locale.",
-          "image": "/images/taipei-hero.svg"
+          "image": "/images/guides/taipei/attraction-dadaocheng-and-dihua-street.webp"
         },
         {
           "name": "Sorgenti termali di Beitou e pendici dello Yangmingshan",
           "description": "Beitou è la fuga termale più facile dal centro, con musei, bagni pubblici, strutture private e vapore che sale dalla valle geotermica. Aggiungi Yangmingshan se vuoi fiori, paesaggi vulcanici o aria più fresca sopra la conca urbana.",
-          "image": "/images/taipei-hero.svg"
+          "image": "/images/guides/taipei/attraction-beitou-hot-springs-and-yangmingshan-foothills.webp"
         },
         {
           "name": "Elephant Mountain e Maokong",
           "description": "Per vedere il contrasto tra skyline e montagne, sali a Xiangshan per la classica vista su Taipei 101 oppure prendi la gondola di Maokong verso case da tè e colline verdi. Entrambi mostrano quanto rapidamente Taipei passi dalla densità urbana alla natura.",
-          "image": "/images/taipei-hero.svg"
+          "image": "/images/guides/taipei/attraction-elephant-mountain-and-maokong.webp"
         }
       ],
       "foods": [
         {
           "name": "Beef Noodle Soup",
           "description": "Taipei ha centinaia di indirizzi per la zuppa di noodles con manzo, dai banconi locali ai nomi più celebri. Cerca brodo brasato profondo, carne tenera, noodles elastici, verdure in salamoia e un buon equilibrio tra ricchezza e pulizia.",
-          "image": "/images/taipei-food.svg"
+          "image": "/images/guides/taipei/food-beef-noodle-soup.webp"
         },
         {
           "name": "Xiaolongbao",
           "description": "I ravioli in brodo hanno radici Jiangnan ma a Taipei sono diventati uno dei pasti più riconoscibili per chi visita la città. Le versioni migliori sono delicate, con sfoglia sottile, brodo caldo e chiusura pulita di zenzero e aceto.",
-          "image": "/images/taipei-food.svg"
+          "image": "/images/guides/taipei/food-xiaolongbao.webp"
         },
         {
           "name": "Lu Rou Fan",
           "description": "Riso con maiale brasato: umile, veloce e profondamente locale. Il maiale tritato o tagliato fine viene cotto lentamente in salsa di soia e servito sul riso, spesso con tofu, uovo, verdure o zuppa a lato.",
-          "image": "/images/taipei-food.svg"
+          "image": "/images/guides/taipei/food-lu-rou-fan.webp"
         },
         {
           "name": "Gua Bao e Scallion Pancake",
           "description": "Il gua bao riunisce maiale brasato, verdure sottaceto, polvere di arachidi e coriandolo in un panino al vapore soffice, mentre lo scallion pancake sfogliato è ideale come spuntino tra un quartiere e l'altro.",
-          "image": "/images/taipei-food.svg"
+          "image": "/images/guides/taipei/food-gua-bao-and-scallion-pancake.webp"
         },
         {
           "name": "Classici da night market",
           "description": "Oyster omelet, pepper bun, luwei, stinky tofu, fried chicken, taro balls e spiedini rendono i night market di Taipei più una sequenza di assaggi che un singolo piatto. Arriva affamato, condividi e lascia decidere qualcosa al mercato.",
-          "image": "/images/taipei-food.svg"
+          "image": "/images/guides/taipei/food-night-market-classics.webp"
         },
         {
           "name": "Bubble tea, shaved ice e pineapple cake",
           "description": "La parte dolce di Taipei è altrettanto importante: le botteghe di bubble tea personalizzabile sono ovunque, lo shaved ice con mango o taro è perfetto con il caldo e il pineapple cake resta il souvenir alimentare più classico.",
-          "image": "/images/taipei-food.svg"
+          "image": "/images/guides/taipei/food-bubble-tea-shaved-ice-and-pineapple-cake.webp"
         }
       ],
       "tips": [
@@ -2262,69 +2268,69 @@
       "name": "Shanghai",
       "country": "Cina",
       "description": "Shanghai mette insieme la storia del Bund, i grattacieli futuristici di Lujiazui, il tessuto urbano più antico attorno a Yuyuan, enormi assi commerciali e una cucina quotidiana fortissima costruita su ravioli, noodle e sapori tipici dell'area Jiangnan.",
-      "image": "/images/empty.png",
+      "image": "/images/guides/shanghai/hero.jpg",
       "attractions": [
         {
           "name": "The Bund",
           "description": "Il lungofiume più famoso della città è il punto in cui il passato e il presente di Shanghai si guardano più chiaramente. Da un lato hai la fila di edifici storici dell'epoca concessionaria, dall'altro il profilo ultra-moderno di Pudong, il tutto separato dal Huangpu.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/shanghai/attraction-the-bund.webp"
         },
         {
           "name": "Skyline di Lujiazui e zona dei belvedere",
           "description": "Qui si concentra l'immagine più futuristica di Shanghai, tra torri iconiche, osservatori panoramici e grandi complessi commerciali. Di giorno è imponente, ma diventa davvero memorabile quando la guardi in rapporto al Bund e al fiume dopo il tramonto.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/shanghai/attraction-lujiazui-skyline-and-observation-district.webp"
         },
         {
           "name": "Yuyuan Garden e bazar della città vecchia",
           "description": "Questa zona mostra un volto completamente diverso della metropoli: giardino classico, tessuto commerciale tradizionale, motivi architettonici antichi e una densità pedonale altissima. È affollata, ma fondamentale per non ridurre Shanghai ai soli grattacieli.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/shanghai/attraction-yuyuan-garden-and-the-old-city-bazaar.webp"
         },
         {
           "name": "Nanjing Road Pedestrian Street",
           "description": "Uno dei grandi assi commerciali della Cina, importante non solo per lo shopping ma per capire il ritmo consumistico e urbano di Shanghai. Luci, grandi magazzini, folla e stratificazione storica convivono nello stesso spazio.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/shanghai/attraction-nanjing-road-pedestrian-street.webp"
         },
         {
           "name": "Shanghai Museum e People's Square",
           "description": "People's Square è uno dei grandi nodi culturali e di trasporto del centro, mentre lo Shanghai Museum aggiunge vero spessore con importanti collezioni di bronzi, ceramiche, calligrafia e altre arti cinesi antiche.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/shanghai/attraction-shanghai-museum-and-people-s-square.webp"
         },
         {
           "name": "Ex Concessione Francese e Xintiandi",
           "description": "Viali alberati, case lane-style, caffè, boutique e architetture shikumen restaurate mostrano un lato più elegante e vissuto della città. È la Shanghai che spesso premia di più chi la attraversa con calma.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/shanghai/attraction-former-french-concession-and-xintiandi.webp"
         }
       ],
       "foods": [
         {
           "name": "Xiaolongbao",
           "description": "Il piatto più famoso di Shanghai si regge sull'equilibrio tra sfoglia sottile, brodo interno e ripieno. Anche qui vale la pena confrontare più di un posto, perché consistenza e qualità del liquido fanno davvero la differenza.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/shanghai/food-xiaolongbao.webp"
         },
         {
           "name": "Shengjianbao",
           "description": "Panini ripieni cotti in padella, croccanti sotto e più morbidi sopra, molto più quotidiani nello spirito rispetto agli xiaolongbao. Raccontano bene la città del mattino e degli spuntini veloci.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/shanghai/food-shengjianbao.webp"
         },
         {
           "name": "Cong you ban mian",
           "description": "Noodle con olio e cipollotto che rappresentano il lato più semplice ma più autenticamente urbano di Shanghai. Sono perfetti quando vuoi mangiare locale senza trasformare il pasto in un rituale turistico.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/shanghai/food-cong-you-ban-mian.webp"
         },
         {
           "name": "Paigu niangao",
           "description": "Costolette di maiale con gnocchi di riso, in una combinazione dolce-salata che parla molto bene del comfort food cittadino. È un piatto meno celebrato all'estero ma molto utile per capire come mangia davvero Shanghai.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/shanghai/food-paigu-niangao.webp"
         },
         {
           "name": "Hongshao rou",
           "description": "Maiale brasato in salsa ricca e lucida, espressione molto chiara del gusto più pieno e leggermente dolce della cucina dell'area. Conviene trattarlo come piatto centrale di un pasto completo.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/shanghai/food-hongshao-rou.webp"
         },
         {
           "name": "Piatti stagionali di granchio e roe",
           "description": "In autunno il viaggio gastronomico può cambiare completamente grazie alle preparazioni di granchio e di uova di granchio. La stagionalità conta molto, ma nel momento giusto questa è una delle memorie culinarie più forti della città.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/shanghai/food-crab-roe-and-seasonal-crab-dishes.webp"
         }
       ],
       "tips": [
@@ -2385,69 +2391,69 @@
       "name": "Hangzhou",
       "country": "Cina",
       "description": "Hangzhou è una delle città più eleganti da visitare in Cina, con il paesaggio del Lago dell'Ovest, il patrimonio buddhista di Lingyin, la cultura del tè Longjing, le zone umide e un ritmo urbano molto più morbido di quanto ci si aspetti da una grande area metropolitana.",
-      "image": "/images/empty.png",
+      "image": "/images/guides/hangzhou/hero.jpg",
       "attractions": [
         {
           "name": "Lago dell'Ovest",
           "description": "Non è solo l'attrazione principale ma l'identità visiva stessa di Hangzhou. Argini, padiglioni, salici, barche e colline sullo sfondo funzionano meglio quando li rivedi in più momenti della giornata.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/hangzhou/attraction-west-lake.webp"
         },
         {
           "name": "Tempio Lingyin e Feilai Peak",
           "description": "È il contrappeso spirituale e storico più forte alla dolcezza del lago. Sale templari, sentieri tra gli alberi e sculture rupestri danno a Hangzhou una profondità molto più antica e severa.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/hangzhou/attraction-lingyin-temple-and-feilai-peak.webp"
         },
         {
           "name": "Villaggio del tè Longjing",
           "description": "Le colline terrazzate e i sentieri tra i campi mostrano perché il tè qui non è un dettaglio ma un'esperienza centrale del viaggio. In primavera il luogo acquista ancora più senso.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/hangzhou/attraction-longjing-tea-village.webp"
         },
         {
           "name": "Parco nazionale delle zone umide di Xixi",
           "description": "Ricorda che Hangzhou non è solo il lago. Canali, vegetazione e percorsi lenti offrono un respiro diverso e sono perfetti per una mezza giornata meno concentrata sui monumenti.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/hangzhou/attraction-xixi-national-wetland-park.webp"
         },
         {
           "name": "Hefang Street e Southern Song Imperial Street",
           "description": "La città vecchia qui mescola negozi tradizionali, snack e atmosfera serale. Funziona meglio come passeggiata di quartiere vissuta con calma che come semplice corridoio di souvenir.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/hangzhou/attraction-hefang-street-and-southern-song-imperial-street.webp"
         },
         {
           "name": "Pagoda di Leifeng",
           "description": "Uno dei punti di vista più forti sul Lago dell'Ovest, soprattutto nel tardo pomeriggio e verso il tramonto. Riassume molto bene il rapporto tra lago, margine urbano e immaginario classico della città.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/hangzhou/attraction-leifeng-pagoda.webp"
         }
       ],
       "foods": [
         {
           "name": "Dongpo rou",
           "description": "Il piatto simbolo di Hangzhou è lucido, ricco e stufato a lungo, quindi conviene pensarlo come centro del pasto più che come aggiunta veloce. Meglio condividerlo insieme a piatti più leggeri.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/hangzhou/food-dongpo-pork.webp"
         },
         {
           "name": "Gamberi al Longjing",
           "description": "Un piatto raffinato che unisce il profumo del tè alla delicatezza dei gamberi. Riassume molto bene il lato elegante della cucina di Hangzhou.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/hangzhou/food-longjing-shrimp.webp"
         },
         {
           "name": "Beggar's Chicken",
           "description": "Cotto lentamente e con una forte identità narrativa, è uno di quei piatti tradizionali che lasciano davvero memoria del viaggio. Ha teatralità ma anche sostanza.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/hangzhou/food-beggar-s-chicken.webp"
         },
         {
           "name": "Pian'erchuan",
           "description": "Zuppa di noodle molto quotidiana e utile quando vuoi qualcosa di locale ma non troppo formale. Aiuta a leggere il ritmo reale con cui mangia la città.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/hangzhou/food-pian-erchuan.webp"
         },
         {
           "name": "Pesce all'aceto del Lago dell'Ovest",
           "description": "Piatto simbolico legato direttamente all'identità del lago. Può dividere nei gusti, ma resta una delle espressioni più riconoscibili della cucina locale.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/hangzhou/food-west-lake-vinegar-fish.webp"
         },
         {
           "name": "Dolci al tè e pause in casa da tè",
           "description": "Ad Hangzhou la cultura del tè conta quasi quanto i singoli piatti. Una sosta tranquilla con Longjing e piccoli dolci spesso diventa uno dei momenti più tipici del viaggio.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/hangzhou/food-tea-sweets-and-teahouse-stops.webp"
         }
       ],
       "tips": [
@@ -2508,69 +2514,69 @@
       "name": "Suzhou",
       "country": "Cina",
       "description": "Suzhou è una delle forme più chiare della bellezza urbana del Jiangnan: giardini classici, canali, muri bianchi e tetti scuri, cultura lenta del tè e cucina raffinata si intrecciano in una città che sembra composta con grande precisione più che semplicemente scenografica.",
-      "image": "/images/empty.png",
+      "image": "/images/guides/suzhou/hero.jpg",
       "attractions": [
         {
           "name": "Giardino dell'Amministratore Umile",
           "description": "Il giardino classico più famoso di Suzhou non parla solo di piante e stagni, ma soprattutto di linee di vista, riflessi, padiglioni e movimento lento. Va attraversato con pause e attenzione, non consumato come tappa fotografica rapida.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/suzhou/attraction-humble-administrator-s-garden.webp"
         },
         {
           "name": "Museo di Suzhou",
           "description": "L'incontro tra architettura contemporanea e collezioni regionali funziona molto bene e aiuta a capire Suzhou come qualcosa di più di una semplice città d'acqua. Si abbina naturalmente al vicino distretto dei giardini storici.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/suzhou/attraction-suzhou-museum.webp"
         },
         {
           "name": "Pingjiang Road",
           "description": "Una delle passeggiate più eleganti e vissute della città, tra canale, ponti, case da tè e vicoli stretti. Dà il meglio dal tardo pomeriggio alla sera, quando Suzhou rallenta davvero.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/suzhou/attraction-pingjiang-road.webp"
         },
         {
           "name": "Shantang Street",
           "description": "Più animata e più turistica di Pingjiang, ma anche molto forte sul piano della vita serale e delle luci sull'acqua. È la scelta giusta se vuoi una passeggiata notturna più movimentata.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/suzhou/attraction-shantang-street.webp"
         },
         {
           "name": "Tiger Hill",
           "description": "Uno dei luoghi simbolici di Suzhou, con pagoda inclinata, visuali più aperte e un forte strato leggendario. Introduce verticalità e respiro in un itinerario altrimenti molto raccolto tra giardini e canali.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/suzhou/attraction-tiger-hill.webp"
         },
         {
           "name": "Giardino Liuyuan (Lingering Garden)",
           "description": "Altro grande capolavoro dei giardini classici, spesso più compresso e teatrale dell'Amministratore Umile. È particolarmente adatto a chi vuole leggere il giardino come vera arte spaziale.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/suzhou/attraction-lingering-garden.webp"
         }
       ],
       "foods": [
         {
           "name": "Zuppa di noodle stile Suzhou",
           "description": "Brodo leggermente dolce-sapido e noodle sottili definiscono uno dei pasti quotidiani più rappresentativi della città. Aiuta a capire il ritmo locale meglio di un banchetto formale.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/suzhou/food-suzhou-style-noodle-soup.webp"
         },
         {
           "name": "Pesce mandarino a forma di scoiattolo",
           "description": "Tagliato e fritto in modo scenografico, poi servito con salsa brillante, è uno dei piatti più noti dell'area del Jiangnan e lascia un ricordo visivo fortissimo del pasto.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/suzhou/food-squirrel-shaped-mandarin-fish.webp"
         },
         {
           "name": "Maiale brasato stile Suzhou",
           "description": "Qui la tipica dolcezza del Jiangnan appare lucida ma più delicata di quanto molti si aspettino. È un buon piatto da condividere dentro un pasto più ampio.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/suzhou/food-suzhou-style-braised-pork.webp"
         },
         {
           "name": "Granchio del lago Yangcheng e piatti al roe",
           "description": "Nel giusto periodo autunnale il granchio diventa una delle ragioni principali per fermarsi a Suzhou. La stagionalità conta molto, ma può cambiare del tutto il ricordo gastronomico del viaggio.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/suzhou/food-yangcheng-lake-crab-and-crab-roe-dishes.webp"
         },
         {
           "name": "Mooncake di Suzhou e pasticceria tradizionale",
           "description": "Dolci e sfoglie che spesso sorprendono per complessità e per la componente anche salata o aromatica. Funzionano molto bene come pausa lenta con il tè.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/suzhou/food-suzhou-mooncakes-and-traditional-pastries.webp"
         },
         {
           "name": "Tè Biluochun e piccoli dolci da tè",
           "description": "A Suzhou la cultura del tè è centrale quasi quanto i piatti principali. Una sosta in una casa da tè vicino ai canali o ai giardini diventa spesso uno dei momenti più silenziosi e memorabili della giornata.",
-          "image": "/images/empty.png"
+          "image": "/images/guides/suzhou/food-biluochun-tea-and-tea-snacks.webp"
         }
       ],
       "tips": [
