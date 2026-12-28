@@ -300,7 +300,7 @@
       "name": "Tokyo",
       "country": "Jepun",
       "description": "Ibu negara Jepun menggabungkan kejiranan lama, sajian antarabangsa, kedai terkini, muzium utama, kawasan kuil Shinto dan laluan berjalan kaki bandar yang sangat pelbagai sehingga suasananya boleh berubah setiap jam.",
-      "image": "/images/tokyo-hero.svg",
+      "image": "/images/guides/tokyo/hero.jpg",
       "attractions": [
         {
           "name": "Senso-ji dan Nakamise",
@@ -427,7 +427,7 @@
       "name": "Bandar Fuji",
       "country": "Jepun",
       "description": "Di kaki barat daya Gunung Fuji, Bandar Fuji ialah bandar tempatan yang praktikal dengan tempat tinjau gunung yang istimewa, pemandangan ladang teh, air mata air, landskap pelabuhan dan ciri perindustrian tersendiri.",
-      "image": "/images/fuji-hero.svg",
+      "image": "/images/guides/fuji/hero.jpg",
       "attractions": [
         {
           "name": "Ladang Teh Obuchi Sasaba",
@@ -538,7 +538,7 @@
       "name": "Shizuoka",
       "country": "Jepun",
       "description": "Bandar pelabuhan bersejarah di antara Teluk Suruga dan pergunungan, Shizuoka menggabungkan warisan Tokugawa, budaya teh, tempat tinjau Gunung Fuji yang hebat dan antara makanan laut terbaik di tengah Jepun.",
-      "image": "/images/shizuoka-hero.svg",
+      "image": "/images/guides/shizuoka/hero.jpg",
       "attractions": [
         {
           "name": "Taman Istana Sunpu",
@@ -1519,7 +1519,7 @@
       "name": "Kyoto",
       "country": "Jepun",
       "description": "Kyoto ialah bekas ibu kota empayar dan antara kota Jepun yang paling mendalam budayanya, menghubungkan kuil dan tempat suci Warisan Dunia, lorong lama, taman bermusim, budaya teh, daerah kraf serta makanan tempatan halus dalam jadual Kansai yang padat tetapi memerlukan tenaga.",
-      "image": "/images/kyoto-hero.svg",
+      "image": "/images/guides/kyoto/hero.jpg",
       "attractions": [
         {
           "name": "Kiyomizu-dera, Sannenzaka dan Ninenzaka",
@@ -2141,7 +2141,7 @@
       "name": "Taipei",
       "country": "Taiwan",
       "description": "Taipei menggabungkan makanan pasar malam, halaman kuil, salah satu koleksi seni Cina terhebat dunia, perjalanan MRT yang pantas, mata air panas dan pemandangan latar langit berlatar gunung dalam sebuah ibu kota padat yang mudah diterokai tetapi berbaloi dinikmati perlahan-lahan.",
-      "image": "/images/taipei-hero.svg",
+      "image": "/images/guides/taipei/hero.jpg",
       "attractions": [
         {
           "name": "Taipei 101 dan Latar Langit Xinyi",

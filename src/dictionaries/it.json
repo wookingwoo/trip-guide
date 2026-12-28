@@ -300,7 +300,7 @@
       "name": "Tokyo",
       "country": "Giappone",
       "description": "La capitale del Giappone è un intreccio densissimo di quartieri storici, cucina globale, shopping d'avanguardia, grandi musei, santuari immersi nel verde e passeggiate urbane che cambiano volto a ogni ora.",
-      "image": "/images/tokyo-hero.svg",
+      "image": "/images/guides/tokyo/hero.jpg",
       "attractions": [
         {
           "name": "Senso-ji e Nakamise",
@@ -427,7 +427,7 @@
       "name": "Fuji City",
       "country": "Giappone",
       "description": "Ai piedi sud-occidentali del Monte Fuji, Fuji City è una città locale concreta ma ricca di panorami sul monte, campi di tè, sorgenti, paesaggi portuali e un'identità industriale molto distinta.",
-      "image": "/images/fuji-hero.svg",
+      "image": "/images/guides/fuji/hero.jpg",
       "attractions": [
         {
           "name": "Campi di tè di Obuchi Sasaba",
@@ -538,7 +538,7 @@
       "name": "Shizuoka",
       "country": "Giappone",
       "description": "Città portuale storica tra la baia di Suruga e le montagne, Shizuoka unisce eredità dei Tokugawa, cultura del tè, magnifici punti panoramici sul Monte Fuji e alcuni dei migliori frutti di mare del Giappone centrale.",
-      "image": "/images/shizuoka-hero.svg",
+      "image": "/images/guides/shizuoka/hero.jpg",
       "attractions": [
         {
           "name": "Sunpu Castle Park",
@@ -1519,7 +1519,7 @@
       "name": "Kyoto",
       "country": "Giappone",
       "description": "Kyoto è l'antica capitale imperiale e una delle città culturali più profonde del Giappone, dove templi e santuari Patrimonio dell'Umanità, vicoli storici, giardini stagionali, cultura del tè, artigianato e cucina raffinata formano un itinerario del Kansai ricchissimo ma da pianificare con cura.",
-      "image": "/images/kyoto-hero.svg",
+      "image": "/images/guides/kyoto/hero.jpg",
       "attractions": [
         {
           "name": "Kiyomizu-dera, Sannenzaka e Ninenzaka",
@@ -2141,7 +2141,7 @@
       "name": "Taipei",
       "country": "Taiwan",
       "description": "Taipei unisce cibo da night market, cortili templari, una delle grandi collezioni di arte cinese al mondo, spostamenti facili in MRT, sorgenti termali e skyline incorniciati dalle montagne in una capitale compatta, facile da iniziare ma più interessante quando la rallenti.",
-      "image": "/images/taipei-hero.svg",
+      "image": "/images/guides/taipei/hero.jpg",
       "attractions": [
         {
           "name": "Taipei 101 e skyline di Xinyi",

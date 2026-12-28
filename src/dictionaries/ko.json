@@ -300,7 +300,7 @@
       "name": "도쿄",
       "country": "일본",
       "description": "일본의 수도 도쿄는 오래된 골목과 세계적인 미식, 최첨단 상업 공간, 대형 박물관, 신사 숲길, 그리고 시간대마다 완전히 다른 분위기를 보여주는 도시 산책이 밀도 높게 겹쳐진 거대 도시입니다.",
-      "image": "/images/tokyo-hero.svg",
+      "image": "/images/guides/tokyo/hero.jpg",
       "attractions": [
         {
           "name": "센소지와 나카미세 거리",
@@ -427,7 +427,7 @@
       "name": "후지시",
       "country": "일본",
       "description": "후지산 남서쪽 기슭에 자리한 실용적인 지방 도시로, 탁월한 후지산 조망 포인트, 차밭 풍경, 용천수, 항구 경관, 그리고 공업 도시 특유의 매력을 함께 지닌 곳입니다.",
-      "image": "/images/fuji-hero.svg",
+      "image": "/images/guides/fuji/hero.jpg",
       "attractions": [
         {
           "name": "오부치 사사바 차밭",
@@ -538,7 +538,7 @@
       "name": "시즈오카",
       "country": "일본",
       "description": "스루가만과 산지 사이에 자리한 역사 깊은 항구 도시로, 도쿠가와 유산, 차 문화, 뛰어난 후지산 전망, 그리고 수준 높은 해산물까지 함께 즐길 수 있는 곳입니다.",
-      "image": "/images/shizuoka-hero.svg",
+      "image": "/images/guides/shizuoka/hero.jpg",
       "attractions": [
         {
           "name": "순푸성 공원",
@@ -1519,7 +1519,7 @@
       "name": "교토",
       "country": "일본",
       "description": "교토는 헤이안쿄 이후 천년 넘게 일본 문화의 중심이었던 도시로, 세계유산 사찰과 신사, 오래된 골목, 계절 정원, 차와 공예, 그리고 정갈한 교토 미식이 촘촘하게 이어지는 간사이의 핵심 여행지입니다.",
-      "image": "/images/kyoto-hero.svg",
+      "image": "/images/guides/kyoto/hero.jpg",
       "attractions": [
         {
           "name": "기요미즈데라와 산넨자카·니넨자카",
@@ -2141,7 +2141,7 @@
       "name": "타이베이",
       "country": "대만",
       "description": "타이베이는 야시장 미식, 사찰 마당, 세계적으로 중요한 중국 예술 컬렉션, 편리한 MRT 이동, 온천, 산으로 둘러싸인 스카이라인 전망이 압축된 수도로, 처음엔 쉽게 접근할 수 있지만 천천히 볼수록 깊이가 살아나는 도시입니다.",
-      "image": "/images/taipei-hero.svg",
+      "image": "/images/guides/taipei/hero.jpg",
       "attractions": [
         {
           "name": "타이베이 101과 신이 스카이라인",

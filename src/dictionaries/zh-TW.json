@@ -300,7 +300,7 @@
       "name": "東京",
       "country": "日本",
       "description": "日本首都是一座密集交織的城市：老街區、世界各地美食、前沿零售、大型博物館、神社境內，以及變化無窮的城市漫步路線，幾乎每個小時都能帶來不同感受。",
-      "image": "/images/tokyo-hero.svg",
+      "image": "/images/guides/tokyo/hero.jpg",
       "attractions": [
         {
           "name": "淺草寺與仲見世商店街",
@@ -427,7 +427,7 @@
       "name": "富士市",
       "country": "日本",
       "description": "富士市位於富士山西南麓，是一座生活便利的地方城市，擁有出色的富士山觀景點、茶田風光、湧泉、港口景觀和鮮明的工業特色。",
-      "image": "/images/fuji-hero.svg",
+      "image": "/images/guides/fuji/hero.jpg",
       "attractions": [
         {
           "name": "大淵笹場茶園",
@@ -538,7 +538,7 @@
       "name": "靜岡",
       "country": "日本",
       "description": "靜岡是位於駿河灣與群山之間的歷史港口城市，融合德川家遺產、茶文化、絕佳富士山觀景點，以及日本中部頂級海鮮。",
-      "image": "/images/shizuoka-hero.svg",
+      "image": "/images/guides/shizuoka/hero.jpg",
       "attractions": [
         {
           "name": "駿府城公園",
@@ -1519,7 +1519,7 @@
       "name": "京都",
       "country": "日本",
       "description": "京都是昔日皇都，也是日本文化底蘊最深厚的城市之一。世界遺產寺院與神社、古老小巷、四季庭園、茶文化、工藝街區和精緻本地美食，共同組成緊湊卻不輕鬆的關西行程。",
-      "image": "/images/kyoto-hero.svg",
+      "image": "/images/guides/kyoto/hero.jpg",
       "attractions": [
         {
           "name": "清水寺、三年坂與二年坂",
@@ -2141,7 +2141,7 @@
       "name": "臺北",
       "country": "台灣",
       "description": "臺北把夜市美食、寺廟庭院、世界頂尖的中國藝術收藏、便捷捷運、溫泉與群山環抱的天際線融入一座緊湊首都；這裡容易上手，卻值得放慢腳步。",
-      "image": "/images/taipei-hero.svg",
+      "image": "/images/guides/taipei/hero.jpg",
       "attractions": [
         {
           "name": "臺北101與信義區天際線",

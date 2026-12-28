@@ -300,7 +300,7 @@
       "name": "Tokyo",
       "country": "Japan",
       "description": "Japan's capital is a dense mix of old neighborhoods, global dining, cutting-edge retail, major museums, shrine precincts, and endlessly varied city walks that can feel different every hour.",
-      "image": "/images/tokyo-hero.svg",
+      "image": "/images/guides/tokyo/hero.jpg",
       "attractions": [
         {
           "name": "Senso-ji and Nakamise",
@@ -427,7 +427,7 @@
       "name": "Fuji City",
       "country": "Japan",
       "description": "At the southwestern foot of Mt. Fuji, Fuji City is a practical local city with exceptional mountain viewpoints, tea-field scenery, spring water, port landscapes, and a distinctive industrial character.",
-      "image": "/images/fuji-hero.svg",
+      "image": "/images/guides/fuji/hero.jpg",
       "attractions": [
         {
           "name": "Obuchi Sasaba Tea Fields",
@@ -538,7 +538,7 @@
       "name": "Shizuoka",
       "country": "Japan",
       "description": "A historic port city between Suruga Bay and the mountains, Shizuoka combines Tokugawa heritage, tea culture, outstanding Mt. Fuji viewpoints, and some of central Japan's best seafood.",
-      "image": "/images/shizuoka-hero.svg",
+      "image": "/images/guides/shizuoka/hero.jpg",
       "attractions": [
         {
           "name": "Sunpu Castle Park",
@@ -1519,7 +1519,7 @@
       "name": "Kyoto",
       "country": "Japan",
       "description": "Kyoto is the former imperial capital and one of Japan's deepest cultural cities, linking World Heritage temples and shrines, old lanes, seasonal gardens, tea culture, craft districts, and refined local food into a compact but demanding Kansai itinerary.",
-      "image": "/images/kyoto-hero.svg",
+      "image": "/images/guides/kyoto/hero.jpg",
       "attractions": [
         {
           "name": "Kiyomizu-dera, Sannenzaka, and Ninenzaka",
@@ -2141,7 +2141,7 @@
       "name": "Taipei",
       "country": "Taiwan",
       "description": "Taipei blends night-market eating, temple courtyards, one of the world's great Chinese art collections, quick MRT movement, hot springs, and mountain-framed skyline views into a compact capital that is easy to start exploring but worth slowing down for.",
-      "image": "/images/taipei-hero.svg",
+      "image": "/images/guides/taipei/hero.jpg",
       "attractions": [
         {
           "name": "Taipei 101 and the Xinyi Skyline",

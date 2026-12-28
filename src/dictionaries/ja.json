@@ -300,7 +300,7 @@
       "name": "東京",
       "country": "日本",
       "description": "日本の首都である東京は、古い街並みと世界水準の食、最先端の商業施設、大規模な博物館、神社の森、そして時間帯ごとに表情を変える街歩きが高密度に重なり合う巨大都市です。",
-      "image": "/images/tokyo-hero.svg",
+      "image": "/images/guides/tokyo/hero.jpg",
       "attractions": [
         {
           "name": "浅草寺と仲見世通り",
@@ -427,7 +427,7 @@
       "name": "富士市",
       "country": "日本",
       "description": "富士山南西麓に広がる実用的な地方都市で、優れた富士山ビューポイント、茶畑、湧水、港の景色、そして工業都市ならではの個性を兼ね備えています。",
-      "image": "/images/fuji-hero.svg",
+      "image": "/images/guides/fuji/hero.jpg",
       "attractions": [
         {
           "name": "大淵笹場",
@@ -538,7 +538,7 @@
       "name": "静岡",
       "country": "日本",
       "description": "駿河湾と山々の間に広がる歴史ある港町で、徳川ゆかりの史跡、お茶文化、富士山の眺望、そして上質な海の幸を一度に楽しめる都市です。",
-      "image": "/images/shizuoka-hero.svg",
+      "image": "/images/guides/shizuoka/hero.jpg",
       "attractions": [
         {
           "name": "駿府城公園",
@@ -1519,7 +1519,7 @@
       "name": "京都",
       "country": "日本",
       "description": "京都は、かつての都として千年以上にわたり日本文化の中心であり続けた街です。世界遺産の寺社、古い路地、季節の庭、茶の文化、工芸、そして上品な京料理が密度高く重なる、関西旅行の核になる目的地です。",
-      "image": "/images/kyoto-hero.svg",
+      "image": "/images/guides/kyoto/hero.jpg",
       "attractions": [
         {
           "name": "清水寺と三年坂・二年坂",
@@ -2141,7 +2141,7 @@
       "name": "台北",
       "country": "台湾",
       "description": "台北は夜市の食、寺院の境内、世界的に重要な中国美術コレクション、使いやすいMRT、温泉、山に囲まれたスカイラインがまとまった首都で、入りやすい一方で、ゆっくり歩くほど奥行きが見えてくる街です。",
-      "image": "/images/taipei-hero.svg",
+      "image": "/images/guides/taipei/hero.jpg",
       "attractions": [
         {
           "name": "台北101と信義のスカイライン",
