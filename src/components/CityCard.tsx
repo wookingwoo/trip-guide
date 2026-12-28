@@ -43,6 +43,7 @@ export default function CityCard({
                     w="100%"
                     h="100%"
                     fallbackSrc="/images/empty.png"
+                    fallbackStrategy="onError"
                 />
             </Box>
             <Stack>
